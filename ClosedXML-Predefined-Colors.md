@@ -1,4440 +1,743 @@
 Seriously, if you can't find the color you're looking for in the following list you don't need Excel, you need Photoshop.
 For an explanation on how to use colors please see [Using Colors](Using-Colors)
-<table border="1">
-<tbody>
-<tr>
-<td>Color</td>
-<td>Color Name</td>
-<td>Html Color</td>
-<td>Is Known</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f0f8ff"> </td>
-<td>AliceBlue</td>
-<td>#FFF0F8FF</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#faebd7"> </td>
-<td>AntiqueWhite</td>
-<td>#FFFAEBD7</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00ffff"> </td>
-<td>Aqua</td>
-<td>#FF00FFFF</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#7fffd4"> </td>
-<td>Aquamarine</td>
-<td>#FF7FFFD4</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f0ffff"> </td>
-<td>Azure</td>
-<td>#FFF0FFFF</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f5f5dc"> </td>
-<td>Beige</td>
-<td>#FFF5F5DC</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffe4c4"> </td>
-<td>Bisque</td>
-<td>#FFFFE4C4</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#000000"> </td>
-<td>Black</td>
-<td>#FF000000</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffebcd"> </td>
-<td>BlanchedAlmond</td>
-<td>#FFFFEBCD</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#0000ff"> </td>
-<td>Blue</td>
-<td>#FF0000FF</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#8a2be2"> </td>
-<td>BlueViolet</td>
-<td>#FF8A2BE2</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a52a2a"> </td>
-<td>Brown</td>
-<td>#FFA52A2A</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#deb887"> </td>
-<td>BurlyWood</td>
-<td>#FFDEB887</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#5f9ea0"> </td>
-<td>CadetBlue</td>
-<td>#FF5F9EA0</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#7fff00"> </td>
-<td>Chartreuse</td>
-<td>#FF7FFF00</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d2691e"> </td>
-<td>Chocolate</td>
-<td>#FFD2691E</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff7f50"> </td>
-<td>Coral</td>
-<td>#FFFF7F50</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#6495ed"> </td>
-<td>CornflowerBlue</td>
-<td>#FF6495ED</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fff8dc"> </td>
-<td>Cornsilk</td>
-<td>#FFFFF8DC</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#dc143c"> </td>
-<td>Crimson</td>
-<td>#FFDC143C</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00ffff"> </td>
-<td>Cyan</td>
-<td>#FF00FFFF</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00008b"> </td>
-<td>DarkBlue</td>
-<td>#FF00008B</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#008b8b"> </td>
-<td>DarkCyan</td>
-<td>#FF008B8B</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b8860b"> </td>
-<td>DarkGoldenrod</td>
-<td>#FFB8860B</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a9a9a9"> </td>
-<td>DarkGray</td>
-<td>#FFA9A9A9</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#006400"> </td>
-<td>DarkGreen</td>
-<td>#FF006400</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#bdb76b"> </td>
-<td>DarkKhaki</td>
-<td>#FFBDB76B</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#8b008b"> </td>
-<td>DarkMagenta</td>
-<td>#FF8B008B</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#556b2f"> </td>
-<td>DarkOliveGreen</td>
-<td>#FF556B2F</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff8c00"> </td>
-<td>DarkOrange</td>
-<td>#FFFF8C00</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#9932cc"> </td>
-<td>DarkOrchid</td>
-<td>#FF9932CC</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#8b0000"> </td>
-<td>DarkRed</td>
-<td>#FF8B0000</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e9967a"> </td>
-<td>DarkSalmon</td>
-<td>#FFE9967A</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#8fbc8b"> </td>
-<td>DarkSeaGreen</td>
-<td>#FF8FBC8B</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#483d8b"> </td>
-<td>DarkSlateBlue</td>
-<td>#FF483D8B</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#2f4f4f"> </td>
-<td>DarkSlateGray</td>
-<td>#FF2F4F4F</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00ced1"> </td>
-<td>DarkTurquoise</td>
-<td>#FF00CED1</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#9400d3"> </td>
-<td>DarkViolet</td>
-<td>#FF9400D3</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff1493"> </td>
-<td>DeepPink</td>
-<td>#FFFF1493</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00bfff"> </td>
-<td>DeepSkyBlue</td>
-<td>#FF00BFFF</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#696969"> </td>
-<td>DimGray</td>
-<td>#FF696969</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#1e90ff"> </td>
-<td>DodgerBlue</td>
-<td>#FF1E90FF</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b22222"> </td>
-<td>Firebrick</td>
-<td>#FFB22222</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fffaf0"> </td>
-<td>FloralWhite</td>
-<td>#FFFFFAF0</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#228b22"> </td>
-<td>ForestGreen</td>
-<td>#FF228B22</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff00ff"> </td>
-<td>Fuchsia</td>
-<td>#FFFF00FF</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#dcdcdc"> </td>
-<td>Gainsboro</td>
-<td>#FFDCDCDC</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f8f8ff"> </td>
-<td>GhostWhite</td>
-<td>#FFF8F8FF</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffd700"> </td>
-<td>Gold</td>
-<td>#FFFFD700</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#daa520"> </td>
-<td>Goldenrod</td>
-<td>#FFDAA520</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b9d1ea"> </td>
-<td>GradientActiveCaption</td>
-<td>#FFB9D1EA</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d7e4f2"> </td>
-<td>GradientInactiveCaption</td>
-<td>#FFD7E4F2</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#808080"> </td>
-<td>Gray</td>
-<td>#FF808080</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#008000"> </td>
-<td>Green</td>
-<td>#FF008000</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#adff2f"> </td>
-<td>GreenYellow</td>
-<td>#FFADFF2F</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f0fff0"> </td>
-<td>Honeydew</td>
-<td>#FFF0FFF0</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff69b4"> </td>
-<td>HotPink</td>
-<td>#FFFF69B4</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cd5c5c"> </td>
-<td>IndianRed</td>
-<td>#FFCD5C5C</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#4b0082"> </td>
-<td>Indigo</td>
-<td>#FF4B0082</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fffff0"> </td>
-<td>Ivory</td>
-<td>#FFFFFFF0</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f0e68c"> </td>
-<td>Khaki</td>
-<td>#FFF0E68C</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e6e6fa"> </td>
-<td>Lavender</td>
-<td>#FFE6E6FA</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fff0f5"> </td>
-<td>LavenderBlush</td>
-<td>#FFFFF0F5</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#7cfc00"> </td>
-<td>LawnGreen</td>
-<td>#FF7CFC00</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fffacd"> </td>
-<td>LemonChiffon</td>
-<td>#FFFFFACD</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#add8e6"> </td>
-<td>LightBlue</td>
-<td>#FFADD8E6</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f08080"> </td>
-<td>LightCoral</td>
-<td>#FFF08080</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e0ffff"> </td>
-<td>LightCyan</td>
-<td>#FFE0FFFF</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fafad2"> </td>
-<td>LightGoldenrodYellow</td>
-<td>#FFFAFAD2</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d3d3d3"> </td>
-<td>LightGray</td>
-<td>#FFD3D3D3</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#90ee90"> </td>
-<td>LightGreen</td>
-<td>#FF90EE90</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffb6c1"> </td>
-<td>LightPink</td>
-<td>#FFFFB6C1</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffa07a"> </td>
-<td>LightSalmon</td>
-<td>#FFFFA07A</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#20b2aa"> </td>
-<td>LightSeaGreen</td>
-<td>#FF20B2AA</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#87cefa"> </td>
-<td>LightSkyBlue</td>
-<td>#FF87CEFA</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#778899"> </td>
-<td>LightSlateGray</td>
-<td>#FF778899</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b0c4de"> </td>
-<td>LightSteelBlue</td>
-<td>#FFB0C4DE</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffffe0"> </td>
-<td>LightYellow</td>
-<td>#FFFFFFE0</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00ff00"> </td>
-<td>Lime</td>
-<td>#FF00FF00</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#32cd32"> </td>
-<td>LimeGreen</td>
-<td>#FF32CD32</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#faf0e6"> </td>
-<td>Linen</td>
-<td>#FFFAF0E6</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff00ff"> </td>
-<td>Magenta</td>
-<td>#FFFF00FF</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#800000"> </td>
-<td>Maroon</td>
-<td>#FF800000</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#66cdaa"> </td>
-<td>MediumAquamarine</td>
-<td>#FF66CDAA</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#0000cd"> </td>
-<td>MediumBlue</td>
-<td>#FF0000CD</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ba55d3"> </td>
-<td>MediumOrchid</td>
-<td>#FFBA55D3</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#9370db"> </td>
-<td>MediumPurple</td>
-<td>#FF9370DB</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#3cb371"> </td>
-<td>MediumSeaGreen</td>
-<td>#FF3CB371</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#7b68ee"> </td>
-<td>MediumSlateBlue</td>
-<td>#FF7B68EE</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00fa9a"> </td>
-<td>MediumSpringGreen</td>
-<td>#FF00FA9A</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#48d1cc"> </td>
-<td>MediumTurquoise</td>
-<td>#FF48D1CC</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c71585"> </td>
-<td>MediumVioletRed</td>
-<td>#FFC71585</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f0f0f0"> </td>
-<td>MenuBar</td>
-<td>#FFF0F0F0</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#3399ff"> </td>
-<td>MenuHighlight</td>
-<td>#FF3399FF</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#191970"> </td>
-<td>MidnightBlue</td>
-<td>#FF191970</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f5fffa"> </td>
-<td>MintCream</td>
-<td>#FFF5FFFA</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffe4e1"> </td>
-<td>MistyRose</td>
-<td>#FFFFE4E1</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffe4b5"> </td>
-<td>Moccasin</td>
-<td>#FFFFE4B5</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffdead"> </td>
-<td>NavajoWhite</td>
-<td>#FFFFDEAD</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#000080"> </td>
-<td>Navy</td>
-<td>#FF000080</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fdf5e6"> </td>
-<td>OldLace</td>
-<td>#FFFDF5E6</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#808000"> </td>
-<td>Olive</td>
-<td>#FF808000</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#6b8e23"> </td>
-<td>OliveDrab</td>
-<td>#FF6B8E23</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffa500"> </td>
-<td>Orange</td>
-<td>#FFFFA500</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff4500"> </td>
-<td>OrangeRed</td>
-<td>#FFFF4500</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#da70d6"> </td>
-<td>Orchid</td>
-<td>#FFDA70D6</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#eee8aa"> </td>
-<td>PaleGoldenrod</td>
-<td>#FFEEE8AA</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#98fb98"> </td>
-<td>PaleGreen</td>
-<td>#FF98FB98</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#afeeee"> </td>
-<td>PaleTurquoise</td>
-<td>#FFAFEEEE</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#db7093"> </td>
-<td>PaleVioletRed</td>
-<td>#FFDB7093</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffefd5"> </td>
-<td>PapayaWhip</td>
-<td>#FFFFEFD5</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffdab9"> </td>
-<td>PeachPuff</td>
-<td>#FFFFDAB9</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cd853f"> </td>
-<td>Peru</td>
-<td>#FFCD853F</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffc0cb"> </td>
-<td>Pink</td>
-<td>#FFFFC0CB</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#dda0dd"> </td>
-<td>Plum</td>
-<td>#FFDDA0DD</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b0e0e6"> </td>
-<td>PowderBlue</td>
-<td>#FFB0E0E6</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#800080"> </td>
-<td>Purple</td>
-<td>#FF800080</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff0000"> </td>
-<td>Red</td>
-<td>#FFFF0000</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#bc8f8f"> </td>
-<td>RosyBrown</td>
-<td>#FFBC8F8F</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#4169e1"> </td>
-<td>RoyalBlue</td>
-<td>#FF4169E1</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#8b4513"> </td>
-<td>SaddleBrown</td>
-<td>#FF8B4513</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fa8072"> </td>
-<td>Salmon</td>
-<td>#FFFA8072</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f4a460"> </td>
-<td>SandyBrown</td>
-<td>#FFF4A460</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#2e8b57"> </td>
-<td>SeaGreen</td>
-<td>#FF2E8B57</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fff5ee"> </td>
-<td>SeaShell</td>
-<td>#FFFFF5EE</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fff5ee"> </td>
-<td>SeaShell1</td>
-<td>#FFFFF5EE</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a0522d"> </td>
-<td>Sienna</td>
-<td>#FFA0522D</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c0c0c0"> </td>
-<td>Silver</td>
-<td>#FFC0C0C0</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#87ceeb"> </td>
-<td>SkyBlue</td>
-<td>#FF87CEEB</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#6a5acd"> </td>
-<td>SlateBlue</td>
-<td>#FF6A5ACD</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#708090"> </td>
-<td>SlateGray</td>
-<td>#FF708090</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fffafa"> </td>
-<td>Snow</td>
-<td>#FFFFFAFA</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00ff7f"> </td>
-<td>SpringGreen</td>
-<td>#FF00FF7F</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#4682b4"> </td>
-<td>SteelBlue</td>
-<td>#FF4682B4</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d2b48c"> </td>
-<td>Tan</td>
-<td>#FFD2B48C</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#008080"> </td>
-<td>Teal</td>
-<td>#FF008080</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d8bfd8"> </td>
-<td>Thistle</td>
-<td>#FFD8BFD8</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff6347"> </td>
-<td>Tomato</td>
-<td>#FFFF6347</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#40e0d0"> </td>
-<td>Turquoise</td>
-<td>#FF40E0D0</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ee82ee"> </td>
-<td>Violet</td>
-<td>#FFEE82EE</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f5deb3"> </td>
-<td>Wheat</td>
-<td>#FFF5DEB3</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffffff"> </td>
-<td>White</td>
-<td>#FFFFFFFF</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f5f5f5"> </td>
-<td>WhiteSmoke</td>
-<td>#FFF5F5F5</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffff00"> </td>
-<td>Yellow</td>
-<td>#FFFFFF00</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#9acd32"> </td>
-<td>YellowGreen</td>
-<td>#FF9ACD32</td>
-<td>Y</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#5d8aa8"> </td>
-<td>AirForceBlue</td>
-<td>#FF5D8AA8</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e32636"> </td>
-<td>Alizarin</td>
-<td>#FFE32636</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#efdecd"> </td>
-<td>Almond</td>
-<td>#FFEFDECD</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e52b50"> </td>
-<td>Amaranth</td>
-<td>#FFE52B50</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffbf00"> </td>
-<td>Amber</td>
-<td>#FFFFBF00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff7e00"> </td>
-<td>AmberSaeEce</td>
-<td>#FFFF7E00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff033e"> </td>
-<td>AmericanRose</td>
-<td>#FFFF033E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#9966cc"> </td>
-<td>Amethyst</td>
-<td>#FF9966CC</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f2f3f4"> </td>
-<td>AntiFlashWhite</td>
-<td>#FFF2F3F4</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cd9575"> </td>
-<td>AntiqueBrass</td>
-<td>#FFCD9575</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#915c83"> </td>
-<td>AntiqueFuchsia</td>
-<td>#FF915C83</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#8db600"> </td>
-<td>AppleGreen</td>
-<td>#FF8DB600</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fbceb1"> </td>
-<td>Apricot</td>
-<td>#FFFBCEB1</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#7fffd0"> </td>
-<td>Aquamarine1</td>
-<td>#FF7FFFD0</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#4b5320"> </td>
-<td>ArmyGreen</td>
-<td>#FF4B5320</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#3b444b"> </td>
-<td>Arsenic</td>
-<td>#FF3B444B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e9d66b"> </td>
-<td>ArylideYellow</td>
-<td>#FFE9D66B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b2beb5"> </td>
-<td>AshGrey</td>
-<td>#FFB2BEB5</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#87a96b"> </td>
-<td>Asparagus</td>
-<td>#FF87A96B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff9966"> </td>
-<td>AtomicTangerine</td>
-<td>#FFFF9966</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#6d351a"> </td>
-<td>Auburn</td>
-<td>#FF6D351A</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fdee00"> </td>
-<td>Aureolin</td>
-<td>#FFFDEE00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#6e7f80"> </td>
-<td>Aurometalsaurus</td>
-<td>#FF6E7F80</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff2052"> </td>
-<td>Awesome</td>
-<td>#FFFF2052</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#007fff"> </td>
-<td>AzureColorWheel</td>
-<td>#FF007FFF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#89cff0"> </td>
-<td>BabyBlue</td>
-<td>#FF89CFF0</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a1caf1"> </td>
-<td>BabyBlueEyes</td>
-<td>#FFA1CAF1</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f4c2c2"> </td>
-<td>BabyPink</td>
-<td>#FFF4C2C2</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#21abcd"> </td>
-<td>BallBlue</td>
-<td>#FF21ABCD</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fae7b5"> </td>
-<td>BananaMania</td>
-<td>#FFFAE7B5</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#848482"> </td>
-<td>BattleshipGrey</td>
-<td>#FF848482</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#98777b"> </td>
-<td>Bazaar</td>
-<td>#FF98777B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#bcd4e6"> </td>
-<td>BeauBlue</td>
-<td>#FFBCD4E6</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#9f8170"> </td>
-<td>Beaver</td>
-<td>#FF9F8170</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#3d2b1f"> </td>
-<td>Bistre</td>
-<td>#FF3D2B1F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fe6f5e"> </td>
-<td>Bittersweet</td>
-<td>#FFFE6F5E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#318ce7"> </td>
-<td>BleuDeFrance</td>
-<td>#FF318CE7</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ace5ee"> </td>
-<td>BlizzardBlue</td>
-<td>#FFACE5EE</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#faf0be"> </td>
-<td>Blond</td>
-<td>#FFFAF0BE</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a2a2d0"> </td>
-<td>BlueBell</td>
-<td>#FFA2A2D0</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#6699cc"> </td>
-<td>BlueGray</td>
-<td>#FF6699CC</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00dddd"> </td>
-<td>BlueGreen</td>
-<td>#FF00DDDD</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#333399"> </td>
-<td>BluePigment</td>
-<td>#FF333399</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#0247fe"> </td>
-<td>BlueRyb</td>
-<td>#FF0247FE</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#de5d83"> </td>
-<td>Blush</td>
-<td>#FFDE5D83</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#79443b"> </td>
-<td>Bole</td>
-<td>#FF79443B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#0095b6"> </td>
-<td>BondiBlue</td>
-<td>#FF0095B6</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cc0000"> </td>
-<td>BostonUniversityRed</td>
-<td>#FFCC0000</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#0070ff"> </td>
-<td>BrandeisBlue</td>
-<td>#FF0070FF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b5a642"> </td>
-<td>Brass</td>
-<td>#FFB5A642</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cb4154"> </td>
-<td>BrickRed</td>
-<td>#FFCB4154</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#1dacd6"> </td>
-<td>BrightCerulean</td>
-<td>#FF1DACD6</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#66ff00"> </td>
-<td>BrightGreen</td>
-<td>#FF66FF00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#bf94e4"> </td>
-<td>BrightLavender</td>
-<td>#FFBF94E4</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c32148"> </td>
-<td>BrightMaroon</td>
-<td>#FFC32148</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff007f"> </td>
-<td>BrightPink</td>
-<td>#FFFF007F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#08e8de"> </td>
-<td>BrightTurquoise</td>
-<td>#FF08E8DE</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d19fe8"> </td>
-<td>BrightUbe</td>
-<td>#FFD19FE8</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f4bbff"> </td>
-<td>BrilliantLavender</td>
-<td>#FFF4BBFF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff55a3"> </td>
-<td>BrilliantRose</td>
-<td>#FFFF55A3</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fb607f"> </td>
-<td>BrinkPink</td>
-<td>#FFFB607F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#004225"> </td>
-<td>BritishRacingGreen</td>
-<td>#FF004225</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cd7f32"> </td>
-<td>Bronze</td>
-<td>#FFCD7F32</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#964b00"> </td>
-<td>BrownTraditional</td>
-<td>#FF964B00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffc1cc"> </td>
-<td>BubbleGum</td>
-<td>#FFFFC1CC</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e7feff"> </td>
-<td>Bubbles</td>
-<td>#FFE7FEFF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f0dc82"> </td>
-<td>Buff</td>
-<td>#FFF0DC82</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#480607"> </td>
-<td>BulgarianRose</td>
-<td>#FF480607</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#800020"> </td>
-<td>Burgundy</td>
-<td>#FF800020</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cc5500"> </td>
-<td>BurntOrange</td>
-<td>#FFCC5500</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e97451"> </td>
-<td>BurntSienna</td>
-<td>#FFE97451</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#8a3324"> </td>
-<td>BurntUmber</td>
-<td>#FF8A3324</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#bd33a4"> </td>
-<td>Byzantine</td>
-<td>#FFBD33A4</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#702963"> </td>
-<td>Byzantium</td>
-<td>#FF702963</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#536872"> </td>
-<td>Cadet</td>
-<td>#FF536872</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#91a3b0"> </td>
-<td>CadetGrey</td>
-<td>#FF91A3B0</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#006b3c"> </td>
-<td>CadmiumGreen</td>
-<td>#FF006B3C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ed872d"> </td>
-<td>CadmiumOrange</td>
-<td>#FFED872D</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e30022"> </td>
-<td>CadmiumRed</td>
-<td>#FFE30022</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fff600"> </td>
-<td>CadmiumYellow</td>
-<td>#FFFFF600</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#1e4d2b"> </td>
-<td>CalPolyPomonaGreen</td>
-<td>#FF1E4D2B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a3c1ad"> </td>
-<td>CambridgeBlue</td>
-<td>#FFA3C1AD</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c19a6b"> </td>
-<td>Camel</td>
-<td>#FFC19A6B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#78866b"> </td>
-<td>CamouflageGreen</td>
-<td>#FF78866B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffef00"> </td>
-<td>CanaryYellow</td>
-<td>#FFFFEF00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff0800"> </td>
-<td>CandyAppleRed</td>
-<td>#FFFF0800</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e4717a"> </td>
-<td>CandyPink</td>
-<td>#FFE4717A</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#592720"> </td>
-<td>CaputMortuum</td>
-<td>#FF592720</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c41e3a"> </td>
-<td>Cardinal</td>
-<td>#FFC41E3A</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00cc99"> </td>
-<td>CaribbeanGreen</td>
-<td>#FF00CC99</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#960018"> </td>
-<td>Carmine</td>
-<td>#FF960018</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#eb4c42"> </td>
-<td>CarminePink</td>
-<td>#FFEB4C42</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff0038"> </td>
-<td>CarmineRed</td>
-<td>#FFFF0038</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffa6c9"> </td>
-<td>CarnationPink</td>
-<td>#FFFFA6C9</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b31b1b"> </td>
-<td>Carnelian</td>
-<td>#FFB31B1B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#99badd"> </td>
-<td>CarolinaBlue</td>
-<td>#FF99BADD</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ed9121"> </td>
-<td>CarrotOrange</td>
-<td>#FFED9121</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#92a1cf"> </td>
-<td>Ceil</td>
-<td>#FF92A1CF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ace1af"> </td>
-<td>Celadon</td>
-<td>#FFACE1AF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#4997d0"> </td>
-<td>CelestialBlue</td>
-<td>#FF4997D0</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#de3163"> </td>
-<td>Cerise</td>
-<td>#FFDE3163</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ec3b83"> </td>
-<td>CerisePink</td>
-<td>#FFEC3B83</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#007ba7"> </td>
-<td>Cerulean</td>
-<td>#FF007BA7</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#2a52be"> </td>
-<td>CeruleanBlue</td>
-<td>#FF2A52BE</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a0785a"> </td>
-<td>Chamoisee</td>
-<td>#FFA0785A</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f7e7ce"> </td>
-<td>Champagne</td>
-<td>#FFF7E7CE</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#36454f"> </td>
-<td>Charcoal</td>
-<td>#FF36454F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#dfff00"> </td>
-<td>ChartreuseTraditional</td>
-<td>#FFDFFF00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffb7c5"> </td>
-<td>CherryBlossomPink</td>
-<td>#FFFFB7C5</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#7b3f00"> </td>
-<td>Chocolate1</td>
-<td>#FF7B3F00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffa700"> </td>
-<td>ChromeYellow</td>
-<td>#FFFFA700</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#98817b"> </td>
-<td>Cinereous</td>
-<td>#FF98817B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e34234"> </td>
-<td>Cinnabar</td>
-<td>#FFE34234</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e4d00a"> </td>
-<td>Citrine</td>
-<td>#FFE4D00A</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fbcce7"> </td>
-<td>ClassicRose</td>
-<td>#FFFBCCE7</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#0047ab"> </td>
-<td>Cobalt</td>
-<td>#FF0047AB</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#9bddff"> </td>
-<td>ColumbiaBlue</td>
-<td>#FF9BDDFF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#002e63"> </td>
-<td>CoolBlack</td>
-<td>#FF002E63</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#8c92ac"> </td>
-<td>CoolGrey</td>
-<td>#FF8C92AC</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b87333"> </td>
-<td>Copper</td>
-<td>#FFB87333</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#996666"> </td>
-<td>CopperRose</td>
-<td>#FF996666</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff3800"> </td>
-<td>Coquelicot</td>
-<td>#FFFF3800</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f88379"> </td>
-<td>CoralPink</td>
-<td>#FFF88379</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff4040"> </td>
-<td>CoralRed</td>
-<td>#FFFF4040</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#893f45"> </td>
-<td>Cordovan</td>
-<td>#FF893F45</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fbec5d"> </td>
-<td>Corn</td>
-<td>#FFFBEC5D</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b31b1b"> </td>
-<td>CornellRed</td>
-<td>#FFB31B1B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fff8e7"> </td>
-<td>CosmicLatte</td>
-<td>#FFFFF8E7</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffbcd9"> </td>
-<td>CottonCandy</td>
-<td>#FFFFBCD9</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fffdd0"> </td>
-<td>Cream</td>
-<td>#FFFFFDD0</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#be0032"> </td>
-<td>CrimsonGlory</td>
-<td>#FFBE0032</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00b7eb"> </td>
-<td>CyanProcess</td>
-<td>#FF00B7EB</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffff31"> </td>
-<td>Daffodil</td>
-<td>#FFFFFF31</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f0e130"> </td>
-<td>Dandelion</td>
-<td>#FFF0E130</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#654321"> </td>
-<td>DarkBrown</td>
-<td>#FF654321</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#5d3954"> </td>
-<td>DarkByzantium</td>
-<td>#FF5D3954</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a40000"> </td>
-<td>DarkCandyAppleRed</td>
-<td>#FFA40000</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#08457e"> </td>
-<td>DarkCerulean</td>
-<td>#FF08457E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c2b280"> </td>
-<td>DarkChampagne</td>
-<td>#FFC2B280</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#986960"> </td>
-<td>DarkChestnut</td>
-<td>#FF986960</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cd5b45"> </td>
-<td>DarkCoral</td>
-<td>#FFCD5B45</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#536878"> </td>
-<td>DarkElectricBlue</td>
-<td>#FF536878</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#013220"> </td>
-<td>DarkGreen1</td>
-<td>#FF013220</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#1a2421"> </td>
-<td>DarkJungleGreen</td>
-<td>#FF1A2421</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#483c32"> </td>
-<td>DarkLava</td>
-<td>#FF483C32</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#734f96"> </td>
-<td>DarkLavender</td>
-<td>#FF734F96</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#003366"> </td>
-<td>DarkMidnightBlue</td>
-<td>#FF003366</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#779ecb"> </td>
-<td>DarkPastelBlue</td>
-<td>#FF779ECB</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#03c03c"> </td>
-<td>DarkPastelGreen</td>
-<td>#FF03C03C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#966fd6"> </td>
-<td>DarkPastelPurple</td>
-<td>#FF966FD6</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c23b22"> </td>
-<td>DarkPastelRed</td>
-<td>#FFC23B22</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e75480"> </td>
-<td>DarkPink</td>
-<td>#FFE75480</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#003399"> </td>
-<td>DarkPowderBlue</td>
-<td>#FF003399</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#872657"> </td>
-<td>DarkRaspberry</td>
-<td>#FF872657</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#560319"> </td>
-<td>DarkScarlet</td>
-<td>#FF560319</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#3c1414"> </td>
-<td>DarkSienna</td>
-<td>#FF3C1414</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#177245"> </td>
-<td>DarkSpringGreen</td>
-<td>#FF177245</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#918151"> </td>
-<td>DarkTan</td>
-<td>#FF918151</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffa812"> </td>
-<td>DarkTangerine</td>
-<td>#FFFFA812</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#483c32"> </td>
-<td>DarkTaupe</td>
-<td>#FF483C32</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cc4e5c"> </td>
-<td>DarkTerraCotta</td>
-<td>#FFCC4E5C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00693e"> </td>
-<td>DartmouthGreen</td>
-<td>#FF00693E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#555555"> </td>
-<td>DavySGrey</td>
-<td>#FF555555</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d70a53"> </td>
-<td>DebianRed</td>
-<td>#FFD70A53</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a9203e"> </td>
-<td>DeepCarmine</td>
-<td>#FFA9203E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ef3038"> </td>
-<td>DeepCarminePink</td>
-<td>#FFEF3038</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e9692c"> </td>
-<td>DeepCarrotOrange</td>
-<td>#FFE9692C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#da3287"> </td>
-<td>DeepCerise</td>
-<td>#FFDA3287</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fad6a5"> </td>
-<td>DeepChampagne</td>
-<td>#FFFAD6A5</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b94e48"> </td>
-<td>DeepChestnut</td>
-<td>#FFB94E48</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c154c1"> </td>
-<td>DeepFuchsia</td>
-<td>#FFC154C1</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#004b49"> </td>
-<td>DeepJungleGreen</td>
-<td>#FF004B49</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#9955bb"> </td>
-<td>DeepLilac</td>
-<td>#FF9955BB</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cc00cc"> </td>
-<td>DeepMagenta</td>
-<td>#FFCC00CC</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffcba4"> </td>
-<td>DeepPeach</td>
-<td>#FFFFCBA4</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff9933"> </td>
-<td>DeepSaffron</td>
-<td>#FFFF9933</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#1560bd"> </td>
-<td>Denim</td>
-<td>#FF1560BD</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c19a6b"> </td>
-<td>Desert</td>
-<td>#FFC19A6B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#edc9af"> </td>
-<td>DesertSand</td>
-<td>#FFEDC9AF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d71868"> </td>
-<td>DogwoodRose</td>
-<td>#FFD71868</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#85bb65"> </td>
-<td>DollarBill</td>
-<td>#FF85BB65</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#967117"> </td>
-<td>Drab</td>
-<td>#FF967117</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00009c"> </td>
-<td>DukeBlue</td>
-<td>#FF00009C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e1a95f"> </td>
-<td>EarthYellow</td>
-<td>#FFE1A95F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c2b280"> </td>
-<td>Ecru</td>
-<td>#FFC2B280</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#614051"> </td>
-<td>Eggplant</td>
-<td>#FF614051</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f0ead6"> </td>
-<td>Eggshell</td>
-<td>#FFF0EAD6</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#1034a6"> </td>
-<td>EgyptianBlue</td>
-<td>#FF1034A6</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#7df9ff"> </td>
-<td>ElectricBlue</td>
-<td>#FF7DF9FF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff003f"> </td>
-<td>ElectricCrimson</td>
-<td>#FFFF003F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#6f00ff"> </td>
-<td>ElectricIndigo</td>
-<td>#FF6F00FF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f4bbff"> </td>
-<td>ElectricLavender</td>
-<td>#FFF4BBFF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ccff00"> </td>
-<td>ElectricLime</td>
-<td>#FFCCFF00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#bf00ff"> </td>
-<td>ElectricPurple</td>
-<td>#FFBF00FF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#3f00ff"> </td>
-<td>ElectricUltramarine</td>
-<td>#FF3F00FF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#8f00ff"> </td>
-<td>ElectricViolet</td>
-<td>#FF8F00FF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#50c878"> </td>
-<td>Emerald</td>
-<td>#FF50C878</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#96c8a2"> </td>
-<td>EtonBlue</td>
-<td>#FF96C8A2</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c19a6b"> </td>
-<td>Fallow</td>
-<td>#FFC19A6B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#801818"> </td>
-<td>FaluRed</td>
-<td>#FF801818</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b53389"> </td>
-<td>Fandango</td>
-<td>#FFB53389</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f400a1"> </td>
-<td>FashionFuchsia</td>
-<td>#FFF400A1</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e5aa70"> </td>
-<td>Fawn</td>
-<td>#FFE5AA70</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#4d5d53"> </td>
-<td>Feldgrau</td>
-<td>#FF4D5D53</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#4f7942"> </td>
-<td>FernGreen</td>
-<td>#FF4F7942</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff2800"> </td>
-<td>FerrariRed</td>
-<td>#FFFF2800</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#6c541e"> </td>
-<td>FieldDrab</td>
-<td>#FF6C541E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ce2029"> </td>
-<td>FireEngineRed</td>
-<td>#FFCE2029</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e25822"> </td>
-<td>Flame</td>
-<td>#FFE25822</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fc8eac"> </td>
-<td>FlamingoPink</td>
-<td>#FFFC8EAC</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f7e98e"> </td>
-<td>Flavescent</td>
-<td>#FFF7E98E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#eedc82"> </td>
-<td>Flax</td>
-<td>#FFEEDC82</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffbf00"> </td>
-<td>FluorescentOrange</td>
-<td>#FFFFBF00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ccff00"> </td>
-<td>FluorescentYellow</td>
-<td>#FFCCFF00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff004f"> </td>
-<td>Folly</td>
-<td>#FFFF004F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#014421"> </td>
-<td>ForestGreenTraditional</td>
-<td>#FF014421</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a67b5b"> </td>
-<td>FrenchBeige</td>
-<td>#FFA67B5B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#0072bb"> </td>
-<td>FrenchBlue</td>
-<td>#FF0072BB</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#86608e"> </td>
-<td>FrenchLilac</td>
-<td>#FF86608E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f64a8a"> </td>
-<td>FrenchRose</td>
-<td>#FFF64A8A</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff77ff"> </td>
-<td>FuchsiaPink</td>
-<td>#FFFF77FF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e48400"> </td>
-<td>Fulvous</td>
-<td>#FFE48400</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cc6666"> </td>
-<td>FuzzyWuzzy</td>
-<td>#FFCC6666</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e49b0f"> </td>
-<td>Gamboge</td>
-<td>#FFE49B0F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f9f9ff"> </td>
-<td>Ginger</td>
-<td>#FFF9F9FF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#6082b6"> </td>
-<td>Glaucous</td>
-<td>#FF6082B6</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#996515"> </td>
-<td>GoldenBrown</td>
-<td>#FF996515</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fcc200"> </td>
-<td>GoldenPoppy</td>
-<td>#FFFCC200</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffdf00"> </td>
-<td>GoldenYellow</td>
-<td>#FFFFDF00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d4af37"> </td>
-<td>GoldMetallic</td>
-<td>#FFD4AF37</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a8e4a0"> </td>
-<td>GrannySmithApple</td>
-<td>#FFA8E4A0</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#465945"> </td>
-<td>GrayAsparagus</td>
-<td>#FF465945</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00a550"> </td>
-<td>GreenPigment</td>
-<td>#FF00A550</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#66b032"> </td>
-<td>GreenRyb</td>
-<td>#FF66B032</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a99a86"> </td>
-<td>Grullo</td>
-<td>#FFA99A86</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#663854"> </td>
-<td>HalayaUbe</td>
-<td>#FF663854</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#446ccf"> </td>
-<td>HanBlue</td>
-<td>#FF446CCF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#5218fa"> </td>
-<td>HanPurple</td>
-<td>#FF5218FA</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e9d66b"> </td>
-<td>HansaYellow</td>
-<td>#FFE9D66B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#3fff00"> </td>
-<td>Harlequin</td>
-<td>#FF3FFF00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c90016"> </td>
-<td>HarvardCrimson</td>
-<td>#FFC90016</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#da9100"> </td>
-<td>HarvestGold</td>
-<td>#FFDA9100</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#df73ff"> </td>
-<td>Heliotrope</td>
-<td>#FFDF73FF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f400a1"> </td>
-<td>HollywoodCerise</td>
-<td>#FFF400A1</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#007000"> </td>
-<td>HookerSGreen</td>
-<td>#FF007000</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff1dce"> </td>
-<td>HotMagenta</td>
-<td>#FFFF1DCE</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#355e3b"> </td>
-<td>HunterGreen</td>
-<td>#FF355E3B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#71a6d2"> </td>
-<td>Iceberg</td>
-<td>#FF71A6D2</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fcf75e"> </td>
-<td>Icterine</td>
-<td>#FFFCF75E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b2ec5d"> </td>
-<td>Inchworm</td>
-<td>#FFB2EC5D</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#138808"> </td>
-<td>IndiaGreen</td>
-<td>#FF138808</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e3a857"> </td>
-<td>IndianYellow</td>
-<td>#FFE3A857</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00416a"> </td>
-<td>IndigoDye</td>
-<td>#FF00416A</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#002fa7"> </td>
-<td>InternationalKleinBlue</td>
-<td>#FF002FA7</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff4f00"> </td>
-<td>InternationalOrange</td>
-<td>#FFFF4F00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#5a4fcf"> </td>
-<td>Iris</td>
-<td>#FF5A4FCF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f4f0ec"> </td>
-<td>Isabelline</td>
-<td>#FFF4F0EC</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#009000"> </td>
-<td>IslamicGreen</td>
-<td>#FF009000</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00a86b"> </td>
-<td>Jade</td>
-<td>#FF00A86B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d73b3e"> </td>
-<td>Jasper</td>
-<td>#FFD73B3E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a50b5e"> </td>
-<td>JazzberryJam</td>
-<td>#FFA50B5E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fada5e"> </td>
-<td>Jonquil</td>
-<td>#FFFADA5E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#bdda57"> </td>
-<td>JuneBud</td>
-<td>#FFBDDA57</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#29ab87"> </td>
-<td>JungleGreen</td>
-<td>#FF29AB87</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#4cbb17"> </td>
-<td>KellyGreen</td>
-<td>#FF4CBB17</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c3b091"> </td>
-<td>KhakiHtmlCssKhaki</td>
-<td>#FFC3B091</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d6cadd"> </td>
-<td>LanguidLavender</td>
-<td>#FFD6CADD</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#26619c"> </td>
-<td>LapisLazuli</td>
-<td>#FF26619C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#087830"> </td>
-<td>LaSalleGreen</td>
-<td>#FF087830</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fefe22"> </td>
-<td>LaserLemon</td>
-<td>#FFFEFE22</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cf1020"> </td>
-<td>Lava</td>
-<td>#FFCF1020</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ccccff"> </td>
-<td>LavenderBlue</td>
-<td>#FFCCCCFF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b57edc"> </td>
-<td>LavenderFloral</td>
-<td>#FFB57EDC</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c4c3d0"> </td>
-<td>LavenderGray</td>
-<td>#FFC4C3D0</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#9457eb"> </td>
-<td>LavenderIndigo</td>
-<td>#FF9457EB</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fbaed2"> </td>
-<td>LavenderPink</td>
-<td>#FFFBAED2</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#967bb6"> </td>
-<td>LavenderPurple</td>
-<td>#FF967BB6</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fba0e3"> </td>
-<td>LavenderRose</td>
-<td>#FFFBA0E3</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fff700"> </td>
-<td>Lemon</td>
-<td>#FFFFF700</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fdd5b1"> </td>
-<td>LightApricot</td>
-<td>#FFFDD5B1</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b5651d"> </td>
-<td>LightBrown</td>
-<td>#FFB5651D</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e66771"> </td>
-<td>LightCarminePink</td>
-<td>#FFE66771</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#93ccea"> </td>
-<td>LightCornflowerBlue</td>
-<td>#FF93CCEA</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f984ef"> </td>
-<td>LightFuchsiaPink</td>
-<td>#FFF984EF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#dcd0ff"> </td>
-<td>LightMauve</td>
-<td>#FFDCD0FF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b19cd9"> </td>
-<td>LightPastelPurple</td>
-<td>#FFB19CD9</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff9999"> </td>
-<td>LightSalmonPink</td>
-<td>#FFFF9999</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b38b6d"> </td>
-<td>LightTaupe</td>
-<td>#FFB38B6D</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e68fac"> </td>
-<td>LightThulianPink</td>
-<td>#FFE68FAC</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffffed"> </td>
-<td>LightYellow1</td>
-<td>#FFFFFFED</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c8a2c8"> </td>
-<td>Lilac</td>
-<td>#FFC8A2C8</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#bfff00"> </td>
-<td>LimeColorWheel</td>
-<td>#FFBFFF00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#195905"> </td>
-<td>LincolnGreen</td>
-<td>#FF195905</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#534b4f"> </td>
-<td>Liver</td>
-<td>#FF534B4F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e62020"> </td>
-<td>Lust</td>
-<td>#FFE62020</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffbd88"> </td>
-<td>MacaroniAndCheese</td>
-<td>#FFFFBD88</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ca1f7b"> </td>
-<td>MagentaDye</td>
-<td>#FFCA1F7B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff0090"> </td>
-<td>MagentaProcess</td>
-<td>#FFFF0090</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#aaf0d1"> </td>
-<td>MagicMint</td>
-<td>#FFAAF0D1</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f8f4ff"> </td>
-<td>Magnolia</td>
-<td>#FFF8F4FF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c04000"> </td>
-<td>Mahogany</td>
-<td>#FFC04000</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fbec5d"> </td>
-<td>Maize</td>
-<td>#FFFBEC5D</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#6050dc"> </td>
-<td>MajorelleBlue</td>
-<td>#FF6050DC</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#0bda51"> </td>
-<td>Malachite</td>
-<td>#FF0BDA51</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#979aaa"> </td>
-<td>Manatee</td>
-<td>#FF979AAA</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff8243"> </td>
-<td>MangoTango</td>
-<td>#FFFF8243</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b03060"> </td>
-<td>MaroonX11</td>
-<td>#FFB03060</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e0b0ff"> </td>
-<td>Mauve</td>
-<td>#FFE0B0FF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ef98aa"> </td>
-<td>Mauvelous</td>
-<td>#FFEF98AA</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#915f6d"> </td>
-<td>MauveTaupe</td>
-<td>#FF915F6D</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#73c2fb"> </td>
-<td>MayaBlue</td>
-<td>#FF73C2FB</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e5b73b"> </td>
-<td>MeatBrown</td>
-<td>#FFE5B73B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#66ddaa"> </td>
-<td>MediumAquamarine1</td>
-<td>#FF66DDAA</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e2062c"> </td>
-<td>MediumCandyAppleRed</td>
-<td>#FFE2062C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#af4035"> </td>
-<td>MediumCarmine</td>
-<td>#FFAF4035</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f3e5ab"> </td>
-<td>MediumChampagne</td>
-<td>#FFF3E5AB</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#035096"> </td>
-<td>MediumElectricBlue</td>
-<td>#FF035096</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#1c352d"> </td>
-<td>MediumJungleGreen</td>
-<td>#FF1C352D</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#0067a5"> </td>
-<td>MediumPersianBlue</td>
-<td>#FF0067A5</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#bb3385"> </td>
-<td>MediumRedViolet</td>
-<td>#FFBB3385</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c9dc87"> </td>
-<td>MediumSpringBud</td>
-<td>#FFC9DC87</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#674c47"> </td>
-<td>MediumTaupe</td>
-<td>#FF674C47</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fdbcb4"> </td>
-<td>Melon</td>
-<td>#FFFDBCB4</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#004953"> </td>
-<td>MidnightGreenEagleGreen</td>
-<td>#FF004953</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffc40c"> </td>
-<td>MikadoYellow</td>
-<td>#FFFFC40C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#3eb489"> </td>
-<td>Mint</td>
-<td>#FF3EB489</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#98ff98"> </td>
-<td>MintGreen</td>
-<td>#FF98FF98</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#967117"> </td>
-<td>ModeBeige</td>
-<td>#FF967117</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#73a9c2"> </td>
-<td>MoonstoneBlue</td>
-<td>#FF73A9C2</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ae0c00"> </td>
-<td>MordantRed19</td>
-<td>#FFAE0C00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#addfad"> </td>
-<td>MossGreen</td>
-<td>#FFADDFAD</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#30ba8f"> </td>
-<td>MountainMeadow</td>
-<td>#FF30BA8F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#997a8d"> </td>
-<td>MountbattenPink</td>
-<td>#FF997A8D</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#18453b"> </td>
-<td>MsuGreen</td>
-<td>#FF18453B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c54b8c"> </td>
-<td>Mulberry</td>
-<td>#FFC54B8C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffdb58"> </td>
-<td>Mustard</td>
-<td>#FFFFDB58</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#21421e"> </td>
-<td>Myrtle</td>
-<td>#FF21421E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f6adc6"> </td>
-<td>NadeshikoPink</td>
-<td>#FFF6ADC6</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#2a8000"> </td>
-<td>NapierGreen</td>
-<td>#FF2A8000</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fada5e"> </td>
-<td>NaplesYellow</td>
-<td>#FFFADA5E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffa343"> </td>
-<td>NeonCarrot</td>
-<td>#FFFFA343</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fe59c2"> </td>
-<td>NeonFuchsia</td>
-<td>#FFFE59C2</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#39ff14"> </td>
-<td>NeonGreen</td>
-<td>#FF39FF14</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a4dded"> </td>
-<td>NonPhotoBlue</td>
-<td>#FFA4DDED</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cc7422"> </td>
-<td>OceanBoatBlue[1]</td>
-<td>#FFCC7422</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cc7722"> </td>
-<td>Ochre</td>
-<td>#FFCC7722</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cfb53b"> </td>
-<td>OldGold</td>
-<td>#FFCFB53B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#796878"> </td>
-<td>OldLavender</td>
-<td>#FF796878</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#673147"> </td>
-<td>OldMauve</td>
-<td>#FF673147</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c08081"> </td>
-<td>OldRose</td>
-<td>#FFC08081</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#3c341f"> </td>
-<td>OliveDrab7</td>
-<td>#FF3C341F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#9ab973"> </td>
-<td>Olivine</td>
-<td>#FF9AB973</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#0f0f0f"> </td>
-<td>Onyx</td>
-<td>#FF0F0F0F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b784a7"> </td>
-<td>OperaMauve</td>
-<td>#FFB784A7</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff7f00"> </td>
-<td>OrangeColorWheel</td>
-<td>#FFFF7F00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff9f00"> </td>
-<td>OrangePeel</td>
-<td>#FFFF9F00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fb9902"> </td>
-<td>OrangeRyb</td>
-<td>#FFFB9902</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#654321"> </td>
-<td>OtterBrown</td>
-<td>#FF654321</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#990000"> </td>
-<td>OuCrimsonRed</td>
-<td>#FF990000</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#414a4c"> </td>
-<td>OuterSpace</td>
-<td>#FF414A4C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff6e4a"> </td>
-<td>OutrageousOrange</td>
-<td>#FFFF6E4A</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#002147"> </td>
-<td>OxfordBlue</td>
-<td>#FF002147</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00421b"> </td>
-<td>PakistanGreen</td>
-<td>#FF00421B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#273be2"> </td>
-<td>PalatinateBlue</td>
-<td>#FF273BE2</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#682860"> </td>
-<td>PalatinatePurple</td>
-<td>#FF682860</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#bcd4e6"> </td>
-<td>PaleAqua</td>
-<td>#FFBCD4E6</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#987654"> </td>
-<td>PaleBrown</td>
-<td>#FF987654</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#af4035"> </td>
-<td>PaleCarmine</td>
-<td>#FFAF4035</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#9bc4e2"> </td>
-<td>PaleCerulean</td>
-<td>#FF9BC4E2</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ddadaf"> </td>
-<td>PaleChestnut</td>
-<td>#FFDDADAF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#da8a67"> </td>
-<td>PaleCopper</td>
-<td>#FFDA8A67</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#abcdef"> </td>
-<td>PaleCornflowerBlue</td>
-<td>#FFABCDEF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e6be8a"> </td>
-<td>PaleGold</td>
-<td>#FFE6BE8A</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f984e5"> </td>
-<td>PaleMagenta</td>
-<td>#FFF984E5</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fadadd"> </td>
-<td>PalePink</td>
-<td>#FFFADADD</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#96ded1"> </td>
-<td>PaleRobinEggBlue</td>
-<td>#FF96DED1</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c9c0bb"> </td>
-<td>PaleSilver</td>
-<td>#FFC9C0BB</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ecebbd"> </td>
-<td>PaleSpringBud</td>
-<td>#FFECEBBD</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#bc987e"> </td>
-<td>PaleTaupe</td>
-<td>#FFBC987E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#78184a"> </td>
-<td>PansyPurple</td>
-<td>#FF78184A</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#50c878"> </td>
-<td>ParisGreen</td>
-<td>#FF50C878</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#aec6cf"> </td>
-<td>PastelBlue</td>
-<td>#FFAEC6CF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#836953"> </td>
-<td>PastelBrown</td>
-<td>#FF836953</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cfcfc4"> </td>
-<td>PastelGray</td>
-<td>#FFCFCFC4</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#77dd77"> </td>
-<td>PastelGreen</td>
-<td>#FF77DD77</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f49ac2"> </td>
-<td>PastelMagenta</td>
-<td>#FFF49AC2</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffb347"> </td>
-<td>PastelOrange</td>
-<td>#FFFFB347</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffd1dc"> </td>
-<td>PastelPink</td>
-<td>#FFFFD1DC</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b39eb5"> </td>
-<td>PastelPurple</td>
-<td>#FFB39EB5</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff6961"> </td>
-<td>PastelRed</td>
-<td>#FFFF6961</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cb99c9"> </td>
-<td>PastelViolet</td>
-<td>#FFCB99C9</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fdfd96"> </td>
-<td>PastelYellow</td>
-<td>#FFFDFD96</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#40404f"> </td>
-<td>PayneSGrey</td>
-<td>#FF40404F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffe5b4"> </td>
-<td>Peach</td>
-<td>#FFFFE5B4</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffcc99"> </td>
-<td>PeachOrange</td>
-<td>#FFFFCC99</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fadfad"> </td>
-<td>PeachYellow</td>
-<td>#FFFADFAD</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d1e231"> </td>
-<td>Pear</td>
-<td>#FFD1E231</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f0ead6"> </td>
-<td>Pearl</td>
-<td>#FFF0EAD6</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e6e200"> </td>
-<td>Peridot</td>
-<td>#FFE6E200</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ccccff"> </td>
-<td>Periwinkle</td>
-<td>#FFCCCCFF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#1c39bb"> </td>
-<td>PersianBlue</td>
-<td>#FF1C39BB</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00a693"> </td>
-<td>PersianGreen</td>
-<td>#FF00A693</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#32127a"> </td>
-<td>PersianIndigo</td>
-<td>#FF32127A</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d99058"> </td>
-<td>PersianOrange</td>
-<td>#FFD99058</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f77fbe"> </td>
-<td>PersianPink</td>
-<td>#FFF77FBE</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#701c1c"> </td>
-<td>PersianPlum</td>
-<td>#FF701C1C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cc3333"> </td>
-<td>PersianRed</td>
-<td>#FFCC3333</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fe28a2"> </td>
-<td>PersianRose</td>
-<td>#FFFE28A2</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ec5800"> </td>
-<td>Persimmon</td>
-<td>#FFEC5800</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#df00ff"> </td>
-<td>Phlox</td>
-<td>#FFDF00FF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#000f89"> </td>
-<td>PhthaloBlue</td>
-<td>#FF000F89</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#123524"> </td>
-<td>PhthaloGreen</td>
-<td>#FF123524</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fddde6"> </td>
-<td>PiggyPink</td>
-<td>#FFFDDDE6</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#01796f"> </td>
-<td>PineGreen</td>
-<td>#FF01796F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff9966"> </td>
-<td>PinkOrange</td>
-<td>#FFFF9966</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e7accf"> </td>
-<td>PinkPearl</td>
-<td>#FFE7ACCF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f78fa7"> </td>
-<td>PinkSherbet</td>
-<td>#FFF78FA7</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#93c572"> </td>
-<td>Pistachio</td>
-<td>#FF93C572</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e5e4e2"> </td>
-<td>Platinum</td>
-<td>#FFE5E4E2</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#8e4585"> </td>
-<td>PlumTraditional</td>
-<td>#FF8E4585</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff5a36"> </td>
-<td>PortlandOrange</td>
-<td>#FFFF5A36</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff8f00"> </td>
-<td>PrincetonOrange</td>
-<td>#FFFF8F00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#701c1c"> </td>
-<td>Prune</td>
-<td>#FF701C1C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#003153"> </td>
-<td>PrussianBlue</td>
-<td>#FF003153</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#df00ff"> </td>
-<td>PsychedelicPurple</td>
-<td>#FFDF00FF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cc8899"> </td>
-<td>Puce</td>
-<td>#FFCC8899</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff7518"> </td>
-<td>Pumpkin</td>
-<td>#FFFF7518</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#69359c"> </td>
-<td>PurpleHeart</td>
-<td>#FF69359C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#9678b6"> </td>
-<td>PurpleMountainMajesty</td>
-<td>#FF9678B6</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#9f00c5"> </td>
-<td>PurpleMunsell</td>
-<td>#FF9F00C5</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fe4eda"> </td>
-<td>PurplePizzazz</td>
-<td>#FFFE4EDA</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#50404d"> </td>
-<td>PurpleTaupe</td>
-<td>#FF50404D</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a020f0"> </td>
-<td>PurpleX11</td>
-<td>#FFA020F0</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff355e"> </td>
-<td>RadicalRed</td>
-<td>#FFFF355E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e30b5d"> </td>
-<td>Raspberry</td>
-<td>#FFE30B5D</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#915f6d"> </td>
-<td>RaspberryGlace</td>
-<td>#FF915F6D</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e25098"> </td>
-<td>RaspberryPink</td>
-<td>#FFE25098</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b3446c"> </td>
-<td>RaspberryRose</td>
-<td>#FFB3446C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#826644"> </td>
-<td>RawUmber</td>
-<td>#FF826644</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff33cc"> </td>
-<td>RazzleDazzleRose</td>
-<td>#FFFF33CC</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e3256b"> </td>
-<td>Razzmatazz</td>
-<td>#FFE3256B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f2003c"> </td>
-<td>RedMunsell</td>
-<td>#FFF2003C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c40233"> </td>
-<td>RedNcs</td>
-<td>#FFC40233</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ed1c24"> </td>
-<td>RedPigment</td>
-<td>#FFED1C24</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fe2712"> </td>
-<td>RedRyb</td>
-<td>#FFFE2712</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ab4e52"> </td>
-<td>Redwood</td>
-<td>#FFAB4E52</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#522d80"> </td>
-<td>Regalia</td>
-<td>#FF522D80</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#004040"> </td>
-<td>RichBlack</td>
-<td>#FF004040</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f1a7fe"> </td>
-<td>RichBrilliantLavender</td>
-<td>#FFF1A7FE</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d70040"> </td>
-<td>RichCarmine</td>
-<td>#FFD70040</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#0892d0"> </td>
-<td>RichElectricBlue</td>
-<td>#FF0892D0</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a76bcf"> </td>
-<td>RichLavender</td>
-<td>#FFA76BCF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b666d2"> </td>
-<td>RichLilac</td>
-<td>#FFB666D2</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b03060"> </td>
-<td>RichMaroon</td>
-<td>#FFB03060</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#414833"> </td>
-<td>RifleGreen</td>
-<td>#FF414833</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00cccc"> </td>
-<td>RobinEggBlue</td>
-<td>#FF00CCCC</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff007f"> </td>
-<td>Rose</td>
-<td>#FFFF007F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f9429e"> </td>
-<td>RoseBonbon</td>
-<td>#FFF9429E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#674846"> </td>
-<td>RoseEbony</td>
-<td>#FF674846</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b76e79"> </td>
-<td>RoseGold</td>
-<td>#FFB76E79</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e32636"> </td>
-<td>RoseMadder</td>
-<td>#FFE32636</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff66cc"> </td>
-<td>RosePink</td>
-<td>#FFFF66CC</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#aa98a9"> </td>
-<td>RoseQuartz</td>
-<td>#FFAA98A9</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#905d5d"> </td>
-<td>RoseTaupe</td>
-<td>#FF905D5D</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ab4e52"> </td>
-<td>RoseVale</td>
-<td>#FFAB4E52</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#65000b"> </td>
-<td>Rosewood</td>
-<td>#FF65000B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d40000"> </td>
-<td>RossoCorsa</td>
-<td>#FFD40000</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#0038a8"> </td>
-<td>RoyalAzure</td>
-<td>#FF0038A8</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#002366"> </td>
-<td>RoyalBlueTraditional</td>
-<td>#FF002366</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ca2c92"> </td>
-<td>RoyalFuchsia</td>
-<td>#FFCA2C92</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#7851a9"> </td>
-<td>RoyalPurple</td>
-<td>#FF7851A9</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e0115f"> </td>
-<td>Ruby</td>
-<td>#FFE0115F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff0028"> </td>
-<td>Ruddy</td>
-<td>#FFFF0028</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#bb6528"> </td>
-<td>RuddyBrown</td>
-<td>#FFBB6528</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e18e96"> </td>
-<td>RuddyPink</td>
-<td>#FFE18E96</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a81c07"> </td>
-<td>Rufous</td>
-<td>#FFA81C07</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#80461b"> </td>
-<td>Russet</td>
-<td>#FF80461B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b7410e"> </td>
-<td>Rust</td>
-<td>#FFB7410E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00563f"> </td>
-<td>SacramentoStateGreen</td>
-<td>#FF00563F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff6700"> </td>
-<td>SafetyOrangeBlazeOrange</td>
-<td>#FFFF6700</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f4c430"> </td>
-<td>Saffron</td>
-<td>#FFF4C430</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff8c69"> </td>
-<td>Salmon1</td>
-<td>#FFFF8C69</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff91a4"> </td>
-<td>SalmonPink</td>
-<td>#FFFF91A4</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c2b280"> </td>
-<td>Sand</td>
-<td>#FFC2B280</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#967117"> </td>
-<td>SandDune</td>
-<td>#FF967117</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ecd540"> </td>
-<td>Sandstorm</td>
-<td>#FFECD540</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#967117"> </td>
-<td>SandyTaupe</td>
-<td>#FF967117</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#92000a"> </td>
-<td>Sangria</td>
-<td>#FF92000A</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#507d2a"> </td>
-<td>SapGreen</td>
-<td>#FF507D2A</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#082567"> </td>
-<td>Sapphire</td>
-<td>#FF082567</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cba135"> </td>
-<td>SatinSheenGold</td>
-<td>#FFCBA135</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff2000"> </td>
-<td>Scarlet</td>
-<td>#FFFF2000</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffd800"> </td>
-<td>SchoolBusYellow</td>
-<td>#FFFFD800</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#76ff7a"> </td>
-<td>ScreaminGreen</td>
-<td>#FF76FF7A</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#321414"> </td>
-<td>SealBrown</td>
-<td>#FF321414</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffba00"> </td>
-<td>SelectiveYellow</td>
-<td>#FFFFBA00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#704214"> </td>
-<td>Sepia</td>
-<td>#FF704214</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#8a795d"> </td>
-<td>Shadow</td>
-<td>#FF8A795D</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#009e60"> </td>
-<td>ShamrockGreen</td>
-<td>#FF009E60</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fc0fc0"> </td>
-<td>ShockingPink</td>
-<td>#FFFC0FC0</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#882d17"> </td>
-<td>Sienna1</td>
-<td>#FF882D17</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cb410b"> </td>
-<td>Sinopia</td>
-<td>#FFCB410B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#007474"> </td>
-<td>Skobeloff</td>
-<td>#FF007474</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cf71af"> </td>
-<td>SkyMagenta</td>
-<td>#FFCF71AF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#003399"> </td>
-<td>SmaltDarkPowderBlue</td>
-<td>#FF003399</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#933d41"> </td>
-<td>SmokeyTopaz</td>
-<td>#FF933D41</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#100c08"> </td>
-<td>SmokyBlack</td>
-<td>#FF100C08</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#0fc0fc"> </td>
-<td>SpiroDiscoBall</td>
-<td>#FF0FC0FC</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fefdff"> </td>
-<td>SplashedWhite</td>
-<td>#FFFEFDFF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a7fc00"> </td>
-<td>SpringBud</td>
-<td>#FFA7FC00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#23297a"> </td>
-<td>St.PatrickSBlue</td>
-<td>#FF23297A</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fada5e"> </td>
-<td>StilDeGrainYellow</td>
-<td>#FFFADA5E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e4d96f"> </td>
-<td>Straw</td>
-<td>#FFE4D96F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffcc33"> </td>
-<td>Sunglow</td>
-<td>#FFFFCC33</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fad6a5"> </td>
-<td>Sunset</td>
-<td>#FFFAD6A5</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f94d00"> </td>
-<td>Tangelo</td>
-<td>#FFF94D00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f28500"> </td>
-<td>Tangerine</td>
-<td>#FFF28500</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffcc00"> </td>
-<td>TangerineYellow</td>
-<td>#FFFFCC00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#483c32"> </td>
-<td>Taupe</td>
-<td>#FF483C32</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#8b8589"> </td>
-<td>TaupeGray</td>
-<td>#FF8B8589</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d0f0c0"> </td>
-<td>TeaGreen</td>
-<td>#FFD0F0C0</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#367588"> </td>
-<td>TealBlue</td>
-<td>#FF367588</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#006d5b"> </td>
-<td>TealGreen</td>
-<td>#FF006D5B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f88379"> </td>
-<td>TeaRoseOrange</td>
-<td>#FFF88379</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f4c2c2"> </td>
-<td>TeaRoseRose</td>
-<td>#FFF4C2C2</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#cd5700"> </td>
-<td>TennéTawny</td>
-<td>#FFCD5700</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e2725b"> </td>
-<td>TerraCotta</td>
-<td>#FFE2725B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#de6fa1"> </td>
-<td>ThulianPink</td>
-<td>#FFDE6FA1</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fc89ac"> </td>
-<td>TickleMePink</td>
-<td>#FFFC89AC</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#0abab5"> </td>
-<td>TiffanyBlue</td>
-<td>#FF0ABAB5</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e08d3c"> </td>
-<td>TigerSEye</td>
-<td>#FFE08D3C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#dbd7d2"> </td>
-<td>Timberwolf</td>
-<td>#FFDBD7D2</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#eee600"> </td>
-<td>TitaniumYellow</td>
-<td>#FFEEE600</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#746cc0"> </td>
-<td>Toolbox</td>
-<td>#FF746CC0</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fd0e35"> </td>
-<td>TractorRed</td>
-<td>#FFFD0E35</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00755e"> </td>
-<td>TropicalRainForest</td>
-<td>#FF00755E</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#417dc1"> </td>
-<td>TuftsBlue</td>
-<td>#FF417DC1</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#deaa88"> </td>
-<td>Tumbleweed</td>
-<td>#FFDEAA88</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#b57281"> </td>
-<td>TurkishRose</td>
-<td>#FFB57281</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#30d5c8"> </td>
-<td>Turquoise1</td>
-<td>#FF30D5C8</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#00ffef"> </td>
-<td>TurquoiseBlue</td>
-<td>#FF00FFEF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a0d6b4"> </td>
-<td>TurquoiseGreen</td>
-<td>#FFA0D6B4</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#823535"> </td>
-<td>TuscanRed</td>
-<td>#FF823535</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#8a496b"> </td>
-<td>TwilightLavender</td>
-<td>#FF8A496B</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#66023c"> </td>
-<td>TyrianPurple</td>
-<td>#FF66023C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#0033aa"> </td>
-<td>UaBlue</td>
-<td>#FF0033AA</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d9004c"> </td>
-<td>UaRed</td>
-<td>#FFD9004C</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#8878c3"> </td>
-<td>Ube</td>
-<td>#FF8878C3</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#536895"> </td>
-<td>UclaBlue</td>
-<td>#FF536895</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffb300"> </td>
-<td>UclaGold</td>
-<td>#FFFFB300</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#3cd070"> </td>
-<td>UfoGreen</td>
-<td>#FF3CD070</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#120a8f"> </td>
-<td>Ultramarine</td>
-<td>#FF120A8F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#4166f5"> </td>
-<td>UltramarineBlue</td>
-<td>#FF4166F5</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff6fff"> </td>
-<td>UltraPink</td>
-<td>#FFFF6FFF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#635147"> </td>
-<td>Umber</td>
-<td>#FF635147</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#5b92e5"> </td>
-<td>UnitedNationsBlue</td>
-<td>#FF5B92E5</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffff66"> </td>
-<td>UnmellowYellow</td>
-<td>#FFFFFF66</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#014421"> </td>
-<td>UpForestGreen</td>
-<td>#FF014421</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#7b1113"> </td>
-<td>UpMaroon</td>
-<td>#FF7B1113</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ae2029"> </td>
-<td>UpsdellRed</td>
-<td>#FFAE2029</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e1ad21"> </td>
-<td>Urobilin</td>
-<td>#FFE1AD21</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#990000"> </td>
-<td>UscCardinal</td>
-<td>#FF990000</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffcc00"> </td>
-<td>UscGold</td>
-<td>#FFFFCC00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#d3003f"> </td>
-<td>UtahCrimson</td>
-<td>#FFD3003F</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#f3e5ab"> </td>
-<td>Vanilla</td>
-<td>#FFF3E5AB</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c5b358"> </td>
-<td>VegasGold</td>
-<td>#FFC5B358</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c80815"> </td>
-<td>VenetianRed</td>
-<td>#FFC80815</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#43b3ae"> </td>
-<td>Verdigris</td>
-<td>#FF43B3AE</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#e34234"> </td>
-<td>Vermilion</td>
-<td>#FFE34234</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a020f0"> </td>
-<td>Veronica</td>
-<td>#FFA020F0</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#8f00ff"> </td>
-<td>Violet1</td>
-<td>#FF8F00FF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#7f00ff"> </td>
-<td>VioletColorWheel</td>
-<td>#FF7F00FF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#8601af"> </td>
-<td>VioletRyb</td>
-<td>#FF8601AF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#40826d"> </td>
-<td>Viridian</td>
-<td>#FF40826D</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#922724"> </td>
-<td>VividAuburn</td>
-<td>#FF922724</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#9f1d35"> </td>
-<td>VividBurgundy</td>
-<td>#FF9F1D35</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#da1d81"> </td>
-<td>VividCerise</td>
-<td>#FFDA1D81</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffa089"> </td>
-<td>VividTangerine</td>
-<td>#FFFFA089</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#9f00ff"> </td>
-<td>VividViolet</td>
-<td>#FF9F00FF</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#004242"> </td>
-<td>WarmBlack</td>
-<td>#FF004242</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#645452"> </td>
-<td>Wenge</td>
-<td>#FF645452</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#a2add0"> </td>
-<td>WildBlueYonder</td>
-<td>#FFA2ADD0</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ff43a4"> </td>
-<td>WildStrawberry</td>
-<td>#FFFF43A4</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fc6c85"> </td>
-<td>WildWatermelon</td>
-<td>#FFFC6C85</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#c9a0dc"> </td>
-<td>Wisteria</td>
-<td>#FFC9A0DC</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#738678"> </td>
-<td>Xanadu</td>
-<td>#FF738678</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#0f4d92"> </td>
-<td>YaleBlue</td>
-<td>#FF0F4D92</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#efcc00"> </td>
-<td>YellowMunsell</td>
-<td>#FFEFCC00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffd300"> </td>
-<td>YellowNcs</td>
-<td>#FFFFD300</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#ffef00"> </td>
-<td>YellowProcess</td>
-<td>#FFFFEF00</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#fefe33"> </td>
-<td>YellowRyb</td>
-<td>#FFFEFE33</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#0014a8"> </td>
-<td>Zaffre</td>
-<td>#FF0014A8</td>
-<td>N</td>
-</tr>
-<tr>
-<td width="75px" style="background-color:#2c1608"> </td>
-<td>ZinnwalditeBrown</td>
-<td>#FF2C1608</td>
-<td>N</td>
-</tr>
-</tbody>
-</table>
+
+| Color | Color Name | Html Color | Is Known |
+| ----- | ---------- | ---------- | -------- |
+| ![AliceBlue](https://dummyimage.com/80x20/f0f8ff/f0f8ff.png) | AliceBlue | #FFF0F8FF | Y |
+| ![AntiqueWhite](https://dummyimage.com/80x20/faebd7/faebd7.png) | AntiqueWhite | #FFFAEBD7 | Y |
+| ![Aqua](https://dummyimage.com/80x20/00ffff/00ffff.png) | Aqua | #FF00FFFF | Y |
+| ![Aquamarine](https://dummyimage.com/80x20/7fffd4/7fffd4.png) | Aquamarine | #FF7FFFD4 | Y |
+| ![Azure](https://dummyimage.com/80x20/f0ffff/f0ffff.png) | Azure | #FFF0FFFF | Y |
+| ![Beige](https://dummyimage.com/80x20/f5f5dc/f5f5dc.png) | Beige | #FFF5F5DC | Y |
+| ![Bisque](https://dummyimage.com/80x20/ffe4c4/ffe4c4.png) | Bisque | #FFFFE4C4 | Y |
+| ![Black](https://dummyimage.com/80x20/000000/000000.png) | Black | #FF000000 | Y |
+| ![BlanchedAlmond](https://dummyimage.com/80x20/ffebcd/ffebcd.png) | BlanchedAlmond | #FFFFEBCD | Y |
+| ![Blue](https://dummyimage.com/80x20/0000ff/0000ff.png) | Blue | #FF0000FF | Y |
+| ![BlueViolet](https://dummyimage.com/80x20/8a2be2/8a2be2.png) | BlueViolet | #FF8A2BE2 | Y |
+| ![Brown](https://dummyimage.com/80x20/a52a2a/a52a2a.png) | Brown | #FFA52A2A | Y |
+| ![BurlyWood](https://dummyimage.com/80x20/deb887/deb887.png) | BurlyWood | #FFDEB887 | Y |
+| ![CadetBlue](https://dummyimage.com/80x20/5f9ea0/5f9ea0.png) | CadetBlue | #FF5F9EA0 | Y |
+| ![Chartreuse](https://dummyimage.com/80x20/7fff00/7fff00.png) | Chartreuse | #FF7FFF00 | Y |
+| ![Chocolate](https://dummyimage.com/80x20/d2691e/d2691e.png) | Chocolate | #FFD2691E | Y |
+| ![Coral](https://dummyimage.com/80x20/ff7f50/ff7f50.png) | Coral | #FFFF7F50 | Y |
+| ![CornflowerBlue](https://dummyimage.com/80x20/6495ed/6495ed.png) | CornflowerBlue | #FF6495ED | Y |
+| ![Cornsilk](https://dummyimage.com/80x20/fff8dc/fff8dc.png) | Cornsilk | #FFFFF8DC | Y |
+| ![Crimson](https://dummyimage.com/80x20/dc143c/dc143c.png) | Crimson | #FFDC143C | Y |
+| ![Cyan](https://dummyimage.com/80x20/00ffff/00ffff.png) | Cyan | #FF00FFFF | Y |
+| ![DarkBlue](https://dummyimage.com/80x20/00008b/00008b.png) | DarkBlue | #FF00008B | Y |
+| ![DarkCyan](https://dummyimage.com/80x20/008b8b/008b8b.png) | DarkCyan | #FF008B8B | Y |
+| ![DarkGoldenrod](https://dummyimage.com/80x20/b8860b/b8860b.png) | DarkGoldenrod | #FFB8860B | Y |
+| ![DarkGray](https://dummyimage.com/80x20/a9a9a9/a9a9a9.png) | DarkGray | #FFA9A9A9 | Y |
+| ![DarkGreen](https://dummyimage.com/80x20/006400/006400.png) | DarkGreen | #FF006400 | Y |
+| ![DarkKhaki](https://dummyimage.com/80x20/bdb76b/bdb76b.png) | DarkKhaki | #FFBDB76B | Y |
+| ![DarkMagenta](https://dummyimage.com/80x20/8b008b/8b008b.png) | DarkMagenta | #FF8B008B | Y |
+| ![DarkOliveGreen](https://dummyimage.com/80x20/556b2f/556b2f.png) | DarkOliveGreen | #FF556B2F | Y |
+| ![DarkOrange](https://dummyimage.com/80x20/ff8c00/ff8c00.png) | DarkOrange | #FFFF8C00 | Y |
+| ![DarkOrchid](https://dummyimage.com/80x20/9932cc/9932cc.png) | DarkOrchid | #FF9932CC | Y |
+| ![DarkRed](https://dummyimage.com/80x20/8b0000/8b0000.png) | DarkRed | #FF8B0000 | Y |
+| ![DarkSalmon](https://dummyimage.com/80x20/e9967a/e9967a.png) | DarkSalmon | #FFE9967A | Y |
+| ![DarkSeaGreen](https://dummyimage.com/80x20/8fbc8b/8fbc8b.png) | DarkSeaGreen | #FF8FBC8B | Y |
+| ![DarkSlateBlue](https://dummyimage.com/80x20/483d8b/483d8b.png) | DarkSlateBlue | #FF483D8B | Y |
+| ![DarkSlateGray](https://dummyimage.com/80x20/2f4f4f/2f4f4f.png) | DarkSlateGray | #FF2F4F4F | Y |
+| ![DarkTurquoise](https://dummyimage.com/80x20/00ced1/00ced1.png) | DarkTurquoise | #FF00CED1 | Y |
+| ![DarkViolet](https://dummyimage.com/80x20/9400d3/9400d3.png) | DarkViolet | #FF9400D3 | Y |
+| ![DeepPink](https://dummyimage.com/80x20/ff1493/ff1493.png) | DeepPink | #FFFF1493 | Y |
+| ![DeepSkyBlue](https://dummyimage.com/80x20/00bfff/00bfff.png) | DeepSkyBlue | #FF00BFFF | Y |
+| ![DimGray](https://dummyimage.com/80x20/696969/696969.png) | DimGray | #FF696969 | Y |
+| ![DodgerBlue](https://dummyimage.com/80x20/1e90ff/1e90ff.png) | DodgerBlue | #FF1E90FF | Y |
+| ![Firebrick](https://dummyimage.com/80x20/b22222/b22222.png) | Firebrick | #FFB22222 | Y |
+| ![FloralWhite](https://dummyimage.com/80x20/fffaf0/fffaf0.png) | FloralWhite | #FFFFFAF0 | Y |
+| ![ForestGreen](https://dummyimage.com/80x20/228b22/228b22.png) | ForestGreen | #FF228B22 | Y |
+| ![Fuchsia](https://dummyimage.com/80x20/ff00ff/ff00ff.png) | Fuchsia | #FFFF00FF | Y |
+| ![Gainsboro](https://dummyimage.com/80x20/dcdcdc/dcdcdc.png) | Gainsboro | #FFDCDCDC | Y |
+| ![GhostWhite](https://dummyimage.com/80x20/f8f8ff/f8f8ff.png) | GhostWhite | #FFF8F8FF | Y |
+| ![Gold](https://dummyimage.com/80x20/ffd700/ffd700.png) | Gold | #FFFFD700 | Y |
+| ![Goldenrod](https://dummyimage.com/80x20/daa520/daa520.png) | Goldenrod | #FFDAA520 | Y |
+| ![GradientActiveCaption](https://dummyimage.com/80x20/b9d1ea/b9d1ea.png) | GradientActiveCaption | #FFB9D1EA | Y |
+| ![GradientInactiveCaption](https://dummyimage.com/80x20/d7e4f2/d7e4f2.png) | GradientInactiveCaption | #FFD7E4F2 | Y |
+| ![Gray](https://dummyimage.com/80x20/808080/808080.png) | Gray | #FF808080 | Y |
+| ![Green](https://dummyimage.com/80x20/008000/008000.png) | Green | #FF008000 | Y |
+| ![GreenYellow](https://dummyimage.com/80x20/adff2f/adff2f.png) | GreenYellow | #FFADFF2F | Y |
+| ![Honeydew](https://dummyimage.com/80x20/f0fff0/f0fff0.png) | Honeydew | #FFF0FFF0 | Y |
+| ![HotPink](https://dummyimage.com/80x20/ff69b4/ff69b4.png) | HotPink | #FFFF69B4 | Y |
+| ![IndianRed](https://dummyimage.com/80x20/cd5c5c/cd5c5c.png) | IndianRed | #FFCD5C5C | Y |
+| ![Indigo](https://dummyimage.com/80x20/4b0082/4b0082.png) | Indigo | #FF4B0082 | Y |
+| ![Ivory](https://dummyimage.com/80x20/fffff0/fffff0.png) | Ivory | #FFFFFFF0 | Y |
+| ![Khaki](https://dummyimage.com/80x20/f0e68c/f0e68c.png) | Khaki | #FFF0E68C | Y |
+| ![Lavender](https://dummyimage.com/80x20/e6e6fa/e6e6fa.png) | Lavender | #FFE6E6FA | Y |
+| ![LavenderBlush](https://dummyimage.com/80x20/fff0f5/fff0f5.png) | LavenderBlush | #FFFFF0F5 | Y |
+| ![LawnGreen](https://dummyimage.com/80x20/7cfc00/7cfc00.png) | LawnGreen | #FF7CFC00 | Y |
+| ![LemonChiffon](https://dummyimage.com/80x20/fffacd/fffacd.png) | LemonChiffon | #FFFFFACD | Y |
+| ![LightBlue](https://dummyimage.com/80x20/add8e6/add8e6.png) | LightBlue | #FFADD8E6 | Y |
+| ![LightCoral](https://dummyimage.com/80x20/f08080/f08080.png) | LightCoral | #FFF08080 | Y |
+| ![LightCyan](https://dummyimage.com/80x20/e0ffff/e0ffff.png) | LightCyan | #FFE0FFFF | Y |
+| ![LightGoldenrodYellow](https://dummyimage.com/80x20/fafad2/fafad2.png) | LightGoldenrodYellow | #FFFAFAD2 | Y |
+| ![LightGray](https://dummyimage.com/80x20/d3d3d3/d3d3d3.png) | LightGray | #FFD3D3D3 | Y |
+| ![LightGreen](https://dummyimage.com/80x20/90ee90/90ee90.png) | LightGreen | #FF90EE90 | Y |
+| ![LightPink](https://dummyimage.com/80x20/ffb6c1/ffb6c1.png) | LightPink | #FFFFB6C1 | Y |
+| ![LightSalmon](https://dummyimage.com/80x20/ffa07a/ffa07a.png) | LightSalmon | #FFFFA07A | Y |
+| ![LightSeaGreen](https://dummyimage.com/80x20/20b2aa/20b2aa.png) | LightSeaGreen | #FF20B2AA | Y |
+| ![LightSkyBlue](https://dummyimage.com/80x20/87cefa/87cefa.png) | LightSkyBlue | #FF87CEFA | Y |
+| ![LightSlateGray](https://dummyimage.com/80x20/778899/778899.png) | LightSlateGray | #FF778899 | Y |
+| ![LightSteelBlue](https://dummyimage.com/80x20/b0c4de/b0c4de.png) | LightSteelBlue | #FFB0C4DE | Y |
+| ![LightYellow](https://dummyimage.com/80x20/ffffe0/ffffe0.png) | LightYellow | #FFFFFFE0 | Y |
+| ![Lime](https://dummyimage.com/80x20/00ff00/00ff00.png) | Lime | #FF00FF00 | Y |
+| ![LimeGreen](https://dummyimage.com/80x20/32cd32/32cd32.png) | LimeGreen | #FF32CD32 | Y |
+| ![Linen](https://dummyimage.com/80x20/faf0e6/faf0e6.png) | Linen | #FFFAF0E6 | Y |
+| ![Magenta](https://dummyimage.com/80x20/ff00ff/ff00ff.png) | Magenta | #FFFF00FF | Y |
+| ![Maroon](https://dummyimage.com/80x20/800000/800000.png) | Maroon | #FF800000 | Y |
+| ![MediumAquamarine](https://dummyimage.com/80x20/66cdaa/66cdaa.png) | MediumAquamarine | #FF66CDAA | Y |
+| ![MediumBlue](https://dummyimage.com/80x20/0000cd/0000cd.png) | MediumBlue | #FF0000CD | Y |
+| ![MediumOrchid](https://dummyimage.com/80x20/ba55d3/ba55d3.png) | MediumOrchid | #FFBA55D3 | Y |
+| ![MediumPurple](https://dummyimage.com/80x20/9370db/9370db.png) | MediumPurple | #FF9370DB | Y |
+| ![MediumSeaGreen](https://dummyimage.com/80x20/3cb371/3cb371.png) | MediumSeaGreen | #FF3CB371 | Y |
+| ![MediumSlateBlue](https://dummyimage.com/80x20/7b68ee/7b68ee.png) | MediumSlateBlue | #FF7B68EE | Y |
+| ![MediumSpringGreen](https://dummyimage.com/80x20/00fa9a/00fa9a.png) | MediumSpringGreen | #FF00FA9A | Y |
+| ![MediumTurquoise](https://dummyimage.com/80x20/48d1cc/48d1cc.png) | MediumTurquoise | #FF48D1CC | Y |
+| ![MediumVioletRed](https://dummyimage.com/80x20/c71585/c71585.png) | MediumVioletRed | #FFC71585 | Y |
+| ![MenuBar](https://dummyimage.com/80x20/f0f0f0/f0f0f0.png) | MenuBar | #FFF0F0F0 | Y |
+| ![MenuHighlight](https://dummyimage.com/80x20/3399ff/3399ff.png) | MenuHighlight | #FF3399FF | Y |
+| ![MidnightBlue](https://dummyimage.com/80x20/191970/191970.png) | MidnightBlue | #FF191970 | Y |
+| ![MintCream](https://dummyimage.com/80x20/f5fffa/f5fffa.png) | MintCream | #FFF5FFFA | Y |
+| ![MistyRose](https://dummyimage.com/80x20/ffe4e1/ffe4e1.png) | MistyRose | #FFFFE4E1 | Y |
+| ![Moccasin](https://dummyimage.com/80x20/ffe4b5/ffe4b5.png) | Moccasin | #FFFFE4B5 | Y |
+| ![NavajoWhite](https://dummyimage.com/80x20/ffdead/ffdead.png) | NavajoWhite | #FFFFDEAD | Y |
+| ![Navy](https://dummyimage.com/80x20/000080/000080.png) | Navy | #FF000080 | Y |
+| ![OldLace](https://dummyimage.com/80x20/fdf5e6/fdf5e6.png) | OldLace | #FFFDF5E6 | Y |
+| ![Olive](https://dummyimage.com/80x20/808000/808000.png) | Olive | #FF808000 | Y |
+| ![OliveDrab](https://dummyimage.com/80x20/6b8e23/6b8e23.png) | OliveDrab | #FF6B8E23 | Y |
+| ![Orange](https://dummyimage.com/80x20/ffa500/ffa500.png) | Orange | #FFFFA500 | Y |
+| ![OrangeRed](https://dummyimage.com/80x20/ff4500/ff4500.png) | OrangeRed | #FFFF4500 | Y |
+| ![Orchid](https://dummyimage.com/80x20/da70d6/da70d6.png) | Orchid | #FFDA70D6 | Y |
+| ![PaleGoldenrod](https://dummyimage.com/80x20/eee8aa/eee8aa.png) | PaleGoldenrod | #FFEEE8AA | Y |
+| ![PaleGreen](https://dummyimage.com/80x20/98fb98/98fb98.png) | PaleGreen | #FF98FB98 | Y |
+| ![PaleTurquoise](https://dummyimage.com/80x20/afeeee/afeeee.png) | PaleTurquoise | #FFAFEEEE | Y |
+| ![PaleVioletRed](https://dummyimage.com/80x20/db7093/db7093.png) | PaleVioletRed | #FFDB7093 | Y |
+| ![PapayaWhip](https://dummyimage.com/80x20/ffefd5/ffefd5.png) | PapayaWhip | #FFFFEFD5 | Y |
+| ![PeachPuff](https://dummyimage.com/80x20/ffdab9/ffdab9.png) | PeachPuff | #FFFFDAB9 | Y |
+| ![Peru](https://dummyimage.com/80x20/cd853f/cd853f.png) | Peru | #FFCD853F | Y |
+| ![Pink](https://dummyimage.com/80x20/ffc0cb/ffc0cb.png) | Pink | #FFFFC0CB | Y |
+| ![Plum](https://dummyimage.com/80x20/dda0dd/dda0dd.png) | Plum | #FFDDA0DD | Y |
+| ![PowderBlue](https://dummyimage.com/80x20/b0e0e6/b0e0e6.png) | PowderBlue | #FFB0E0E6 | Y |
+| ![Purple](https://dummyimage.com/80x20/800080/800080.png) | Purple | #FF800080 | Y |
+| ![Red](https://dummyimage.com/80x20/ff0000/ff0000.png) | Red | #FFFF0000 | Y |
+| ![RosyBrown](https://dummyimage.com/80x20/bc8f8f/bc8f8f.png) | RosyBrown | #FFBC8F8F | Y |
+| ![RoyalBlue](https://dummyimage.com/80x20/4169e1/4169e1.png) | RoyalBlue | #FF4169E1 | Y |
+| ![SaddleBrown](https://dummyimage.com/80x20/8b4513/8b4513.png) | SaddleBrown | #FF8B4513 | Y |
+| ![Salmon](https://dummyimage.com/80x20/fa8072/fa8072.png) | Salmon | #FFFA8072 | Y |
+| ![SandyBrown](https://dummyimage.com/80x20/f4a460/f4a460.png) | SandyBrown | #FFF4A460 | Y |
+| ![SeaGreen](https://dummyimage.com/80x20/2e8b57/2e8b57.png) | SeaGreen | #FF2E8B57 | Y |
+| ![SeaShell](https://dummyimage.com/80x20/fff5ee/fff5ee.png) | SeaShell | #FFFFF5EE | Y |
+| ![SeaShell1](https://dummyimage.com/80x20/fff5ee/fff5ee.png) | SeaShell1 | #FFFFF5EE | Y |
+| ![Sienna](https://dummyimage.com/80x20/a0522d/a0522d.png) | Sienna | #FFA0522D | Y |
+| ![Silver](https://dummyimage.com/80x20/c0c0c0/c0c0c0.png) | Silver | #FFC0C0C0 | Y |
+| ![SkyBlue](https://dummyimage.com/80x20/87ceeb/87ceeb.png) | SkyBlue | #FF87CEEB | Y |
+| ![SlateBlue](https://dummyimage.com/80x20/6a5acd/6a5acd.png) | SlateBlue | #FF6A5ACD | Y |
+| ![SlateGray](https://dummyimage.com/80x20/708090/708090.png) | SlateGray | #FF708090 | Y |
+| ![Snow](https://dummyimage.com/80x20/fffafa/fffafa.png) | Snow | #FFFFFAFA | Y |
+| ![SpringGreen](https://dummyimage.com/80x20/00ff7f/00ff7f.png) | SpringGreen | #FF00FF7F | Y |
+| ![SteelBlue](https://dummyimage.com/80x20/4682b4/4682b4.png) | SteelBlue | #FF4682B4 | Y |
+| ![Tan](https://dummyimage.com/80x20/d2b48c/d2b48c.png) | Tan | #FFD2B48C | Y |
+| ![Teal](https://dummyimage.com/80x20/008080/008080.png) | Teal | #FF008080 | Y |
+| ![Thistle](https://dummyimage.com/80x20/d8bfd8/d8bfd8.png) | Thistle | #FFD8BFD8 | Y |
+| ![Tomato](https://dummyimage.com/80x20/ff6347/ff6347.png) | Tomato | #FFFF6347 | Y |
+| ![Turquoise](https://dummyimage.com/80x20/40e0d0/40e0d0.png) | Turquoise | #FF40E0D0 | Y |
+| ![Violet](https://dummyimage.com/80x20/ee82ee/ee82ee.png) | Violet | #FFEE82EE | Y |
+| ![Wheat](https://dummyimage.com/80x20/f5deb3/f5deb3.png) | Wheat | #FFF5DEB3 | Y |
+| ![White](https://dummyimage.com/80x20/ffffff/ffffff.png) | White | #FFFFFFFF | Y |
+| ![WhiteSmoke](https://dummyimage.com/80x20/f5f5f5/f5f5f5.png) | WhiteSmoke | #FFF5F5F5 | Y |
+| ![Yellow](https://dummyimage.com/80x20/ffff00/ffff00.png) | Yellow | #FFFFFF00 | Y |
+| ![YellowGreen](https://dummyimage.com/80x20/9acd32/9acd32.png) | YellowGreen | #FF9ACD32 | Y |
+| ![AirForceBlue](https://dummyimage.com/80x20/5d8aa8/5d8aa8.png) | AirForceBlue | #FF5D8AA8 | N |
+| ![Alizarin](https://dummyimage.com/80x20/e32636/e32636.png) | Alizarin | #FFE32636 | N |
+| ![Almond](https://dummyimage.com/80x20/efdecd/efdecd.png) | Almond | #FFEFDECD | N |
+| ![Amaranth](https://dummyimage.com/80x20/e52b50/e52b50.png) | Amaranth | #FFE52B50 | N |
+| ![Amber](https://dummyimage.com/80x20/ffbf00/ffbf00.png) | Amber | #FFFFBF00 | N |
+| ![AmberSaeEce](https://dummyimage.com/80x20/ff7e00/ff7e00.png) | AmberSaeEce | #FFFF7E00 | N |
+| ![AmericanRose](https://dummyimage.com/80x20/ff033e/ff033e.png) | AmericanRose | #FFFF033E | N |
+| ![Amethyst](https://dummyimage.com/80x20/9966cc/9966cc.png) | Amethyst | #FF9966CC | N |
+| ![AntiFlashWhite](https://dummyimage.com/80x20/f2f3f4/f2f3f4.png) | AntiFlashWhite | #FFF2F3F4 | N |
+| ![AntiqueBrass](https://dummyimage.com/80x20/cd9575/cd9575.png) | AntiqueBrass | #FFCD9575 | N |
+| ![AntiqueFuchsia](https://dummyimage.com/80x20/915c83/915c83.png) | AntiqueFuchsia | #FF915C83 | N |
+| ![AppleGreen](https://dummyimage.com/80x20/8db600/8db600.png) | AppleGreen | #FF8DB600 | N |
+| ![Apricot](https://dummyimage.com/80x20/fbceb1/fbceb1.png) | Apricot | #FFFBCEB1 | N |
+| ![Aquamarine1](https://dummyimage.com/80x20/7fffd0/7fffd0.png) | Aquamarine1 | #FF7FFFD0 | N |
+| ![ArmyGreen](https://dummyimage.com/80x20/4b5320/4b5320.png) | ArmyGreen | #FF4B5320 | N |
+| ![Arsenic](https://dummyimage.com/80x20/3b444b/3b444b.png) | Arsenic | #FF3B444B | N |
+| ![ArylideYellow](https://dummyimage.com/80x20/e9d66b/e9d66b.png) | ArylideYellow | #FFE9D66B | N |
+| ![AshGrey](https://dummyimage.com/80x20/b2beb5/b2beb5.png) | AshGrey | #FFB2BEB5 | N |
+| ![Asparagus](https://dummyimage.com/80x20/87a96b/87a96b.png) | Asparagus | #FF87A96B | N |
+| ![AtomicTangerine](https://dummyimage.com/80x20/ff9966/ff9966.png) | AtomicTangerine | #FFFF9966 | N |
+| ![Auburn](https://dummyimage.com/80x20/6d351a/6d351a.png) | Auburn | #FF6D351A | N |
+| ![Aureolin](https://dummyimage.com/80x20/fdee00/fdee00.png) | Aureolin | #FFFDEE00 | N |
+| ![Aurometalsaurus](https://dummyimage.com/80x20/6e7f80/6e7f80.png) | Aurometalsaurus | #FF6E7F80 | N |
+| ![Awesome](https://dummyimage.com/80x20/ff2052/ff2052.png) | Awesome | #FFFF2052 | N |
+| ![AzureColorWheel](https://dummyimage.com/80x20/007fff/007fff.png) | AzureColorWheel | #FF007FFF | N |
+| ![BabyBlue](https://dummyimage.com/80x20/89cff0/89cff0.png) | BabyBlue | #FF89CFF0 | N |
+| ![BabyBlueEyes](https://dummyimage.com/80x20/a1caf1/a1caf1.png) | BabyBlueEyes | #FFA1CAF1 | N |
+| ![BabyPink](https://dummyimage.com/80x20/f4c2c2/f4c2c2.png) | BabyPink | #FFF4C2C2 | N |
+| ![BallBlue](https://dummyimage.com/80x20/21abcd/21abcd.png) | BallBlue | #FF21ABCD | N |
+| ![BananaMania](https://dummyimage.com/80x20/fae7b5/fae7b5.png) | BananaMania | #FFFAE7B5 | N |
+| ![BattleshipGrey](https://dummyimage.com/80x20/848482/848482.png) | BattleshipGrey | #FF848482 | N |
+| ![Bazaar](https://dummyimage.com/80x20/98777b/98777b.png) | Bazaar | #FF98777B | N |
+| ![BeauBlue](https://dummyimage.com/80x20/bcd4e6/bcd4e6.png) | BeauBlue | #FFBCD4E6 | N |
+| ![Beaver](https://dummyimage.com/80x20/9f8170/9f8170.png) | Beaver | #FF9F8170 | N |
+| ![Bistre](https://dummyimage.com/80x20/3d2b1f/3d2b1f.png) | Bistre | #FF3D2B1F | N |
+| ![Bittersweet](https://dummyimage.com/80x20/fe6f5e/fe6f5e.png) | Bittersweet | #FFFE6F5E | N |
+| ![BleuDeFrance](https://dummyimage.com/80x20/318ce7/318ce7.png) | BleuDeFrance | #FF318CE7 | N |
+| ![BlizzardBlue](https://dummyimage.com/80x20/ace5ee/ace5ee.png) | BlizzardBlue | #FFACE5EE | N |
+| ![Blond](https://dummyimage.com/80x20/faf0be/faf0be.png) | Blond | #FFFAF0BE | N |
+| ![BlueBell](https://dummyimage.com/80x20/a2a2d0/a2a2d0.png) | BlueBell | #FFA2A2D0 | N |
+| ![BlueGray](https://dummyimage.com/80x20/6699cc/6699cc.png) | BlueGray | #FF6699CC | N |
+| ![BlueGreen](https://dummyimage.com/80x20/00dddd/00dddd.png) | BlueGreen | #FF00DDDD | N |
+| ![BluePigment](https://dummyimage.com/80x20/333399/333399.png) | BluePigment | #FF333399 | N |
+| ![BlueRyb](https://dummyimage.com/80x20/0247fe/0247fe.png) | BlueRyb | #FF0247FE | N |
+| ![Blush](https://dummyimage.com/80x20/de5d83/de5d83.png) | Blush | #FFDE5D83 | N |
+| ![Bole](https://dummyimage.com/80x20/79443b/79443b.png) | Bole | #FF79443B | N |
+| ![BondiBlue](https://dummyimage.com/80x20/0095b6/0095b6.png) | BondiBlue | #FF0095B6 | N |
+| ![BostonUniversityRed](https://dummyimage.com/80x20/cc0000/cc0000.png) | BostonUniversityRed | #FFCC0000 | N |
+| ![BrandeisBlue](https://dummyimage.com/80x20/0070ff/0070ff.png) | BrandeisBlue | #FF0070FF | N |
+| ![Brass](https://dummyimage.com/80x20/b5a642/b5a642.png) | Brass | #FFB5A642 | N |
+| ![BrickRed](https://dummyimage.com/80x20/cb4154/cb4154.png) | BrickRed | #FFCB4154 | N |
+| ![BrightCerulean](https://dummyimage.com/80x20/1dacd6/1dacd6.png) | BrightCerulean | #FF1DACD6 | N |
+| ![BrightGreen](https://dummyimage.com/80x20/66ff00/66ff00.png) | BrightGreen | #FF66FF00 | N |
+| ![BrightLavender](https://dummyimage.com/80x20/bf94e4/bf94e4.png) | BrightLavender | #FFBF94E4 | N |
+| ![BrightMaroon](https://dummyimage.com/80x20/c32148/c32148.png) | BrightMaroon | #FFC32148 | N |
+| ![BrightPink](https://dummyimage.com/80x20/ff007f/ff007f.png) | BrightPink | #FFFF007F | N |
+| ![BrightTurquoise](https://dummyimage.com/80x20/08e8de/08e8de.png) | BrightTurquoise | #FF08E8DE | N |
+| ![BrightUbe](https://dummyimage.com/80x20/d19fe8/d19fe8.png) | BrightUbe | #FFD19FE8 | N |
+| ![BrilliantLavender](https://dummyimage.com/80x20/f4bbff/f4bbff.png) | BrilliantLavender | #FFF4BBFF | N |
+| ![BrilliantRose](https://dummyimage.com/80x20/ff55a3/ff55a3.png) | BrilliantRose | #FFFF55A3 | N |
+| ![BrinkPink](https://dummyimage.com/80x20/fb607f/fb607f.png) | BrinkPink | #FFFB607F | N |
+| ![BritishRacingGreen](https://dummyimage.com/80x20/004225/004225.png) | BritishRacingGreen | #FF004225 | N |
+| ![Bronze](https://dummyimage.com/80x20/cd7f32/cd7f32.png) | Bronze | #FFCD7F32 | N |
+| ![BrownTraditional](https://dummyimage.com/80x20/964b00/964b00.png) | BrownTraditional | #FF964B00 | N |
+| ![BubbleGum](https://dummyimage.com/80x20/ffc1cc/ffc1cc.png) | BubbleGum | #FFFFC1CC | N |
+| ![Bubbles](https://dummyimage.com/80x20/e7feff/e7feff.png) | Bubbles | #FFE7FEFF | N |
+| ![Buff](https://dummyimage.com/80x20/f0dc82/f0dc82.png) | Buff | #FFF0DC82 | N |
+| ![BulgarianRose](https://dummyimage.com/80x20/480607/480607.png) | BulgarianRose | #FF480607 | N |
+| ![Burgundy](https://dummyimage.com/80x20/800020/800020.png) | Burgundy | #FF800020 | N |
+| ![BurntOrange](https://dummyimage.com/80x20/cc5500/cc5500.png) | BurntOrange | #FFCC5500 | N |
+| ![BurntSienna](https://dummyimage.com/80x20/e97451/e97451.png) | BurntSienna | #FFE97451 | N |
+| ![BurntUmber](https://dummyimage.com/80x20/8a3324/8a3324.png) | BurntUmber | #FF8A3324 | N |
+| ![Byzantine](https://dummyimage.com/80x20/bd33a4/bd33a4.png) | Byzantine | #FFBD33A4 | N |
+| ![Byzantium](https://dummyimage.com/80x20/702963/702963.png) | Byzantium | #FF702963 | N |
+| ![Cadet](https://dummyimage.com/80x20/536872/536872.png) | Cadet | #FF536872 | N |
+| ![CadetGrey](https://dummyimage.com/80x20/91a3b0/91a3b0.png) | CadetGrey | #FF91A3B0 | N |
+| ![CadmiumGreen](https://dummyimage.com/80x20/006b3c/006b3c.png) | CadmiumGreen | #FF006B3C | N |
+| ![CadmiumOrange](https://dummyimage.com/80x20/ed872d/ed872d.png) | CadmiumOrange | #FFED872D | N |
+| ![CadmiumRed](https://dummyimage.com/80x20/e30022/e30022.png) | CadmiumRed | #FFE30022 | N |
+| ![CadmiumYellow](https://dummyimage.com/80x20/fff600/fff600.png) | CadmiumYellow | #FFFFF600 | N |
+| ![CalPolyPomonaGreen](https://dummyimage.com/80x20/1e4d2b/1e4d2b.png) | CalPolyPomonaGreen | #FF1E4D2B | N |
+| ![CambridgeBlue](https://dummyimage.com/80x20/a3c1ad/a3c1ad.png) | CambridgeBlue | #FFA3C1AD | N |
+| ![Camel](https://dummyimage.com/80x20/c19a6b/c19a6b.png) | Camel | #FFC19A6B | N |
+| ![CamouflageGreen](https://dummyimage.com/80x20/78866b/78866b.png) | CamouflageGreen | #FF78866B | N |
+| ![CanaryYellow](https://dummyimage.com/80x20/ffef00/ffef00.png) | CanaryYellow | #FFFFEF00 | N |
+| ![CandyAppleRed](https://dummyimage.com/80x20/ff0800/ff0800.png) | CandyAppleRed | #FFFF0800 | N |
+| ![CandyPink](https://dummyimage.com/80x20/e4717a/e4717a.png) | CandyPink | #FFE4717A | N |
+| ![CaputMortuum](https://dummyimage.com/80x20/592720/592720.png) | CaputMortuum | #FF592720 | N |
+| ![Cardinal](https://dummyimage.com/80x20/c41e3a/c41e3a.png) | Cardinal | #FFC41E3A | N |
+| ![CaribbeanGreen](https://dummyimage.com/80x20/00cc99/00cc99.png) | CaribbeanGreen | #FF00CC99 | N |
+| ![Carmine](https://dummyimage.com/80x20/960018/960018.png) | Carmine | #FF960018 | N |
+| ![CarminePink](https://dummyimage.com/80x20/eb4c42/eb4c42.png) | CarminePink | #FFEB4C42 | N |
+| ![CarmineRed](https://dummyimage.com/80x20/ff0038/ff0038.png) | CarmineRed | #FFFF0038 | N |
+| ![CarnationPink](https://dummyimage.com/80x20/ffa6c9/ffa6c9.png) | CarnationPink | #FFFFA6C9 | N |
+| ![Carnelian](https://dummyimage.com/80x20/b31b1b/b31b1b.png) | Carnelian | #FFB31B1B | N |
+| ![CarolinaBlue](https://dummyimage.com/80x20/99badd/99badd.png) | CarolinaBlue | #FF99BADD | N |
+| ![CarrotOrange](https://dummyimage.com/80x20/ed9121/ed9121.png) | CarrotOrange | #FFED9121 | N |
+| ![Ceil](https://dummyimage.com/80x20/92a1cf/92a1cf.png) | Ceil | #FF92A1CF | N |
+| ![Celadon](https://dummyimage.com/80x20/ace1af/ace1af.png) | Celadon | #FFACE1AF | N |
+| ![CelestialBlue](https://dummyimage.com/80x20/4997d0/4997d0.png) | CelestialBlue | #FF4997D0 | N |
+| ![Cerise](https://dummyimage.com/80x20/de3163/de3163.png) | Cerise | #FFDE3163 | N |
+| ![CerisePink](https://dummyimage.com/80x20/ec3b83/ec3b83.png) | CerisePink | #FFEC3B83 | N |
+| ![Cerulean](https://dummyimage.com/80x20/007ba7/007ba7.png) | Cerulean | #FF007BA7 | N |
+| ![CeruleanBlue](https://dummyimage.com/80x20/2a52be/2a52be.png) | CeruleanBlue | #FF2A52BE | N |
+| ![Chamoisee](https://dummyimage.com/80x20/a0785a/a0785a.png) | Chamoisee | #FFA0785A | N |
+| ![Champagne](https://dummyimage.com/80x20/f7e7ce/f7e7ce.png) | Champagne | #FFF7E7CE | N |
+| ![Charcoal](https://dummyimage.com/80x20/36454f/36454f.png) | Charcoal | #FF36454F | N |
+| ![ChartreuseTraditional](https://dummyimage.com/80x20/dfff00/dfff00.png) | ChartreuseTraditional | #FFDFFF00 | N |
+| ![CherryBlossomPink](https://dummyimage.com/80x20/ffb7c5/ffb7c5.png) | CherryBlossomPink | #FFFFB7C5 | N |
+| ![Chocolate1](https://dummyimage.com/80x20/7b3f00/7b3f00.png) | Chocolate1 | #FF7B3F00 | N |
+| ![ChromeYellow](https://dummyimage.com/80x20/ffa700/ffa700.png) | ChromeYellow | #FFFFA700 | N |
+| ![Cinereous](https://dummyimage.com/80x20/98817b/98817b.png) | Cinereous | #FF98817B | N |
+| ![Cinnabar](https://dummyimage.com/80x20/e34234/e34234.png) | Cinnabar | #FFE34234 | N |
+| ![Citrine](https://dummyimage.com/80x20/e4d00a/e4d00a.png) | Citrine | #FFE4D00A | N |
+| ![ClassicRose](https://dummyimage.com/80x20/fbcce7/fbcce7.png) | ClassicRose | #FFFBCCE7 | N |
+| ![Cobalt](https://dummyimage.com/80x20/0047ab/0047ab.png) | Cobalt | #FF0047AB | N |
+| ![ColumbiaBlue](https://dummyimage.com/80x20/9bddff/9bddff.png) | ColumbiaBlue | #FF9BDDFF | N |
+| ![CoolBlack](https://dummyimage.com/80x20/002e63/002e63.png) | CoolBlack | #FF002E63 | N |
+| ![CoolGrey](https://dummyimage.com/80x20/8c92ac/8c92ac.png) | CoolGrey | #FF8C92AC | N |
+| ![Copper](https://dummyimage.com/80x20/b87333/b87333.png) | Copper | #FFB87333 | N |
+| ![CopperRose](https://dummyimage.com/80x20/996666/996666.png) | CopperRose | #FF996666 | N |
+| ![Coquelicot](https://dummyimage.com/80x20/ff3800/ff3800.png) | Coquelicot | #FFFF3800 | N |
+| ![CoralPink](https://dummyimage.com/80x20/f88379/f88379.png) | CoralPink | #FFF88379 | N |
+| ![CoralRed](https://dummyimage.com/80x20/ff4040/ff4040.png) | CoralRed | #FFFF4040 | N |
+| ![Cordovan](https://dummyimage.com/80x20/893f45/893f45.png) | Cordovan | #FF893F45 | N |
+| ![Corn](https://dummyimage.com/80x20/fbec5d/fbec5d.png) | Corn | #FFFBEC5D | N |
+| ![CornellRed](https://dummyimage.com/80x20/b31b1b/b31b1b.png) | CornellRed | #FFB31B1B | N |
+| ![CosmicLatte](https://dummyimage.com/80x20/fff8e7/fff8e7.png) | CosmicLatte | #FFFFF8E7 | N |
+| ![CottonCandy](https://dummyimage.com/80x20/ffbcd9/ffbcd9.png) | CottonCandy | #FFFFBCD9 | N |
+| ![Cream](https://dummyimage.com/80x20/fffdd0/fffdd0.png) | Cream | #FFFFFDD0 | N |
+| ![CrimsonGlory](https://dummyimage.com/80x20/be0032/be0032.png) | CrimsonGlory | #FFBE0032 | N |
+| ![CyanProcess](https://dummyimage.com/80x20/00b7eb/00b7eb.png) | CyanProcess | #FF00B7EB | N |
+| ![Daffodil](https://dummyimage.com/80x20/ffff31/ffff31.png) | Daffodil | #FFFFFF31 | N |
+| ![Dandelion](https://dummyimage.com/80x20/f0e130/f0e130.png) | Dandelion | #FFF0E130 | N |
+| ![DarkBrown](https://dummyimage.com/80x20/654321/654321.png) | DarkBrown | #FF654321 | N |
+| ![DarkByzantium](https://dummyimage.com/80x20/5d3954/5d3954.png) | DarkByzantium | #FF5D3954 | N |
+| ![DarkCandyAppleRed](https://dummyimage.com/80x20/a40000/a40000.png) | DarkCandyAppleRed | #FFA40000 | N |
+| ![DarkCerulean](https://dummyimage.com/80x20/08457e/08457e.png) | DarkCerulean | #FF08457E | N |
+| ![DarkChampagne](https://dummyimage.com/80x20/c2b280/c2b280.png) | DarkChampagne | #FFC2B280 | N |
+| ![DarkChestnut](https://dummyimage.com/80x20/986960/986960.png) | DarkChestnut | #FF986960 | N |
+| ![DarkCoral](https://dummyimage.com/80x20/cd5b45/cd5b45.png) | DarkCoral | #FFCD5B45 | N |
+| ![DarkElectricBlue](https://dummyimage.com/80x20/536878/536878.png) | DarkElectricBlue | #FF536878 | N |
+| ![DarkGreen1](https://dummyimage.com/80x20/013220/013220.png) | DarkGreen1 | #FF013220 | N |
+| ![DarkJungleGreen](https://dummyimage.com/80x20/1a2421/1a2421.png) | DarkJungleGreen | #FF1A2421 | N |
+| ![DarkLava](https://dummyimage.com/80x20/483c32/483c32.png) | DarkLava | #FF483C32 | N |
+| ![DarkLavender](https://dummyimage.com/80x20/734f96/734f96.png) | DarkLavender | #FF734F96 | N |
+| ![DarkMidnightBlue](https://dummyimage.com/80x20/003366/003366.png) | DarkMidnightBlue | #FF003366 | N |
+| ![DarkPastelBlue](https://dummyimage.com/80x20/779ecb/779ecb.png) | DarkPastelBlue | #FF779ECB | N |
+| ![DarkPastelGreen](https://dummyimage.com/80x20/03c03c/03c03c.png) | DarkPastelGreen | #FF03C03C | N |
+| ![DarkPastelPurple](https://dummyimage.com/80x20/966fd6/966fd6.png) | DarkPastelPurple | #FF966FD6 | N |
+| ![DarkPastelRed](https://dummyimage.com/80x20/c23b22/c23b22.png) | DarkPastelRed | #FFC23B22 | N |
+| ![DarkPink](https://dummyimage.com/80x20/e75480/e75480.png) | DarkPink | #FFE75480 | N |
+| ![DarkPowderBlue](https://dummyimage.com/80x20/003399/003399.png) | DarkPowderBlue | #FF003399 | N |
+| ![DarkRaspberry](https://dummyimage.com/80x20/872657/872657.png) | DarkRaspberry | #FF872657 | N |
+| ![DarkScarlet](https://dummyimage.com/80x20/560319/560319.png) | DarkScarlet | #FF560319 | N |
+| ![DarkSienna](https://dummyimage.com/80x20/3c1414/3c1414.png) | DarkSienna | #FF3C1414 | N |
+| ![DarkSpringGreen](https://dummyimage.com/80x20/177245/177245.png) | DarkSpringGreen | #FF177245 | N |
+| ![DarkTan](https://dummyimage.com/80x20/918151/918151.png) | DarkTan | #FF918151 | N |
+| ![DarkTangerine](https://dummyimage.com/80x20/ffa812/ffa812.png) | DarkTangerine | #FFFFA812 | N |
+| ![DarkTaupe](https://dummyimage.com/80x20/483c32/483c32.png) | DarkTaupe | #FF483C32 | N |
+| ![DarkTerraCotta](https://dummyimage.com/80x20/cc4e5c/cc4e5c.png) | DarkTerraCotta | #FFCC4E5C | N |
+| ![DartmouthGreen](https://dummyimage.com/80x20/00693e/00693e.png) | DartmouthGreen | #FF00693E | N |
+| ![DavySGrey](https://dummyimage.com/80x20/555555/555555.png) | DavySGrey | #FF555555 | N |
+| ![DebianRed](https://dummyimage.com/80x20/d70a53/d70a53.png) | DebianRed | #FFD70A53 | N |
+| ![DeepCarmine](https://dummyimage.com/80x20/a9203e/a9203e.png) | DeepCarmine | #FFA9203E | N |
+| ![DeepCarminePink](https://dummyimage.com/80x20/ef3038/ef3038.png) | DeepCarminePink | #FFEF3038 | N |
+| ![DeepCarrotOrange](https://dummyimage.com/80x20/e9692c/e9692c.png) | DeepCarrotOrange | #FFE9692C | N |
+| ![DeepCerise](https://dummyimage.com/80x20/da3287/da3287.png) | DeepCerise | #FFDA3287 | N |
+| ![DeepChampagne](https://dummyimage.com/80x20/fad6a5/fad6a5.png) | DeepChampagne | #FFFAD6A5 | N |
+| ![DeepChestnut](https://dummyimage.com/80x20/b94e48/b94e48.png) | DeepChestnut | #FFB94E48 | N |
+| ![DeepFuchsia](https://dummyimage.com/80x20/c154c1/c154c1.png) | DeepFuchsia | #FFC154C1 | N |
+| ![DeepJungleGreen](https://dummyimage.com/80x20/004b49/004b49.png) | DeepJungleGreen | #FF004B49 | N |
+| ![DeepLilac](https://dummyimage.com/80x20/9955bb/9955bb.png) | DeepLilac | #FF9955BB | N |
+| ![DeepMagenta](https://dummyimage.com/80x20/cc00cc/cc00cc.png) | DeepMagenta | #FFCC00CC | N |
+| ![DeepPeach](https://dummyimage.com/80x20/ffcba4/ffcba4.png) | DeepPeach | #FFFFCBA4 | N |
+| ![DeepSaffron](https://dummyimage.com/80x20/ff9933/ff9933.png) | DeepSaffron | #FFFF9933 | N |
+| ![Denim](https://dummyimage.com/80x20/1560bd/1560bd.png) | Denim | #FF1560BD | N |
+| ![Desert](https://dummyimage.com/80x20/c19a6b/c19a6b.png) | Desert | #FFC19A6B | N |
+| ![DesertSand](https://dummyimage.com/80x20/edc9af/edc9af.png) | DesertSand | #FFEDC9AF | N |
+| ![DogwoodRose](https://dummyimage.com/80x20/d71868/d71868.png) | DogwoodRose | #FFD71868 | N |
+| ![DollarBill](https://dummyimage.com/80x20/85bb65/85bb65.png) | DollarBill | #FF85BB65 | N |
+| ![Drab](https://dummyimage.com/80x20/967117/967117.png) | Drab | #FF967117 | N |
+| ![DukeBlue](https://dummyimage.com/80x20/00009c/00009c.png) | DukeBlue | #FF00009C | N |
+| ![EarthYellow](https://dummyimage.com/80x20/e1a95f/e1a95f.png) | EarthYellow | #FFE1A95F | N |
+| ![Ecru](https://dummyimage.com/80x20/c2b280/c2b280.png) | Ecru | #FFC2B280 | N |
+| ![Eggplant](https://dummyimage.com/80x20/614051/614051.png) | Eggplant | #FF614051 | N |
+| ![Eggshell](https://dummyimage.com/80x20/f0ead6/f0ead6.png) | Eggshell | #FFF0EAD6 | N |
+| ![EgyptianBlue](https://dummyimage.com/80x20/1034a6/1034a6.png) | EgyptianBlue | #FF1034A6 | N |
+| ![ElectricBlue](https://dummyimage.com/80x20/7df9ff/7df9ff.png) | ElectricBlue | #FF7DF9FF | N |
+| ![ElectricCrimson](https://dummyimage.com/80x20/ff003f/ff003f.png) | ElectricCrimson | #FFFF003F | N |
+| ![ElectricIndigo](https://dummyimage.com/80x20/6f00ff/6f00ff.png) | ElectricIndigo | #FF6F00FF | N |
+| ![ElectricLavender](https://dummyimage.com/80x20/f4bbff/f4bbff.png) | ElectricLavender | #FFF4BBFF | N |
+| ![ElectricLime](https://dummyimage.com/80x20/ccff00/ccff00.png) | ElectricLime | #FFCCFF00 | N |
+| ![ElectricPurple](https://dummyimage.com/80x20/bf00ff/bf00ff.png) | ElectricPurple | #FFBF00FF | N |
+| ![ElectricUltramarine](https://dummyimage.com/80x20/3f00ff/3f00ff.png) | ElectricUltramarine | #FF3F00FF | N |
+| ![ElectricViolet](https://dummyimage.com/80x20/8f00ff/8f00ff.png) | ElectricViolet | #FF8F00FF | N |
+| ![Emerald](https://dummyimage.com/80x20/50c878/50c878.png) | Emerald | #FF50C878 | N |
+| ![EtonBlue](https://dummyimage.com/80x20/96c8a2/96c8a2.png) | EtonBlue | #FF96C8A2 | N |
+| ![Fallow](https://dummyimage.com/80x20/c19a6b/c19a6b.png) | Fallow | #FFC19A6B | N |
+| ![FaluRed](https://dummyimage.com/80x20/801818/801818.png) | FaluRed | #FF801818 | N |
+| ![Fandango](https://dummyimage.com/80x20/b53389/b53389.png) | Fandango | #FFB53389 | N |
+| ![FashionFuchsia](https://dummyimage.com/80x20/f400a1/f400a1.png) | FashionFuchsia | #FFF400A1 | N |
+| ![Fawn](https://dummyimage.com/80x20/e5aa70/e5aa70.png) | Fawn | #FFE5AA70 | N |
+| ![Feldgrau](https://dummyimage.com/80x20/4d5d53/4d5d53.png) | Feldgrau | #FF4D5D53 | N |
+| ![FernGreen](https://dummyimage.com/80x20/4f7942/4f7942.png) | FernGreen | #FF4F7942 | N |
+| ![FerrariRed](https://dummyimage.com/80x20/ff2800/ff2800.png) | FerrariRed | #FFFF2800 | N |
+| ![FieldDrab](https://dummyimage.com/80x20/6c541e/6c541e.png) | FieldDrab | #FF6C541E | N |
+| ![FireEngineRed](https://dummyimage.com/80x20/ce2029/ce2029.png) | FireEngineRed | #FFCE2029 | N |
+| ![Flame](https://dummyimage.com/80x20/e25822/e25822.png) | Flame | #FFE25822 | N |
+| ![FlamingoPink](https://dummyimage.com/80x20/fc8eac/fc8eac.png) | FlamingoPink | #FFFC8EAC | N |
+| ![Flavescent](https://dummyimage.com/80x20/f7e98e/f7e98e.png) | Flavescent | #FFF7E98E | N |
+| ![Flax](https://dummyimage.com/80x20/eedc82/eedc82.png) | Flax | #FFEEDC82 | N |
+| ![FluorescentOrange](https://dummyimage.com/80x20/ffbf00/ffbf00.png) | FluorescentOrange | #FFFFBF00 | N |
+| ![FluorescentYellow](https://dummyimage.com/80x20/ccff00/ccff00.png) | FluorescentYellow | #FFCCFF00 | N |
+| ![Folly](https://dummyimage.com/80x20/ff004f/ff004f.png) | Folly | #FFFF004F | N |
+| ![ForestGreenTraditional](https://dummyimage.com/80x20/014421/014421.png) | ForestGreenTraditional | #FF014421 | N |
+| ![FrenchBeige](https://dummyimage.com/80x20/a67b5b/a67b5b.png) | FrenchBeige | #FFA67B5B | N |
+| ![FrenchBlue](https://dummyimage.com/80x20/0072bb/0072bb.png) | FrenchBlue | #FF0072BB | N |
+| ![FrenchLilac](https://dummyimage.com/80x20/86608e/86608e.png) | FrenchLilac | #FF86608E | N |
+| ![FrenchRose](https://dummyimage.com/80x20/f64a8a/f64a8a.png) | FrenchRose | #FFF64A8A | N |
+| ![FuchsiaPink](https://dummyimage.com/80x20/ff77ff/ff77ff.png) | FuchsiaPink | #FFFF77FF | N |
+| ![Fulvous](https://dummyimage.com/80x20/e48400/e48400.png) | Fulvous | #FFE48400 | N |
+| ![FuzzyWuzzy](https://dummyimage.com/80x20/cc6666/cc6666.png) | FuzzyWuzzy | #FFCC6666 | N |
+| ![Gamboge](https://dummyimage.com/80x20/e49b0f/e49b0f.png) | Gamboge | #FFE49B0F | N |
+| ![Ginger](https://dummyimage.com/80x20/f9f9ff/f9f9ff.png) | Ginger | #FFF9F9FF | N |
+| ![Glaucous](https://dummyimage.com/80x20/6082b6/6082b6.png) | Glaucous | #FF6082B6 | N |
+| ![GoldenBrown](https://dummyimage.com/80x20/996515/996515.png) | GoldenBrown | #FF996515 | N |
+| ![GoldenPoppy](https://dummyimage.com/80x20/fcc200/fcc200.png) | GoldenPoppy | #FFFCC200 | N |
+| ![GoldenYellow](https://dummyimage.com/80x20/ffdf00/ffdf00.png) | GoldenYellow | #FFFFDF00 | N |
+| ![GoldMetallic](https://dummyimage.com/80x20/d4af37/d4af37.png) | GoldMetallic | #FFD4AF37 | N |
+| ![GrannySmithApple](https://dummyimage.com/80x20/a8e4a0/a8e4a0.png) | GrannySmithApple | #FFA8E4A0 | N |
+| ![GrayAsparagus](https://dummyimage.com/80x20/465945/465945.png) | GrayAsparagus | #FF465945 | N |
+| ![GreenPigment](https://dummyimage.com/80x20/00a550/00a550.png) | GreenPigment | #FF00A550 | N |
+| ![GreenRyb](https://dummyimage.com/80x20/66b032/66b032.png) | GreenRyb | #FF66B032 | N |
+| ![Grullo](https://dummyimage.com/80x20/a99a86/a99a86.png) | Grullo | #FFA99A86 | N |
+| ![HalayaUbe](https://dummyimage.com/80x20/663854/663854.png) | HalayaUbe | #FF663854 | N |
+| ![HanBlue](https://dummyimage.com/80x20/446ccf/446ccf.png) | HanBlue | #FF446CCF | N |
+| ![HanPurple](https://dummyimage.com/80x20/5218fa/5218fa.png) | HanPurple | #FF5218FA | N |
+| ![HansaYellow](https://dummyimage.com/80x20/e9d66b/e9d66b.png) | HansaYellow | #FFE9D66B | N |
+| ![Harlequin](https://dummyimage.com/80x20/3fff00/3fff00.png) | Harlequin | #FF3FFF00 | N |
+| ![HarvardCrimson](https://dummyimage.com/80x20/c90016/c90016.png) | HarvardCrimson | #FFC90016 | N |
+| ![HarvestGold](https://dummyimage.com/80x20/da9100/da9100.png) | HarvestGold | #FFDA9100 | N |
+| ![Heliotrope](https://dummyimage.com/80x20/df73ff/df73ff.png) | Heliotrope | #FFDF73FF | N |
+| ![HollywoodCerise](https://dummyimage.com/80x20/f400a1/f400a1.png) | HollywoodCerise | #FFF400A1 | N |
+| ![HookerSGreen](https://dummyimage.com/80x20/007000/007000.png) | HookerSGreen | #FF007000 | N |
+| ![HotMagenta](https://dummyimage.com/80x20/ff1dce/ff1dce.png) | HotMagenta | #FFFF1DCE | N |
+| ![HunterGreen](https://dummyimage.com/80x20/355e3b/355e3b.png) | HunterGreen | #FF355E3B | N |
+| ![Iceberg](https://dummyimage.com/80x20/71a6d2/71a6d2.png) | Iceberg | #FF71A6D2 | N |
+| ![Icterine](https://dummyimage.com/80x20/fcf75e/fcf75e.png) | Icterine | #FFFCF75E | N |
+| ![Inchworm](https://dummyimage.com/80x20/b2ec5d/b2ec5d.png) | Inchworm | #FFB2EC5D | N |
+| ![IndiaGreen](https://dummyimage.com/80x20/138808/138808.png) | IndiaGreen | #FF138808 | N |
+| ![IndianYellow](https://dummyimage.com/80x20/e3a857/e3a857.png) | IndianYellow | #FFE3A857 | N |
+| ![IndigoDye](https://dummyimage.com/80x20/00416a/00416a.png) | IndigoDye | #FF00416A | N |
+| ![InternationalKleinBlue](https://dummyimage.com/80x20/002fa7/002fa7.png) | InternationalKleinBlue | #FF002FA7 | N |
+| ![InternationalOrange](https://dummyimage.com/80x20/ff4f00/ff4f00.png) | InternationalOrange | #FFFF4F00 | N |
+| ![Iris](https://dummyimage.com/80x20/5a4fcf/5a4fcf.png) | Iris | #FF5A4FCF | N |
+| ![Isabelline](https://dummyimage.com/80x20/f4f0ec/f4f0ec.png) | Isabelline | #FFF4F0EC | N |
+| ![IslamicGreen](https://dummyimage.com/80x20/009000/009000.png) | IslamicGreen | #FF009000 | N |
+| ![Jade](https://dummyimage.com/80x20/00a86b/00a86b.png) | Jade | #FF00A86B | N |
+| ![Jasper](https://dummyimage.com/80x20/d73b3e/d73b3e.png) | Jasper | #FFD73B3E | N |
+| ![JazzberryJam](https://dummyimage.com/80x20/a50b5e/a50b5e.png) | JazzberryJam | #FFA50B5E | N |
+| ![Jonquil](https://dummyimage.com/80x20/fada5e/fada5e.png) | Jonquil | #FFFADA5E | N |
+| ![JuneBud](https://dummyimage.com/80x20/bdda57/bdda57.png) | JuneBud | #FFBDDA57 | N |
+| ![JungleGreen](https://dummyimage.com/80x20/29ab87/29ab87.png) | JungleGreen | #FF29AB87 | N |
+| ![KellyGreen](https://dummyimage.com/80x20/4cbb17/4cbb17.png) | KellyGreen | #FF4CBB17 | N |
+| ![KhakiHtmlCssKhaki](https://dummyimage.com/80x20/c3b091/c3b091.png) | KhakiHtmlCssKhaki | #FFC3B091 | N |
+| ![LanguidLavender](https://dummyimage.com/80x20/d6cadd/d6cadd.png) | LanguidLavender | #FFD6CADD | N |
+| ![LapisLazuli](https://dummyimage.com/80x20/26619c/26619c.png) | LapisLazuli | #FF26619C | N |
+| ![LaSalleGreen](https://dummyimage.com/80x20/087830/087830.png) | LaSalleGreen | #FF087830 | N |
+| ![LaserLemon](https://dummyimage.com/80x20/fefe22/fefe22.png) | LaserLemon | #FFFEFE22 | N |
+| ![Lava](https://dummyimage.com/80x20/cf1020/cf1020.png) | Lava | #FFCF1020 | N |
+| ![LavenderBlue](https://dummyimage.com/80x20/ccccff/ccccff.png) | LavenderBlue | #FFCCCCFF | N |
+| ![LavenderFloral](https://dummyimage.com/80x20/b57edc/b57edc.png) | LavenderFloral | #FFB57EDC | N |
+| ![LavenderGray](https://dummyimage.com/80x20/c4c3d0/c4c3d0.png) | LavenderGray | #FFC4C3D0 | N |
+| ![LavenderIndigo](https://dummyimage.com/80x20/9457eb/9457eb.png) | LavenderIndigo | #FF9457EB | N |
+| ![LavenderPink](https://dummyimage.com/80x20/fbaed2/fbaed2.png) | LavenderPink | #FFFBAED2 | N |
+| ![LavenderPurple](https://dummyimage.com/80x20/967bb6/967bb6.png) | LavenderPurple | #FF967BB6 | N |
+| ![LavenderRose](https://dummyimage.com/80x20/fba0e3/fba0e3.png) | LavenderRose | #FFFBA0E3 | N |
+| ![Lemon](https://dummyimage.com/80x20/fff700/fff700.png) | Lemon | #FFFFF700 | N |
+| ![LightApricot](https://dummyimage.com/80x20/fdd5b1/fdd5b1.png) | LightApricot | #FFFDD5B1 | N |
+| ![LightBrown](https://dummyimage.com/80x20/b5651d/b5651d.png) | LightBrown | #FFB5651D | N |
+| ![LightCarminePink](https://dummyimage.com/80x20/e66771/e66771.png) | LightCarminePink | #FFE66771 | N |
+| ![LightCornflowerBlue](https://dummyimage.com/80x20/93ccea/93ccea.png) | LightCornflowerBlue | #FF93CCEA | N |
+| ![LightFuchsiaPink](https://dummyimage.com/80x20/f984ef/f984ef.png) | LightFuchsiaPink | #FFF984EF | N |
+| ![LightMauve](https://dummyimage.com/80x20/dcd0ff/dcd0ff.png) | LightMauve | #FFDCD0FF | N |
+| ![LightPastelPurple](https://dummyimage.com/80x20/b19cd9/b19cd9.png) | LightPastelPurple | #FFB19CD9 | N |
+| ![LightSalmonPink](https://dummyimage.com/80x20/ff9999/ff9999.png) | LightSalmonPink | #FFFF9999 | N |
+| ![LightTaupe](https://dummyimage.com/80x20/b38b6d/b38b6d.png) | LightTaupe | #FFB38B6D | N |
+| ![LightThulianPink](https://dummyimage.com/80x20/e68fac/e68fac.png) | LightThulianPink | #FFE68FAC | N |
+| ![LightYellow1](https://dummyimage.com/80x20/ffffed/ffffed.png) | LightYellow1 | #FFFFFFED | N |
+| ![Lilac](https://dummyimage.com/80x20/c8a2c8/c8a2c8.png) | Lilac | #FFC8A2C8 | N |
+| ![LimeColorWheel](https://dummyimage.com/80x20/bfff00/bfff00.png) | LimeColorWheel | #FFBFFF00 | N |
+| ![LincolnGreen](https://dummyimage.com/80x20/195905/195905.png) | LincolnGreen | #FF195905 | N |
+| ![Liver](https://dummyimage.com/80x20/534b4f/534b4f.png) | Liver | #FF534B4F | N |
+| ![Lust](https://dummyimage.com/80x20/e62020/e62020.png) | Lust | #FFE62020 | N |
+| ![MacaroniAndCheese](https://dummyimage.com/80x20/ffbd88/ffbd88.png) | MacaroniAndCheese | #FFFFBD88 | N |
+| ![MagentaDye](https://dummyimage.com/80x20/ca1f7b/ca1f7b.png) | MagentaDye | #FFCA1F7B | N |
+| ![MagentaProcess](https://dummyimage.com/80x20/ff0090/ff0090.png) | MagentaProcess | #FFFF0090 | N |
+| ![MagicMint](https://dummyimage.com/80x20/aaf0d1/aaf0d1.png) | MagicMint | #FFAAF0D1 | N |
+| ![Magnolia](https://dummyimage.com/80x20/f8f4ff/f8f4ff.png) | Magnolia | #FFF8F4FF | N |
+| ![Mahogany](https://dummyimage.com/80x20/c04000/c04000.png) | Mahogany | #FFC04000 | N |
+| ![Maize](https://dummyimage.com/80x20/fbec5d/fbec5d.png) | Maize | #FFFBEC5D | N |
+| ![MajorelleBlue](https://dummyimage.com/80x20/6050dc/6050dc.png) | MajorelleBlue | #FF6050DC | N |
+| ![Malachite](https://dummyimage.com/80x20/0bda51/0bda51.png) | Malachite | #FF0BDA51 | N |
+| ![Manatee](https://dummyimage.com/80x20/979aaa/979aaa.png) | Manatee | #FF979AAA | N |
+| ![MangoTango](https://dummyimage.com/80x20/ff8243/ff8243.png) | MangoTango | #FFFF8243 | N |
+| ![MaroonX11](https://dummyimage.com/80x20/b03060/b03060.png) | MaroonX11 | #FFB03060 | N |
+| ![Mauve](https://dummyimage.com/80x20/e0b0ff/e0b0ff.png) | Mauve | #FFE0B0FF | N |
+| ![Mauvelous](https://dummyimage.com/80x20/ef98aa/ef98aa.png) | Mauvelous | #FFEF98AA | N |
+| ![MauveTaupe](https://dummyimage.com/80x20/915f6d/915f6d.png) | MauveTaupe | #FF915F6D | N |
+| ![MayaBlue](https://dummyimage.com/80x20/73c2fb/73c2fb.png) | MayaBlue | #FF73C2FB | N |
+| ![MeatBrown](https://dummyimage.com/80x20/e5b73b/e5b73b.png) | MeatBrown | #FFE5B73B | N |
+| ![MediumAquamarine1](https://dummyimage.com/80x20/66ddaa/66ddaa.png) | MediumAquamarine1 | #FF66DDAA | N |
+| ![MediumCandyAppleRed](https://dummyimage.com/80x20/e2062c/e2062c.png) | MediumCandyAppleRed | #FFE2062C | N |
+| ![MediumCarmine](https://dummyimage.com/80x20/af4035/af4035.png) | MediumCarmine | #FFAF4035 | N |
+| ![MediumChampagne](https://dummyimage.com/80x20/f3e5ab/f3e5ab.png) | MediumChampagne | #FFF3E5AB | N |
+| ![MediumElectricBlue](https://dummyimage.com/80x20/035096/035096.png) | MediumElectricBlue | #FF035096 | N |
+| ![MediumJungleGreen](https://dummyimage.com/80x20/1c352d/1c352d.png) | MediumJungleGreen | #FF1C352D | N |
+| ![MediumPersianBlue](https://dummyimage.com/80x20/0067a5/0067a5.png) | MediumPersianBlue | #FF0067A5 | N |
+| ![MediumRedViolet](https://dummyimage.com/80x20/bb3385/bb3385.png) | MediumRedViolet | #FFBB3385 | N |
+| ![MediumSpringBud](https://dummyimage.com/80x20/c9dc87/c9dc87.png) | MediumSpringBud | #FFC9DC87 | N |
+| ![MediumTaupe](https://dummyimage.com/80x20/674c47/674c47.png) | MediumTaupe | #FF674C47 | N |
+| ![Melon](https://dummyimage.com/80x20/fdbcb4/fdbcb4.png) | Melon | #FFFDBCB4 | N |
+| ![MidnightGreenEagleGreen](https://dummyimage.com/80x20/004953/004953.png) | MidnightGreenEagleGreen | #FF004953 | N |
+| ![MikadoYellow](https://dummyimage.com/80x20/ffc40c/ffc40c.png) | MikadoYellow | #FFFFC40C | N |
+| ![Mint](https://dummyimage.com/80x20/3eb489/3eb489.png) | Mint | #FF3EB489 | N |
+| ![MintGreen](https://dummyimage.com/80x20/98ff98/98ff98.png) | MintGreen | #FF98FF98 | N |
+| ![ModeBeige](https://dummyimage.com/80x20/967117/967117.png) | ModeBeige | #FF967117 | N |
+| ![MoonstoneBlue](https://dummyimage.com/80x20/73a9c2/73a9c2.png) | MoonstoneBlue | #FF73A9C2 | N |
+| ![MordantRed19](https://dummyimage.com/80x20/ae0c00/ae0c00.png) | MordantRed19 | #FFAE0C00 | N |
+| ![MossGreen](https://dummyimage.com/80x20/addfad/addfad.png) | MossGreen | #FFADDFAD | N |
+| ![MountainMeadow](https://dummyimage.com/80x20/30ba8f/30ba8f.png) | MountainMeadow | #FF30BA8F | N |
+| ![MountbattenPink](https://dummyimage.com/80x20/997a8d/997a8d.png) | MountbattenPink | #FF997A8D | N |
+| ![MsuGreen](https://dummyimage.com/80x20/18453b/18453b.png) | MsuGreen | #FF18453B | N |
+| ![Mulberry](https://dummyimage.com/80x20/c54b8c/c54b8c.png) | Mulberry | #FFC54B8C | N |
+| ![Mustard](https://dummyimage.com/80x20/ffdb58/ffdb58.png) | Mustard | #FFFFDB58 | N |
+| ![Myrtle](https://dummyimage.com/80x20/21421e/21421e.png) | Myrtle | #FF21421E | N |
+| ![NadeshikoPink](https://dummyimage.com/80x20/f6adc6/f6adc6.png) | NadeshikoPink | #FFF6ADC6 | N |
+| ![NapierGreen](https://dummyimage.com/80x20/2a8000/2a8000.png) | NapierGreen | #FF2A8000 | N |
+| ![NaplesYellow](https://dummyimage.com/80x20/fada5e/fada5e.png) | NaplesYellow | #FFFADA5E | N |
+| ![NeonCarrot](https://dummyimage.com/80x20/ffa343/ffa343.png) | NeonCarrot | #FFFFA343 | N |
+| ![NeonFuchsia](https://dummyimage.com/80x20/fe59c2/fe59c2.png) | NeonFuchsia | #FFFE59C2 | N |
+| ![NeonGreen](https://dummyimage.com/80x20/39ff14/39ff14.png) | NeonGreen | #FF39FF14 | N |
+| ![NonPhotoBlue](https://dummyimage.com/80x20/a4dded/a4dded.png) | NonPhotoBlue | #FFA4DDED | N |
+| ![OceanBoatBlue[1]](https://dummyimage.com/80x20/cc7422/cc7422.png) | OceanBoatBlue[1] | #FFCC7422 | N |
+| ![Ochre](https://dummyimage.com/80x20/cc7722/cc7722.png) | Ochre | #FFCC7722 | N |
+| ![OldGold](https://dummyimage.com/80x20/cfb53b/cfb53b.png) | OldGold | #FFCFB53B | N |
+| ![OldLavender](https://dummyimage.com/80x20/796878/796878.png) | OldLavender | #FF796878 | N |
+| ![OldMauve](https://dummyimage.com/80x20/673147/673147.png) | OldMauve | #FF673147 | N |
+| ![OldRose](https://dummyimage.com/80x20/c08081/c08081.png) | OldRose | #FFC08081 | N |
+| ![OliveDrab7](https://dummyimage.com/80x20/3c341f/3c341f.png) | OliveDrab7 | #FF3C341F | N |
+| ![Olivine](https://dummyimage.com/80x20/9ab973/9ab973.png) | Olivine | #FF9AB973 | N |
+| ![Onyx](https://dummyimage.com/80x20/0f0f0f/0f0f0f.png) | Onyx | #FF0F0F0F | N |
+| ![OperaMauve](https://dummyimage.com/80x20/b784a7/b784a7.png) | OperaMauve | #FFB784A7 | N |
+| ![OrangeColorWheel](https://dummyimage.com/80x20/ff7f00/ff7f00.png) | OrangeColorWheel | #FFFF7F00 | N |
+| ![OrangePeel](https://dummyimage.com/80x20/ff9f00/ff9f00.png) | OrangePeel | #FFFF9F00 | N |
+| ![OrangeRyb](https://dummyimage.com/80x20/fb9902/fb9902.png) | OrangeRyb | #FFFB9902 | N |
+| ![OtterBrown](https://dummyimage.com/80x20/654321/654321.png) | OtterBrown | #FF654321 | N |
+| ![OuCrimsonRed](https://dummyimage.com/80x20/990000/990000.png) | OuCrimsonRed | #FF990000 | N |
+| ![OuterSpace](https://dummyimage.com/80x20/414a4c/414a4c.png) | OuterSpace | #FF414A4C | N |
+| ![OutrageousOrange](https://dummyimage.com/80x20/ff6e4a/ff6e4a.png) | OutrageousOrange | #FFFF6E4A | N |
+| ![OxfordBlue](https://dummyimage.com/80x20/002147/002147.png) | OxfordBlue | #FF002147 | N |
+| ![PakistanGreen](https://dummyimage.com/80x20/00421b/00421b.png) | PakistanGreen | #FF00421B | N |
+| ![PalatinateBlue](https://dummyimage.com/80x20/273be2/273be2.png) | PalatinateBlue | #FF273BE2 | N |
+| ![PalatinatePurple](https://dummyimage.com/80x20/682860/682860.png) | PalatinatePurple | #FF682860 | N |
+| ![PaleAqua](https://dummyimage.com/80x20/bcd4e6/bcd4e6.png) | PaleAqua | #FFBCD4E6 | N |
+| ![PaleBrown](https://dummyimage.com/80x20/987654/987654.png) | PaleBrown | #FF987654 | N |
+| ![PaleCarmine](https://dummyimage.com/80x20/af4035/af4035.png) | PaleCarmine | #FFAF4035 | N |
+| ![PaleCerulean](https://dummyimage.com/80x20/9bc4e2/9bc4e2.png) | PaleCerulean | #FF9BC4E2 | N |
+| ![PaleChestnut](https://dummyimage.com/80x20/ddadaf/ddadaf.png) | PaleChestnut | #FFDDADAF | N |
+| ![PaleCopper](https://dummyimage.com/80x20/da8a67/da8a67.png) | PaleCopper | #FFDA8A67 | N |
+| ![PaleCornflowerBlue](https://dummyimage.com/80x20/abcdef/abcdef.png) | PaleCornflowerBlue | #FFABCDEF | N |
+| ![PaleGold](https://dummyimage.com/80x20/e6be8a/e6be8a.png) | PaleGold | #FFE6BE8A | N |
+| ![PaleMagenta](https://dummyimage.com/80x20/f984e5/f984e5.png) | PaleMagenta | #FFF984E5 | N |
+| ![PalePink](https://dummyimage.com/80x20/fadadd/fadadd.png) | PalePink | #FFFADADD | N |
+| ![PaleRobinEggBlue](https://dummyimage.com/80x20/96ded1/96ded1.png) | PaleRobinEggBlue | #FF96DED1 | N |
+| ![PaleSilver](https://dummyimage.com/80x20/c9c0bb/c9c0bb.png) | PaleSilver | #FFC9C0BB | N |
+| ![PaleSpringBud](https://dummyimage.com/80x20/ecebbd/ecebbd.png) | PaleSpringBud | #FFECEBBD | N |
+| ![PaleTaupe](https://dummyimage.com/80x20/bc987e/bc987e.png) | PaleTaupe | #FFBC987E | N |
+| ![PansyPurple](https://dummyimage.com/80x20/78184a/78184a.png) | PansyPurple | #FF78184A | N |
+| ![ParisGreen](https://dummyimage.com/80x20/50c878/50c878.png) | ParisGreen | #FF50C878 | N |
+| ![PastelBlue](https://dummyimage.com/80x20/aec6cf/aec6cf.png) | PastelBlue | #FFAEC6CF | N |
+| ![PastelBrown](https://dummyimage.com/80x20/836953/836953.png) | PastelBrown | #FF836953 | N |
+| ![PastelGray](https://dummyimage.com/80x20/cfcfc4/cfcfc4.png) | PastelGray | #FFCFCFC4 | N |
+| ![PastelGreen](https://dummyimage.com/80x20/77dd77/77dd77.png) | PastelGreen | #FF77DD77 | N |
+| ![PastelMagenta](https://dummyimage.com/80x20/f49ac2/f49ac2.png) | PastelMagenta | #FFF49AC2 | N |
+| ![PastelOrange](https://dummyimage.com/80x20/ffb347/ffb347.png) | PastelOrange | #FFFFB347 | N |
+| ![PastelPink](https://dummyimage.com/80x20/ffd1dc/ffd1dc.png) | PastelPink | #FFFFD1DC | N |
+| ![PastelPurple](https://dummyimage.com/80x20/b39eb5/b39eb5.png) | PastelPurple | #FFB39EB5 | N |
+| ![PastelRed](https://dummyimage.com/80x20/ff6961/ff6961.png) | PastelRed | #FFFF6961 | N |
+| ![PastelViolet](https://dummyimage.com/80x20/cb99c9/cb99c9.png) | PastelViolet | #FFCB99C9 | N |
+| ![PastelYellow](https://dummyimage.com/80x20/fdfd96/fdfd96.png) | PastelYellow | #FFFDFD96 | N |
+| ![PayneSGrey](https://dummyimage.com/80x20/40404f/40404f.png) | PayneSGrey | #FF40404F | N |
+| ![Peach](https://dummyimage.com/80x20/ffe5b4/ffe5b4.png) | Peach | #FFFFE5B4 | N |
+| ![PeachOrange](https://dummyimage.com/80x20/ffcc99/ffcc99.png) | PeachOrange | #FFFFCC99 | N |
+| ![PeachYellow](https://dummyimage.com/80x20/fadfad/fadfad.png) | PeachYellow | #FFFADFAD | N |
+| ![Pear](https://dummyimage.com/80x20/d1e231/d1e231.png) | Pear | #FFD1E231 | N |
+| ![Pearl](https://dummyimage.com/80x20/f0ead6/f0ead6.png) | Pearl | #FFF0EAD6 | N |
+| ![Peridot](https://dummyimage.com/80x20/e6e200/e6e200.png) | Peridot | #FFE6E200 | N |
+| ![Periwinkle](https://dummyimage.com/80x20/ccccff/ccccff.png) | Periwinkle | #FFCCCCFF | N |
+| ![PersianBlue](https://dummyimage.com/80x20/1c39bb/1c39bb.png) | PersianBlue | #FF1C39BB | N |
+| ![PersianGreen](https://dummyimage.com/80x20/00a693/00a693.png) | PersianGreen | #FF00A693 | N |
+| ![PersianIndigo](https://dummyimage.com/80x20/32127a/32127a.png) | PersianIndigo | #FF32127A | N |
+| ![PersianOrange](https://dummyimage.com/80x20/d99058/d99058.png) | PersianOrange | #FFD99058 | N |
+| ![PersianPink](https://dummyimage.com/80x20/f77fbe/f77fbe.png) | PersianPink | #FFF77FBE | N |
+| ![PersianPlum](https://dummyimage.com/80x20/701c1c/701c1c.png) | PersianPlum | #FF701C1C | N |
+| ![PersianRed](https://dummyimage.com/80x20/cc3333/cc3333.png) | PersianRed | #FFCC3333 | N |
+| ![PersianRose](https://dummyimage.com/80x20/fe28a2/fe28a2.png) | PersianRose | #FFFE28A2 | N |
+| ![Persimmon](https://dummyimage.com/80x20/ec5800/ec5800.png) | Persimmon | #FFEC5800 | N |
+| ![Phlox](https://dummyimage.com/80x20/df00ff/df00ff.png) | Phlox | #FFDF00FF | N |
+| ![PhthaloBlue](https://dummyimage.com/80x20/000f89/000f89.png) | PhthaloBlue | #FF000F89 | N |
+| ![PhthaloGreen](https://dummyimage.com/80x20/123524/123524.png) | PhthaloGreen | #FF123524 | N |
+| ![PiggyPink](https://dummyimage.com/80x20/fddde6/fddde6.png) | PiggyPink | #FFFDDDE6 | N |
+| ![PineGreen](https://dummyimage.com/80x20/01796f/01796f.png) | PineGreen | #FF01796F | N |
+| ![PinkOrange](https://dummyimage.com/80x20/ff9966/ff9966.png) | PinkOrange | #FFFF9966 | N |
+| ![PinkPearl](https://dummyimage.com/80x20/e7accf/e7accf.png) | PinkPearl | #FFE7ACCF | N |
+| ![PinkSherbet](https://dummyimage.com/80x20/f78fa7/f78fa7.png) | PinkSherbet | #FFF78FA7 | N |
+| ![Pistachio](https://dummyimage.com/80x20/93c572/93c572.png) | Pistachio | #FF93C572 | N |
+| ![Platinum](https://dummyimage.com/80x20/e5e4e2/e5e4e2.png) | Platinum | #FFE5E4E2 | N |
+| ![PlumTraditional](https://dummyimage.com/80x20/8e4585/8e4585.png) | PlumTraditional | #FF8E4585 | N |
+| ![PortlandOrange](https://dummyimage.com/80x20/ff5a36/ff5a36.png) | PortlandOrange | #FFFF5A36 | N |
+| ![PrincetonOrange](https://dummyimage.com/80x20/ff8f00/ff8f00.png) | PrincetonOrange | #FFFF8F00 | N |
+| ![Prune](https://dummyimage.com/80x20/701c1c/701c1c.png) | Prune | #FF701C1C | N |
+| ![PrussianBlue](https://dummyimage.com/80x20/003153/003153.png) | PrussianBlue | #FF003153 | N |
+| ![PsychedelicPurple](https://dummyimage.com/80x20/df00ff/df00ff.png) | PsychedelicPurple | #FFDF00FF | N |
+| ![Puce](https://dummyimage.com/80x20/cc8899/cc8899.png) | Puce | #FFCC8899 | N |
+| ![Pumpkin](https://dummyimage.com/80x20/ff7518/ff7518.png) | Pumpkin | #FFFF7518 | N |
+| ![PurpleHeart](https://dummyimage.com/80x20/69359c/69359c.png) | PurpleHeart | #FF69359C | N |
+| ![PurpleMountainMajesty](https://dummyimage.com/80x20/9678b6/9678b6.png) | PurpleMountainMajesty | #FF9678B6 | N |
+| ![PurpleMunsell](https://dummyimage.com/80x20/9f00c5/9f00c5.png) | PurpleMunsell | #FF9F00C5 | N |
+| ![PurplePizzazz](https://dummyimage.com/80x20/fe4eda/fe4eda.png) | PurplePizzazz | #FFFE4EDA | N |
+| ![PurpleTaupe](https://dummyimage.com/80x20/50404d/50404d.png) | PurpleTaupe | #FF50404D | N |
+| ![PurpleX11](https://dummyimage.com/80x20/a020f0/a020f0.png) | PurpleX11 | #FFA020F0 | N |
+| ![RadicalRed](https://dummyimage.com/80x20/ff355e/ff355e.png) | RadicalRed | #FFFF355E | N |
+| ![Raspberry](https://dummyimage.com/80x20/e30b5d/e30b5d.png) | Raspberry | #FFE30B5D | N |
+| ![RaspberryGlace](https://dummyimage.com/80x20/915f6d/915f6d.png) | RaspberryGlace | #FF915F6D | N |
+| ![RaspberryPink](https://dummyimage.com/80x20/e25098/e25098.png) | RaspberryPink | #FFE25098 | N |
+| ![RaspberryRose](https://dummyimage.com/80x20/b3446c/b3446c.png) | RaspberryRose | #FFB3446C | N |
+| ![RawUmber](https://dummyimage.com/80x20/826644/826644.png) | RawUmber | #FF826644 | N |
+| ![RazzleDazzleRose](https://dummyimage.com/80x20/ff33cc/ff33cc.png) | RazzleDazzleRose | #FFFF33CC | N |
+| ![Razzmatazz](https://dummyimage.com/80x20/e3256b/e3256b.png) | Razzmatazz | #FFE3256B | N |
+| ![RedMunsell](https://dummyimage.com/80x20/f2003c/f2003c.png) | RedMunsell | #FFF2003C | N |
+| ![RedNcs](https://dummyimage.com/80x20/c40233/c40233.png) | RedNcs | #FFC40233 | N |
+| ![RedPigment](https://dummyimage.com/80x20/ed1c24/ed1c24.png) | RedPigment | #FFED1C24 | N |
+| ![RedRyb](https://dummyimage.com/80x20/fe2712/fe2712.png) | RedRyb | #FFFE2712 | N |
+| ![Redwood](https://dummyimage.com/80x20/ab4e52/ab4e52.png) | Redwood | #FFAB4E52 | N |
+| ![Regalia](https://dummyimage.com/80x20/522d80/522d80.png) | Regalia | #FF522D80 | N |
+| ![RichBlack](https://dummyimage.com/80x20/004040/004040.png) | RichBlack | #FF004040 | N |
+| ![RichBrilliantLavender](https://dummyimage.com/80x20/f1a7fe/f1a7fe.png) | RichBrilliantLavender | #FFF1A7FE | N |
+| ![RichCarmine](https://dummyimage.com/80x20/d70040/d70040.png) | RichCarmine | #FFD70040 | N |
+| ![RichElectricBlue](https://dummyimage.com/80x20/0892d0/0892d0.png) | RichElectricBlue | #FF0892D0 | N |
+| ![RichLavender](https://dummyimage.com/80x20/a76bcf/a76bcf.png) | RichLavender | #FFA76BCF | N |
+| ![RichLilac](https://dummyimage.com/80x20/b666d2/b666d2.png) | RichLilac | #FFB666D2 | N |
+| ![RichMaroon](https://dummyimage.com/80x20/b03060/b03060.png) | RichMaroon | #FFB03060 | N |
+| ![RifleGreen](https://dummyimage.com/80x20/414833/414833.png) | RifleGreen | #FF414833 | N |
+| ![RobinEggBlue](https://dummyimage.com/80x20/00cccc/00cccc.png) | RobinEggBlue | #FF00CCCC | N |
+| ![Rose](https://dummyimage.com/80x20/ff007f/ff007f.png) | Rose | #FFFF007F | N |
+| ![RoseBonbon](https://dummyimage.com/80x20/f9429e/f9429e.png) | RoseBonbon | #FFF9429E | N |
+| ![RoseEbony](https://dummyimage.com/80x20/674846/674846.png) | RoseEbony | #FF674846 | N |
+| ![RoseGold](https://dummyimage.com/80x20/b76e79/b76e79.png) | RoseGold | #FFB76E79 | N |
+| ![RoseMadder](https://dummyimage.com/80x20/e32636/e32636.png) | RoseMadder | #FFE32636 | N |
+| ![RosePink](https://dummyimage.com/80x20/ff66cc/ff66cc.png) | RosePink | #FFFF66CC | N |
+| ![RoseQuartz](https://dummyimage.com/80x20/aa98a9/aa98a9.png) | RoseQuartz | #FFAA98A9 | N |
+| ![RoseTaupe](https://dummyimage.com/80x20/905d5d/905d5d.png) | RoseTaupe | #FF905D5D | N |
+| ![RoseVale](https://dummyimage.com/80x20/ab4e52/ab4e52.png) | RoseVale | #FFAB4E52 | N |
+| ![Rosewood](https://dummyimage.com/80x20/65000b/65000b.png) | Rosewood | #FF65000B | N |
+| ![RossoCorsa](https://dummyimage.com/80x20/d40000/d40000.png) | RossoCorsa | #FFD40000 | N |
+| ![RoyalAzure](https://dummyimage.com/80x20/0038a8/0038a8.png) | RoyalAzure | #FF0038A8 | N |
+| ![RoyalBlueTraditional](https://dummyimage.com/80x20/002366/002366.png) | RoyalBlueTraditional | #FF002366 | N |
+| ![RoyalFuchsia](https://dummyimage.com/80x20/ca2c92/ca2c92.png) | RoyalFuchsia | #FFCA2C92 | N |
+| ![RoyalPurple](https://dummyimage.com/80x20/7851a9/7851a9.png) | RoyalPurple | #FF7851A9 | N |
+| ![Ruby](https://dummyimage.com/80x20/e0115f/e0115f.png) | Ruby | #FFE0115F | N |
+| ![Ruddy](https://dummyimage.com/80x20/ff0028/ff0028.png) | Ruddy | #FFFF0028 | N |
+| ![RuddyBrown](https://dummyimage.com/80x20/bb6528/bb6528.png) | RuddyBrown | #FFBB6528 | N |
+| ![RuddyPink](https://dummyimage.com/80x20/e18e96/e18e96.png) | RuddyPink | #FFE18E96 | N |
+| ![Rufous](https://dummyimage.com/80x20/a81c07/a81c07.png) | Rufous | #FFA81C07 | N |
+| ![Russet](https://dummyimage.com/80x20/80461b/80461b.png) | Russet | #FF80461B | N |
+| ![Rust](https://dummyimage.com/80x20/b7410e/b7410e.png) | Rust | #FFB7410E | N |
+| ![SacramentoStateGreen](https://dummyimage.com/80x20/00563f/00563f.png) | SacramentoStateGreen | #FF00563F | N |
+| ![SafetyOrangeBlazeOrange](https://dummyimage.com/80x20/ff6700/ff6700.png) | SafetyOrangeBlazeOrange | #FFFF6700 | N |
+| ![Saffron](https://dummyimage.com/80x20/f4c430/f4c430.png) | Saffron | #FFF4C430 | N |
+| ![Salmon1](https://dummyimage.com/80x20/ff8c69/ff8c69.png) | Salmon1 | #FFFF8C69 | N |
+| ![SalmonPink](https://dummyimage.com/80x20/ff91a4/ff91a4.png) | SalmonPink | #FFFF91A4 | N |
+| ![Sand](https://dummyimage.com/80x20/c2b280/c2b280.png) | Sand | #FFC2B280 | N |
+| ![SandDune](https://dummyimage.com/80x20/967117/967117.png) | SandDune | #FF967117 | N |
+| ![Sandstorm](https://dummyimage.com/80x20/ecd540/ecd540.png) | Sandstorm | #FFECD540 | N |
+| ![SandyTaupe](https://dummyimage.com/80x20/967117/967117.png) | SandyTaupe | #FF967117 | N |
+| ![Sangria](https://dummyimage.com/80x20/92000a/92000a.png) | Sangria | #FF92000A | N |
+| ![SapGreen](https://dummyimage.com/80x20/507d2a/507d2a.png) | SapGreen | #FF507D2A | N |
+| ![Sapphire](https://dummyimage.com/80x20/082567/082567.png) | Sapphire | #FF082567 | N |
+| ![SatinSheenGold](https://dummyimage.com/80x20/cba135/cba135.png) | SatinSheenGold | #FFCBA135 | N |
+| ![Scarlet](https://dummyimage.com/80x20/ff2000/ff2000.png) | Scarlet | #FFFF2000 | N |
+| ![SchoolBusYellow](https://dummyimage.com/80x20/ffd800/ffd800.png) | SchoolBusYellow | #FFFFD800 | N |
+| ![ScreaminGreen](https://dummyimage.com/80x20/76ff7a/76ff7a.png) | ScreaminGreen | #FF76FF7A | N |
+| ![SealBrown](https://dummyimage.com/80x20/321414/321414.png) | SealBrown | #FF321414 | N |
+| ![SelectiveYellow](https://dummyimage.com/80x20/ffba00/ffba00.png) | SelectiveYellow | #FFFFBA00 | N |
+| ![Sepia](https://dummyimage.com/80x20/704214/704214.png) | Sepia | #FF704214 | N |
+| ![Shadow](https://dummyimage.com/80x20/8a795d/8a795d.png) | Shadow | #FF8A795D | N |
+| ![ShamrockGreen](https://dummyimage.com/80x20/009e60/009e60.png) | ShamrockGreen | #FF009E60 | N |
+| ![ShockingPink](https://dummyimage.com/80x20/fc0fc0/fc0fc0.png) | ShockingPink | #FFFC0FC0 | N |
+| ![Sienna1](https://dummyimage.com/80x20/882d17/882d17.png) | Sienna1 | #FF882D17 | N |
+| ![Sinopia](https://dummyimage.com/80x20/cb410b/cb410b.png) | Sinopia | #FFCB410B | N |
+| ![Skobeloff](https://dummyimage.com/80x20/007474/007474.png) | Skobeloff | #FF007474 | N |
+| ![SkyMagenta](https://dummyimage.com/80x20/cf71af/cf71af.png) | SkyMagenta | #FFCF71AF | N |
+| ![SmaltDarkPowderBlue](https://dummyimage.com/80x20/003399/003399.png) | SmaltDarkPowderBlue | #FF003399 | N |
+| ![SmokeyTopaz](https://dummyimage.com/80x20/933d41/933d41.png) | SmokeyTopaz | #FF933D41 | N |
+| ![SmokyBlack](https://dummyimage.com/80x20/100c08/100c08.png) | SmokyBlack | #FF100C08 | N |
+| ![SpiroDiscoBall](https://dummyimage.com/80x20/0fc0fc/0fc0fc.png) | SpiroDiscoBall | #FF0FC0FC | N |
+| ![SplashedWhite](https://dummyimage.com/80x20/fefdff/fefdff.png) | SplashedWhite | #FFFEFDFF | N |
+| ![SpringBud](https://dummyimage.com/80x20/a7fc00/a7fc00.png) | SpringBud | #FFA7FC00 | N |
+| ![St.PatrickSBlue](https://dummyimage.com/80x20/23297a/23297a.png) | St.PatrickSBlue | #FF23297A | N |
+| ![StilDeGrainYellow](https://dummyimage.com/80x20/fada5e/fada5e.png) | StilDeGrainYellow | #FFFADA5E | N |
+| ![Straw](https://dummyimage.com/80x20/e4d96f/e4d96f.png) | Straw | #FFE4D96F | N |
+| ![Sunglow](https://dummyimage.com/80x20/ffcc33/ffcc33.png) | Sunglow | #FFFFCC33 | N |
+| ![Sunset](https://dummyimage.com/80x20/fad6a5/fad6a5.png) | Sunset | #FFFAD6A5 | N |
+| ![Tangelo](https://dummyimage.com/80x20/f94d00/f94d00.png) | Tangelo | #FFF94D00 | N |
+| ![Tangerine](https://dummyimage.com/80x20/f28500/f28500.png) | Tangerine | #FFF28500 | N |
+| ![TangerineYellow](https://dummyimage.com/80x20/ffcc00/ffcc00.png) | TangerineYellow | #FFFFCC00 | N |
+| ![Taupe](https://dummyimage.com/80x20/483c32/483c32.png) | Taupe | #FF483C32 | N |
+| ![TaupeGray](https://dummyimage.com/80x20/8b8589/8b8589.png) | TaupeGray | #FF8B8589 | N |
+| ![TeaGreen](https://dummyimage.com/80x20/d0f0c0/d0f0c0.png) | TeaGreen | #FFD0F0C0 | N |
+| ![TealBlue](https://dummyimage.com/80x20/367588/367588.png) | TealBlue | #FF367588 | N |
+| ![TealGreen](https://dummyimage.com/80x20/006d5b/006d5b.png) | TealGreen | #FF006D5B | N |
+| ![TeaRoseOrange](https://dummyimage.com/80x20/f88379/f88379.png) | TeaRoseOrange | #FFF88379 | N |
+| ![TeaRoseRose](https://dummyimage.com/80x20/f4c2c2/f4c2c2.png) | TeaRoseRose | #FFF4C2C2 | N |
+| ![TennéTawny](https://dummyimage.com/80x20/cd5700/cd5700.png) | TennéTawny | #FFCD5700 | N |
+| ![TerraCotta](https://dummyimage.com/80x20/e2725b/e2725b.png) | TerraCotta | #FFE2725B | N |
+| ![ThulianPink](https://dummyimage.com/80x20/de6fa1/de6fa1.png) | ThulianPink | #FFDE6FA1 | N |
+| ![TickleMePink](https://dummyimage.com/80x20/fc89ac/fc89ac.png) | TickleMePink | #FFFC89AC | N |
+| ![TiffanyBlue](https://dummyimage.com/80x20/0abab5/0abab5.png) | TiffanyBlue | #FF0ABAB5 | N |
+| ![TigerSEye](https://dummyimage.com/80x20/e08d3c/e08d3c.png) | TigerSEye | #FFE08D3C | N |
+| ![Timberwolf](https://dummyimage.com/80x20/dbd7d2/dbd7d2.png) | Timberwolf | #FFDBD7D2 | N |
+| ![TitaniumYellow](https://dummyimage.com/80x20/eee600/eee600.png) | TitaniumYellow | #FFEEE600 | N |
+| ![Toolbox](https://dummyimage.com/80x20/746cc0/746cc0.png) | Toolbox | #FF746CC0 | N |
+| ![TractorRed](https://dummyimage.com/80x20/fd0e35/fd0e35.png) | TractorRed | #FFFD0E35 | N |
+| ![TropicalRainForest](https://dummyimage.com/80x20/00755e/00755e.png) | TropicalRainForest | #FF00755E | N |
+| ![TuftsBlue](https://dummyimage.com/80x20/417dc1/417dc1.png) | TuftsBlue | #FF417DC1 | N |
+| ![Tumbleweed](https://dummyimage.com/80x20/deaa88/deaa88.png) | Tumbleweed | #FFDEAA88 | N |
+| ![TurkishRose](https://dummyimage.com/80x20/b57281/b57281.png) | TurkishRose | #FFB57281 | N |
+| ![Turquoise1](https://dummyimage.com/80x20/30d5c8/30d5c8.png) | Turquoise1 | #FF30D5C8 | N |
+| ![TurquoiseBlue](https://dummyimage.com/80x20/00ffef/00ffef.png) | TurquoiseBlue | #FF00FFEF | N |
+| ![TurquoiseGreen](https://dummyimage.com/80x20/a0d6b4/a0d6b4.png) | TurquoiseGreen | #FFA0D6B4 | N |
+| ![TuscanRed](https://dummyimage.com/80x20/823535/823535.png) | TuscanRed | #FF823535 | N |
+| ![TwilightLavender](https://dummyimage.com/80x20/8a496b/8a496b.png) | TwilightLavender | #FF8A496B | N |
+| ![TyrianPurple](https://dummyimage.com/80x20/66023c/66023c.png) | TyrianPurple | #FF66023C | N |
+| ![UaBlue](https://dummyimage.com/80x20/0033aa/0033aa.png) | UaBlue | #FF0033AA | N |
+| ![UaRed](https://dummyimage.com/80x20/d9004c/d9004c.png) | UaRed | #FFD9004C | N |
+| ![Ube](https://dummyimage.com/80x20/8878c3/8878c3.png) | Ube | #FF8878C3 | N |
+| ![UclaBlue](https://dummyimage.com/80x20/536895/536895.png) | UclaBlue | #FF536895 | N |
+| ![UclaGold](https://dummyimage.com/80x20/ffb300/ffb300.png) | UclaGold | #FFFFB300 | N |
+| ![UfoGreen](https://dummyimage.com/80x20/3cd070/3cd070.png) | UfoGreen | #FF3CD070 | N |
+| ![Ultramarine](https://dummyimage.com/80x20/120a8f/120a8f.png) | Ultramarine | #FF120A8F | N |
+| ![UltramarineBlue](https://dummyimage.com/80x20/4166f5/4166f5.png) | UltramarineBlue | #FF4166F5 | N |
+| ![UltraPink](https://dummyimage.com/80x20/ff6fff/ff6fff.png) | UltraPink | #FFFF6FFF | N |
+| ![Umber](https://dummyimage.com/80x20/635147/635147.png) | Umber | #FF635147 | N |
+| ![UnitedNationsBlue](https://dummyimage.com/80x20/5b92e5/5b92e5.png) | UnitedNationsBlue | #FF5B92E5 | N |
+| ![UnmellowYellow](https://dummyimage.com/80x20/ffff66/ffff66.png) | UnmellowYellow | #FFFFFF66 | N |
+| ![UpForestGreen](https://dummyimage.com/80x20/014421/014421.png) | UpForestGreen | #FF014421 | N |
+| ![UpMaroon](https://dummyimage.com/80x20/7b1113/7b1113.png) | UpMaroon | #FF7B1113 | N |
+| ![UpsdellRed](https://dummyimage.com/80x20/ae2029/ae2029.png) | UpsdellRed | #FFAE2029 | N |
+| ![Urobilin](https://dummyimage.com/80x20/e1ad21/e1ad21.png) | Urobilin | #FFE1AD21 | N |
+| ![UscCardinal](https://dummyimage.com/80x20/990000/990000.png) | UscCardinal | #FF990000 | N |
+| ![UscGold](https://dummyimage.com/80x20/ffcc00/ffcc00.png) | UscGold | #FFFFCC00 | N |
+| ![UtahCrimson](https://dummyimage.com/80x20/d3003f/d3003f.png) | UtahCrimson | #FFD3003F | N |
+| ![Vanilla](https://dummyimage.com/80x20/f3e5ab/f3e5ab.png) | Vanilla | #FFF3E5AB | N |
+| ![VegasGold](https://dummyimage.com/80x20/c5b358/c5b358.png) | VegasGold | #FFC5B358 | N |
+| ![VenetianRed](https://dummyimage.com/80x20/c80815/c80815.png) | VenetianRed | #FFC80815 | N |
+| ![Verdigris](https://dummyimage.com/80x20/43b3ae/43b3ae.png) | Verdigris | #FF43B3AE | N |
+| ![Vermilion](https://dummyimage.com/80x20/e34234/e34234.png) | Vermilion | #FFE34234 | N |
+| ![Veronica](https://dummyimage.com/80x20/a020f0/a020f0.png) | Veronica | #FFA020F0 | N |
+| ![Violet1](https://dummyimage.com/80x20/8f00ff/8f00ff.png) | Violet1 | #FF8F00FF | N |
+| ![VioletColorWheel](https://dummyimage.com/80x20/7f00ff/7f00ff.png) | VioletColorWheel | #FF7F00FF | N |
+| ![VioletRyb](https://dummyimage.com/80x20/8601af/8601af.png) | VioletRyb | #FF8601AF | N |
+| ![Viridian](https://dummyimage.com/80x20/40826d/40826d.png) | Viridian | #FF40826D | N |
+| ![VividAuburn](https://dummyimage.com/80x20/922724/922724.png) | VividAuburn | #FF922724 | N |
+| ![VividBurgundy](https://dummyimage.com/80x20/9f1d35/9f1d35.png) | VividBurgundy | #FF9F1D35 | N |
+| ![VividCerise](https://dummyimage.com/80x20/da1d81/da1d81.png) | VividCerise | #FFDA1D81 | N |
+| ![VividTangerine](https://dummyimage.com/80x20/ffa089/ffa089.png) | VividTangerine | #FFFFA089 | N |
+| ![VividViolet](https://dummyimage.com/80x20/9f00ff/9f00ff.png) | VividViolet | #FF9F00FF | N |
+| ![WarmBlack](https://dummyimage.com/80x20/004242/004242.png) | WarmBlack | #FF004242 | N |
+| ![Wenge](https://dummyimage.com/80x20/645452/645452.png) | Wenge | #FF645452 | N |
+| ![WildBlueYonder](https://dummyimage.com/80x20/a2add0/a2add0.png) | WildBlueYonder | #FFA2ADD0 | N |
+| ![WildStrawberry](https://dummyimage.com/80x20/ff43a4/ff43a4.png) | WildStrawberry | #FFFF43A4 | N |
+| ![WildWatermelon](https://dummyimage.com/80x20/fc6c85/fc6c85.png) | WildWatermelon | #FFFC6C85 | N |
+| ![Wisteria](https://dummyimage.com/80x20/c9a0dc/c9a0dc.png) | Wisteria | #FFC9A0DC | N |
+| ![Xanadu](https://dummyimage.com/80x20/738678/738678.png) | Xanadu | #FF738678 | N |
+| ![YaleBlue](https://dummyimage.com/80x20/0f4d92/0f4d92.png) | YaleBlue | #FF0F4D92 | N |
+| ![YellowMunsell](https://dummyimage.com/80x20/efcc00/efcc00.png) | YellowMunsell | #FFEFCC00 | N |
+| ![YellowNcs](https://dummyimage.com/80x20/ffd300/ffd300.png) | YellowNcs | #FFFFD300 | N |
+| ![YellowProcess](https://dummyimage.com/80x20/ffef00/ffef00.png) | YellowProcess | #FFFFEF00 | N |
+| ![YellowRyb](https://dummyimage.com/80x20/fefe33/fefe33.png) | YellowRyb | #FFFEFE33 | N |
+| ![Zaffre](https://dummyimage.com/80x20/0014a8/0014a8.png) | Zaffre | #FF0014A8 | N |
+| ![ZinnwalditeBrown](https://dummyimage.com/80x20/2c1608/2c1608.png) | ZinnwalditeBrown | #FF2C1608 | N |
