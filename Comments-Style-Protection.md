@@ -4,7 +4,7 @@
 var wb = new XLWorkbook();
 var ws = wb.Worksheets.Add("Protection");
 
-ws.Cell("A1").Comment.Style
+ws.Cell("A1").CreateComment().Style
   .Protection.SetLocked(false)
   .Protection.SetLockText(false);
 
