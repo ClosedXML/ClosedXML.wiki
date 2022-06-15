@@ -1,0 +1,93 @@
+# Pivot table style
+Pivot tables are a separate part of a workbook and their style isn't connected to the cells in the workbook. The style displayed in the worksheet is derived from pivot table theme and its style. If you want to change the style of pivot table, you have to specify style for the pivot table itself.
+
+Style of the pivot table cells in the worksheet pivot is determined by a pivot table theme and by differential styles for subset of pivot table (pivot area).
+
+> Pivot tables and styles especially are in a pre-alpha stage and expect a lot of errors. ClosedXML is mostly able to create a workbook with a styled pivot table.
+
+## Theme
+OOXML has several default themes for a pivot table. Each theme defines style for elements of the pivot table. The theme of a pivot table can be changed by setting the property `IXLPivotTable.Theme`. OOXML contains several predefined themes that are represented by `XLPivotTableTheme` enum. The `XLPivotTableTheme.None` only specifies a default *Calibri* font and size 11.
+
+```csharp
+IXLPivotTable pt = sheet.PivotTables.Add("pivot", sheet.Cell(1, 1), table.AsRange());
+pt.Theme = XLPivotTableTheme.PivotStyleLight16;
+```
+
+![Styles-PivotTable-ThemeSectionExcel](https://user-images.githubusercontent.com/7634052/173938880-b48cdf6c-c13f-4851-96fd-0f2c06eca25d.png)
+
+## Differential styles
+Pivot table defines a map of pivot areas and for each area defines a differential style. The area can be very specific.
+![Pivot table structure](https://user-images.githubusercontent.com/7634052/173940377-99d605b4-493b-4232-98e3-5a93aabb185c.png)
+
+Each area has a criteria that are used to determine which cells of the table satisfy the criteria and thus have applied differential style.
+
+The most basic criteria to determine an area is a type, as seen at the image above. There are many others, e.g. only cells that are on a row with a specific pivot field and many others. Full details of all possible criteria can be found in chapter 18.3.1.68 of ECMA-376.
+
+Each cell can be a member of multiple areas. Each area contributes a piece of a style and the final style for the cell is determined by combining the area styles. E.g. If there were two column fields and there were two areas with a specified style: header area of column field 1 should be bold + header  area of column field 2 should be red, the combined style would be bold red, because header for each column field references the same cell.
+
+It's possible to select an are in Excel by moving around a table and looking for a change into a small arrow. Once the arrow appears, click once to select whole area and Excel can now apply the style to the selected area.
+
+![Styles-PivotTable-AreaSectionExcel](https://user-images.githubusercontent.com/7634052/173942488-d2da52bf-1b61-4f8e-baae-33b01969a534.png)
+
+# Examples
+## Row grand total
+ClosedXML can modify the style of a row grand total area of a table. Use the `XLPivotTable.StyleFormats.RowGrandTotalFormats.ForElement` API for that. It's necessary to specify what part of the row grand total should the style be applied. The following example applies
+* large font size to the whole row 
+* red color to the row grand total label area
+* green color to the row grand total data area
+
+![Styles-PivotTable-RowGrandTotal](https://user-images.githubusercontent.com/7634052/173942968-91751f06-a677-4dff-a5cc-79a0f9870ac4.png)
+
+<details>
+<summary style="font-size:14px">Setup code</summary>
+<p>
+
+```csharp
+private record Pastry(string Name, int? Code, int NumberOfOrders, double Quality, string Month, DateTime? BakeDate);
+
+var pastries = new[]
+{
+	new Pastry("Croissant", 101, 150, 60.2, "Apr", new DateTime(2016, 04, 21)),
+	new Pastry("Croissant", 101, 250, 50.42, "May", new DateTime(2016, 05, 03)),
+	new Pastry("Croissant", 101, 134, 22.12, "Jun", new DateTime(2016, 06, 24)),
+	new Pastry("Doughnut", 102, 250, 89.99, "Apr", new DateTime(2017, 04, 23)),
+	new Pastry("Doughnut", 102, 225, 70, "May", new DateTime(2016, 05, 24)),
+	new Pastry("Doughnut", 102, 210, 75.33, "Jun", new DateTime(2016, 06, 02)),
+	new Pastry("Bearclaw", 103, 134, 10.24, "Apr", new DateTime(2016, 04, 27)),
+	new Pastry("Bearclaw", 103, 184, 33.33, "May", new DateTime(2016, 05, 20)),
+	new Pastry("Bearclaw", 103, 124, 25, "Jun", new DateTime(2017, 06, 05)),
+	new Pastry("Danish", 104, 394, -20.24, "Apr", new DateTime(2017, 04, 24)),
+	new Pastry("Danish", 104, 190, 60, "May", new DateTime(2017, 05, 08)),
+	new Pastry("Danish", 104, 221, 24.76, "Jun", new DateTime(2016, 06, 21)),
+
+    // Deliberately add different casings of same string to ensure pivot table doesn't duplicate it.
+    new Pastry("Scone", 105, 135, 0, "Apr", new DateTime(2017, 04, 22)),
+	new Pastry("SconE", 105, 122, 5.19, "May", new DateTime(2017, 05, 03)),
+	new Pastry("SCONE", 105, 243, 44.2, "Jun", new DateTime(2017, 06, 14)),
+
+    // For ContainsBlank and integer rows/columns test
+    new Pastry("Scone", null, 255, 18.4, null, null),
+};
+```
+</p></details>
+
+```csharp
+using var wb = new XLWorkbook();
+var ws = wb.Worksheets.Add("PastrySalesData");
+var table = ws.Cell(1, 1).InsertTable(pastries, "PastrySalesData", true);
+
+IXLWorksheet ptSheet = wb.Worksheets.Add("pivot");
+IXLPivotTable pt = ptSheet.PivotTables.Add("pivot", ptSheet.Cell(1, 1), table.AsRange());
+
+pt.Theme = XLPivotTableTheme.None;
+pt.SetRowHeaderCaption("Pastry sales");
+pt.RowLabels.Add("Name");
+pt.ColumnLabels.Add("Month");
+pt.Values.Add("NumberOfOrders").SetSummaryFormula(XLPivotSummary.Sum);
+
+pt.StyleFormats.RowGrandTotalFormats.ForElement(XLPivotStyleFormatElement.All).Style.Font.FontSize = 25;
+pt.StyleFormats.RowGrandTotalFormats.ForElement(XLPivotStyleFormatElement.Label).Style.Fill.BackgroundColor = XLColor.Red;
+pt.StyleFormats.RowGrandTotalFormats.ForElement(XLPivotStyleFormatElement.Data).Style.Fill.BackgroundColor = XLColor.Green;
+
+wb.SaveAs("output.xlsx");
+```
