@@ -89,7 +89,7 @@ monthRowField.StyleFormats.Header.Style.Font.SetBold().Font.SetFontSize(20);
 
 countryColumnField.StyleFormats.Header.Style.Fill.SetBackgroundColor(XLColor.Orange).Font.SetItalic().Font.SetFontSize(12);
 
-wb.SaveAs("example-row-header.xlsx");
+wb.SaveAs("example-style-pivot-table-headers.xlsx");
 ```
 
 ## Row grand total
@@ -151,7 +151,7 @@ pt.StyleFormats.RowGrandTotalFormats.ForElement(XLPivotStyleFormatElement.All).S
 pt.StyleFormats.RowGrandTotalFormats.ForElement(XLPivotStyleFormatElement.Label).Style.Fill.BackgroundColor = XLColor.Red;
 pt.StyleFormats.RowGrandTotalFormats.ForElement(XLPivotStyleFormatElement.Data).Style.Fill.BackgroundColor = XLColor.Green;
 
-wb.SaveAs("output.xlsx");
+wb.SaveAs("example-style-pivot-table-grand-total.xlsx");
 ```
 
 
