@@ -131,6 +131,8 @@ We are gradually transitioning to a new [wiki](https://ClosedXML.readthedocs.io)
 
 [Using Phonetics](Using-Phonetics)
 
+[Pivot Table Styles](Pivot-Table-Styles)
+
 ## Ranges
 
 
