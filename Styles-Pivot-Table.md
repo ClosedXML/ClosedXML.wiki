@@ -365,6 +365,70 @@ wb.SaveAs("example-style-pivot-table-subtotal-bottom.xlsx");
 
 ```
 
+## A combination of some rows and columns
+Pivot table styling allows to select a combination of some columns and rows. ClosedXML has an API for that. Take an axis field from `IXLPivotTable.Rowlabels`/`IXLPivotTable.ColumnLabels` and on the `IXLPivotStyleFormats` property of `IXLPivotField.StyleFormats.DataValuesFormat` call a method `AndWith(IXLPivotField, Predicate<object>)`. The predicate is there to select only certain cells of the field. The value received by the predicate is a value of a cell in the column/row of the field. The method `AndWith` is not limited to other axis, see further examples.
+
+In the example, we select only cells that are in 
+* a row for field **Month** that has a value *Jun* or *May* and 
+* a column of a field **Country** with a value *Botswana*
+
+![image](https://user-images.githubusercontent.com/7634052/174175359-7c231c26-54f9-4595-8356-87983b8e7469.png)
+
+<details>
+<summary style="font-size:14px">Setup code</summary>
+<p>
+
+```csharp
+public record Pastry(string Name, string Country, int NumberOfOrders, double Quality, string Month, DateTime? BakeDate);
+var pastries = new[]
+{
+	new Pastry("Croissant", "India", 150, 60.2, "Apr", new DateTime(2016, 04, 21)),
+	new Pastry("Croissant", "Niger", 250, 50.42, "May", new DateTime(2016, 05, 03)),
+	new Pastry("Croissant", "Botswana", 134, 22.12, "Jun", new DateTime(2016, 06, 24)),
+	new Pastry("Doughnut", "France", 250, 89.99, "Apr", new DateTime(2017, 04, 23)),
+	new Pastry("Doughnut", "Botswana", 225, 70, "May", new DateTime(2016, 05, 24)),
+	new Pastry("Doughnut", "Botswana", 210, 75.33, "Jun", new DateTime(2016, 06, 02)),
+	new Pastry("Bearclaw", "India", 134, 10.24, "Apr", new DateTime(2016, 04, 27)),
+	new Pastry("Bearclaw", "Botswana", 184, 33.33, "May", new DateTime(2016, 05, 20)),
+	new Pastry("Bearclaw", "Botswana", 124, 25, "Jun", new DateTime(2017, 06, 05)),
+	new Pastry("Danish", "India", 394, -20.24, "Apr", new DateTime(2017, 04, 24)),
+	new Pastry("Danish", "Botswana", 190, 60, "May", new DateTime(2017, 05, 08)),
+	new Pastry("Danish", "France", 221, 24.76, "Jun", new DateTime(2016, 06, 21)),
+	new Pastry("Scone", "India", 135, 0, "Apr", new DateTime(2017, 04, 22)),
+	new Pastry("SconE", "Botswana", 122, 5.19, "May", new DateTime(2017, 05, 03)),
+	new Pastry("SCONE", "France", 243, 44.2, "Jun", new DateTime(2017, 06, 14)),
+};
+
+using var wb = new XLWorkbook();
+var ws = wb.Worksheets.Add("PastrySalesData");
+var table = ws.Cell(1, 1).InsertTable(pastries, "PastrySalesData", true);
+
+IXLWorksheet ptSheet = wb.Worksheets.Add("pivot");
+IXLPivotTable pt = ptSheet.PivotTables.Add("pivot", ptSheet.Cell(1, 1), table.AsRange());
+ptSheet.SetTabActive();
+pt.SetRowHeaderCaption("Pastry sales");
+```
+</p></details>
+
+```csharp
+pt.Theme = XLPivotTableTheme.None;
+
+IXLPivotField nameRowField = pt.RowLabels.Add("Name");
+IXLPivotField monthColumnField = pt.RowLabels.Add("Month");
+
+IXLPivotField countryColumnField = pt.ColumnLabels.Add("Country");
+
+pt.Values.Add("NumberOfOrders").SetSummaryFormula(XLPivotSummary.Sum);
+
+nameRowField.StyleFormats.DataValuesFormat
+	.AndWith(countryColumnField, cellValue => cellValue == "Botswana")
+	.AndWith(monthColumnField, cellValue => cellValue == "May" || cellValue == "Jun")
+	.Style.Fill.SetBackgroundColor(XLColor.LightBlue).Font.SetBold(true);
+
+wb.SaveAs("example-style-pivot-table-data-value-combination-of-row-and-column.xlsx");
+```
+
+
 ## Row grand total
 ClosedXML can modify the style of a row grand total area of a table. Use the `XLPivotTable.StyleFormats.RowGrandTotalFormats.ForElement` API for that. It's necessary to specify what part of the row grand total should the style be applied. The following example applies
 * large font size to the whole row 
@@ -426,7 +490,6 @@ pt.StyleFormats.RowGrandTotalFormats.ForElement(XLPivotStyleFormatElement.Data).
 
 wb.SaveAs("example-style-pivot-table-grand-total.xlsx");
 ```
-
 
 
 
