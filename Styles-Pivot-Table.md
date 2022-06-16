@@ -30,6 +30,68 @@ It's possible to select an are in Excel by moving around a table and looking for
 ![Styles-PivotTable-AreaSectionExcel](https://user-images.githubusercontent.com/7634052/173942488-d2da52bf-1b61-4f8e-baae-33b01969a534.png)
 
 # Examples
+## Headers
+The header is an area common for all row/column fields. The final style is determined by combined differential styles of all fields for the axis that define style for its header. Use the `IXLPivotTable.RowLabels` or `IXLPivotTable.ColumnLabels` to access the pivot field  and then use the `IXLPivotField.StyleFormat.Header` to modify the style of a header of the field for specific axis.
+
+In the example, the both row fields specify the header style and the resulting style is a combination of both styles. Column dimension has only one field and its style modifies the column header, not the row header.
+
+![image](https://user-images.githubusercontent.com/7634052/174149060-610eee00-3b37-47dd-bc7f-99f1576b7056.png)
+
+<details>
+<summary style="font-size:14px">Setup code</summary>
+<p>
+
+```csharp
+private record Pastry(string Name, string Country, int NumberOfOrders, double Quality, string Month, DateTime? BakeDate);
+var pastries = new[]
+{
+	new Pastry("Croissant", "India", 150, 60.2, "Apr", new DateTime(2016, 04, 21)),
+	new Pastry("Croissant", "Niger", 250, 50.42, "May", new DateTime(2016, 05, 03)),
+	new Pastry("Croissant", "Botswana", 134, 22.12, "Jun", new DateTime(2016, 06, 24)),
+	new Pastry("Doughnut", "France", 250, 89.99, "Apr", new DateTime(2017, 04, 23)),
+	new Pastry("Doughnut", "Botswana", 225, 70, "May", new DateTime(2016, 05, 24)),
+	new Pastry("Doughnut", "Botswana", 210, 75.33, "Jun", new DateTime(2016, 06, 02)),
+	new Pastry("Bearclaw", "India", 134, 10.24, "Apr", new DateTime(2016, 04, 27)),
+	new Pastry("Bearclaw", "India", 184, 33.33, "May", new DateTime(2016, 05, 20)),
+	new Pastry("Bearclaw", "France", 124, 25, "Jun", new DateTime(2017, 06, 05)),
+	new Pastry("Danish", "India", 394, -20.24, "Apr", new DateTime(2017, 04, 24)),
+	new Pastry("Danish", "France", 190, 60, "May", new DateTime(2017, 05, 08)),
+	new Pastry("Danish", "France", 221, 24.76, "Jun", new DateTime(2016, 06, 21)),
+        new Pastry("Scone", "India", 135, 0, "Apr", new DateTime(2017, 04, 22)),
+	new Pastry("SconE", "Botswana", 122, 5.19, "May", new DateTime(2017, 05, 03)),
+	new Pastry("SCONE", "France", 243, 44.2, "Jun", new DateTime(2017, 06, 14)),
+};
+
+using var wb = new XLWorkbook();
+var ws = wb.Worksheets.Add("PastrySalesData");
+var table = ws.Cell(1, 1).InsertTable(pastries, "PastrySalesData", true);
+
+IXLWorksheet ptSheet = wb.Worksheets.Add("pivot");
+IXLPivotTable pt = ptSheet.PivotTables.Add("pivot", ptSheet.Cell(1, 1), table.AsRange());
+
+pt.Theme = XLPivotTableTheme.None;
+pt.SetRowHeaderCaption("Pastry sales");
+
+```
+</p></details>
+
+```csharp
+
+IXLPivotField nameRowField = pt.RowLabels.Add("Name");
+IXLPivotField monthRowField = pt.RowLabels.Add("Month");
+
+IXLPivotField countryColumnField = pt.ColumnLabels.Add("Country");
+
+pt.Values.Add("NumberOfOrders").SetSummaryFormula(XLPivotSummary.Sum);
+
+nameRowField.StyleFormats.Header.Style.Fill.BackgroundColor = XLColor.LightBlue;
+monthRowField.StyleFormats.Header.Style.Font.SetBold().Font.SetFontSize(20);
+
+countryColumnField.StyleFormats.Header.Style.Fill.SetBackgroundColor(XLColor.Orange).Font.SetItalic().Font.SetFontSize(12);
+
+wb.SaveAs("example-row-header.xlsx");
+```
+
 ## Row grand total
 ClosedXML can modify the style of a row grand total area of a table. Use the `XLPivotTable.StyleFormats.RowGrandTotalFormats.ForElement` API for that. It's necessary to specify what part of the row grand total should the style be applied. The following example applies
 * large font size to the whole row 
@@ -90,4 +152,19 @@ pt.StyleFormats.RowGrandTotalFormats.ForElement(XLPivotStyleFormatElement.Label)
 pt.StyleFormats.RowGrandTotalFormats.ForElement(XLPivotStyleFormatElement.Data).Style.Fill.BackgroundColor = XLColor.Green;
 
 wb.SaveAs("output.xlsx");
+```
+
+
+
+
+<details>
+<summary style="font-size:14px">Setup code</summary>
+<p>
+
+```csharp
+
+```
+</p></details>
+
+```csharp
 ```
