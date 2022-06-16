@@ -274,6 +274,7 @@ pt.SetRowHeaderCaption("Pastry sales");
 
 ```csharp
 pt.Theme = XLPivotTableTheme.None;
+pt.SetSubtotals(XLPivotSubtotals.AtTop);
 
 IXLPivotField nameRowField = pt.RowLabels.Add("Name");
 pt.RowLabels.Add("Month");
