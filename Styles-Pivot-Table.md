@@ -155,6 +155,74 @@ countryColumnField.StyleFormats.Label.Style.Fill.SetBackgroundColor(XLColor.Oran
 wb.SaveAs("example-style-pivot-table-labels.xlsx");
 ```
 
+## Data values in rows and columns
+Basic use of data area styling follows an established pattern. It is however the different in a first practical demonstration of dynamic styling criteria  from the pivot styling options. You can set style for data values of a data values fields by first getting the pivot field (`IXLPivotTable.RowLabels` or `IXLPivotTable.ColumnLabels`) and then by setting the `IXLPivotField.StyleFormats.DataValuesFormat.Style` property for desired style.
+Just like other places, when a cell is a part of multiple possible areas, the final style is created by combining all the eligible styles.
+
+Specifying the data value area style doesn't affect styling for field labels or headers.
+
+To be clear, by specifying a style for a row field data area, we mean that criteria to apply the style are ***all cells that are on a same row as the field label and are in a data area***. Calculated number in grand total area are considered a data area. Same thing for the column fields.
+
+That is the reason why in the image without any collapsed rows there aren't any bold data values. No cell with a number is on a row with name row field label. Once the rows for all months of Danish and Doughnut are collapsed, the number are automatically summed up to the respective labels and styling is reapplied. The cells for Danish (B7:E7) and Doughnut (B12:E12) are no longer on a row with label for any month, so there isn't a light blue background. On the other hand, they are not on a row with a label of a Name field and thus have applied style bold. This is a practical demonstration of how the styles of pivot table are applied dynamically (even with different layout form).
+
+Pivot table without any collapsed rows | Pivot table with collapses rows
+---------------|----------------
+![image](https://user-images.githubusercontent.com/7634052/174155164-7e393d19-7957-49d1-a189-d78084ec0ac6.png) | ![image](https://user-images.githubusercontent.com/7634052/174154839-e5ca17d9-b17f-47f0-9b5a-95ec7313bd15.png)
+Pivot table without collapsed rows in tabular form | Pivot table with collapsed rows in tabular form
+![image](https://user-images.githubusercontent.com/7634052/174157435-44ac537f-c8d8-4088-a52c-d6b07e65e96b.png) | ![image](https://user-images.githubusercontent.com/7634052/174157560-862c7b2c-5554-4792-8d52-f51445feed51.png)
+
+<details>
+<summary style="font-size:14px">Setup code</summary>
+<p>
+
+```csharp
+public record Pastry(string Name, string Country, int NumberOfOrders, double Quality, string Month, DateTime? BakeDate);
+var pastries = new[]
+{
+	new Pastry("Croissant", "India", 150, 60.2, "Apr", new DateTime(2016, 04, 21)),
+	new Pastry("Croissant", "Niger", 250, 50.42, "May", new DateTime(2016, 05, 03)),
+	new Pastry("Croissant", "Botswana", 134, 22.12, "Jun", new DateTime(2016, 06, 24)),
+	new Pastry("Doughnut", "France", 250, 89.99, "Apr", new DateTime(2017, 04, 23)),
+	new Pastry("Doughnut", "Botswana", 225, 70, "May", new DateTime(2016, 05, 24)),
+	new Pastry("Doughnut", "Botswana", 210, 75.33, "Jun", new DateTime(2016, 06, 02)),
+	new Pastry("Bearclaw", "India", 134, 10.24, "Apr", new DateTime(2016, 04, 27)),
+	new Pastry("Bearclaw", "India", 184, 33.33, "May", new DateTime(2016, 05, 20)),
+	new Pastry("Bearclaw", "France", 124, 25, "Jun", new DateTime(2017, 06, 05)),
+	new Pastry("Danish", "India", 394, -20.24, "Apr", new DateTime(2017, 04, 24)),
+	new Pastry("Danish", "France", 190, 60, "May", new DateTime(2017, 05, 08)),
+	new Pastry("Danish", "France", 221, 24.76, "Jun", new DateTime(2016, 06, 21)),
+	new Pastry("Scone", "India", 135, 0, "Apr", new DateTime(2017, 04, 22)),
+	new Pastry("SconE", "Botswana", 122, 5.19, "May", new DateTime(2017, 05, 03)),
+	new Pastry("SCONE", "France", 243, 44.2, "Jun", new DateTime(2017, 06, 14)),
+};
+
+using var wb = new XLWorkbook();
+var ws = wb.Worksheets.Add("PastrySalesData");
+var table = ws.Cell(1, 1).InsertTable(pastries, "PastrySalesData", true);
+
+IXLWorksheet ptSheet = wb.Worksheets.Add("pivot");
+IXLPivotTable pt = ptSheet.PivotTables.Add("pivot", ptSheet.Cell(1, 1), table.AsRange());
+
+pt.SetRowHeaderCaption("Pastry sales");
+
+```
+</p></details>
+
+```csharp
+pt.Theme = XLPivotTableTheme.None;
+
+IXLPivotField nameRowField = pt.RowLabels.Add("Name");
+IXLPivotField monthRowField = pt.RowLabels.Add("Month");
+
+pt.ColumnLabels.Add("Country");
+
+pt.Values.Add("NumberOfOrders").SetSummaryFormula(XLPivotSummary.Sum);
+
+nameRowField.StyleFormats.DataValuesFormat.Style.Font.Bold = true;
+monthRowField.StyleFormats.DataValuesFormat.Style.Fill.BackgroundColor = XLColor.LightBlue;
+
+wb.SaveAs("example-style-pivot-table-data-values-rows.xlsx");
+```
 
 ## Row grand total
 ClosedXML can modify the style of a row grand total area of a table. Use the `XLPivotTable.StyleFormats.RowGrandTotalFormats.ForElement` API for that. It's necessary to specify what part of the row grand total should the style be applied. The following example applies
