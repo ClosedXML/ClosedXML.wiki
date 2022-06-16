@@ -97,7 +97,7 @@ Field labels are an area with unique values of the field. Each label area can be
 
 In the example, both row and column fields have a different style for their field labels.
 
-Example in compact layout  | Example in tabular layout
+Example in a compact layout  | Example in a tabular layout
 :-------------------------:|:-------------------------:
 ![Example in compact layout](https://user-images.githubusercontent.com/7634052/174150949-69947189-f236-4035-b7b1-6a3019f30e44.png "Example in compact layout") | ![image](https://user-images.githubusercontent.com/7634052/174151939-58cf4128-e290-4238-b668-90819b59f67f.png "Example in tabular layout")
 
