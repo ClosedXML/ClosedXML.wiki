@@ -292,20 +292,77 @@ wb.SaveAs("example-style-pivot-table-subtotal-top.xlsx");
 ```
 
 ## Subtotals at the bottom of groups
+Subtotals require at least two fields in one axis. Once there are multiple fields, you can take any non-last and consider all rows within the field a group. The values of group rows can then summed though a subtotal function and displayed in a subtotal row/column.
 
+To style the subtotal row/column, it is necessary to
+* Enable subtotals for pivot table (default value is `XLPivotSubtotals.DoNotShow`) by setting `IXLPivottable.SetSubtotals(XLPivotSubtotals.AtBottom)`
+* For each non-last row/column field in an axis call `IXLPivotField.SetSubtotalsAtTop(false)`
+* Style the field with subtotal from previous step by modifying the `IXLPivotField.StyleFormats.Subtotal.Style`
+
+Styled subtotal rows without collapsed rows | Styled subtotal with collapsed rows
+--------------------------------------------|-------------------------------------
+![image](https://user-images.githubusercontent.com/7634052/174169579-cfe77979-4bd1-4f54-9132-7cc00d5953f6.png) | ![image](https://user-images.githubusercontent.com/7634052/174169650-833443ed-ed35-42cc-af09-5a14a695b998.png)
 
 <details>
 <summary style="font-size:14px">Setup code</summary>
 <p>
 
 ```csharp
+public record Pastry(string Name, string Country, int NumberOfOrders, double Quality, string Month, DateTime? BakeDate);
+var pastries = new[]
+{
+	new Pastry("Croissant", "India", 150, 60.2, "Apr", new DateTime(2016, 04, 21)),
+	new Pastry("Croissant", "Niger", 250, 50.42, "May", new DateTime(2016, 05, 03)),
+	new Pastry("Croissant", "Botswana", 134, 22.12, "Jun", new DateTime(2016, 06, 24)),
+	new Pastry("Doughnut", "France", 250, 89.99, "Apr", new DateTime(2017, 04, 23)),
+	new Pastry("Doughnut", "Botswana", 225, 70, "May", new DateTime(2016, 05, 24)),
+	new Pastry("Doughnut", "Botswana", 210, 75.33, "Jun", new DateTime(2016, 06, 02)),
+	new Pastry("Bearclaw", "India", 134, 10.24, "Apr", new DateTime(2016, 04, 27)),
+	new Pastry("Bearclaw", "India", 184, 33.33, "May", new DateTime(2016, 05, 20)),
+	new Pastry("Bearclaw", "France", 124, 25, "Jun", new DateTime(2017, 06, 05)),
+	new Pastry("Danish", "India", 394, -20.24, "Apr", new DateTime(2017, 04, 24)),
+	new Pastry("Danish", "France", 190, 60, "May", new DateTime(2017, 05, 08)),
+	new Pastry("Danish", "France", 221, 24.76, "Jun", new DateTime(2016, 06, 21)),
+	new Pastry("Scone", "India", 135, 0, "Apr", new DateTime(2017, 04, 22)),
+	new Pastry("SconE", "Botswana", 122, 5.19, "May", new DateTime(2017, 05, 03)),
+	new Pastry("SCONE", "France", 243, 44.2, "Jun", new DateTime(2017, 06, 14)),
+};
 
+using var wb = new XLWorkbook();
+var ws = wb.Worksheets.Add("PastrySalesData");
+var table = ws.Cell(1, 1).InsertTable(pastries, "PastrySalesData", true);
+
+IXLWorksheet ptSheet = wb.Worksheets.Add("pivot");
+IXLPivotTable pt = ptSheet.PivotTables.Add("pivot", ptSheet.Cell(1, 1), table.AsRange());
+
+ptSheet.SetTabActive();
+pt.SetRowHeaderCaption("Pastry sales");
 ```
 </p></details>
 
 ```csharp
-```
+pt.Theme = XLPivotTableTheme.None;
 
+IXLPivotField nameRowField = pt.RowLabels.Add("Name");
+pt.RowLabels.Add("Month");
+
+pt.ColumnLabels.Add("Country");
+
+pt.Values.Add("NumberOfOrders").SetSummaryFormula(XLPivotSummary.Sum);
+
+pt.SetSubtotals(XLPivotSubtotals.AtBottom); // For bottom subtotal has to be set to AtBottom value
+
+nameRowField
+	.SetSubtotalCaption("Sum of orders")
+	.SetSubtotalsAtTop(false)  // For bottom subtotal has to be set to false value
+	// .AddSubtotal(XLSubtotalFunction.Average) Bug - subtotal styling works only for default subtotal function (sum), fix per 18.10.2.1
+	;
+
+nameRowField.StyleFormats.Subtotal.Style.Fill.SetBackgroundColor(XLColor.LightBlue);
+
+wb.SaveAs("example-style-pivot-table-subtotal-bottom.xlsx");
+
+```
 
 ## Row grand total
 ClosedXML can modify the style of a row grand total area of a table. Use the `XLPivotTable.StyleFormats.RowGrandTotalFormats.ForElement` API for that. It's necessary to specify what part of the row grand total should the style be applied. The following example applies
