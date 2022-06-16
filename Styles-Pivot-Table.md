@@ -224,6 +224,89 @@ monthRowField.StyleFormats.DataValuesFormat.Style.Fill.BackgroundColor = XLColor
 wb.SaveAs("example-style-pivot-table-data-values-rows.xlsx");
 ```
 
+## Subtotals at the top of groups
+Subtotals at the top of the group is a function that calculates something from individual rows of the group and displays it next to the field that was used to define the group. 
+In order to use subtotals, pivot table need at least two levels of fields on the chosen axis. Without two levels, there is nothing to group. To enable subtotal, call `IXLPivotField.AddSubtotal(XLSubtotalFunction)` method with a selected function from the `XLSubtotalFunction` enum.
+
+Note that styling the top subtotal is same as styling the data values of a row/column field. Styling bottom subtotal requires different API bottom subtotal adds a new cells to the pivot table.
+
+If the field with a top subtotal is collapsed, the calculated subtotal data from the group row are replaced by a sum.
+Data values are from subtotal function  | Data values for collapsed rows is a sum
+---------- | ---------------
+![image](https://user-images.githubusercontent.com/7634052/174161709-44fe048f-e83c-4830-9950-fafcd5f7d875.png) | ![image](https://user-images.githubusercontent.com/7634052/174161891-2f95ec2e-f734-4731-a85f-ea110d9d5584.png)
+
+
+<details>
+<summary style="font-size:14px">Setup code</summary>
+<p>
+
+```csharp
+public record Pastry(string Name, string Country, int NumberOfOrders, double Quality, string Month, DateTime? BakeDate);
+var pastries = new[]
+{
+	new Pastry("Croissant", "India", 150, 60.2, "Apr", new DateTime(2016, 04, 21)),
+	new Pastry("Croissant", "Niger", 250, 50.42, "May", new DateTime(2016, 05, 03)),
+	new Pastry("Croissant", "Botswana", 134, 22.12, "Jun", new DateTime(2016, 06, 24)),
+	new Pastry("Doughnut", "France", 250, 89.99, "Apr", new DateTime(2017, 04, 23)),
+	new Pastry("Doughnut", "Botswana", 225, 70, "May", new DateTime(2016, 05, 24)),
+	new Pastry("Doughnut", "Botswana", 210, 75.33, "Jun", new DateTime(2016, 06, 02)),
+	new Pastry("Bearclaw", "India", 134, 10.24, "Apr", new DateTime(2016, 04, 27)),
+	new Pastry("Bearclaw", "India", 184, 33.33, "May", new DateTime(2016, 05, 20)),
+	new Pastry("Bearclaw", "France", 124, 25, "Jun", new DateTime(2017, 06, 05)),
+	new Pastry("Danish", "India", 394, -20.24, "Apr", new DateTime(2017, 04, 24)),
+	new Pastry("Danish", "France", 190, 60, "May", new DateTime(2017, 05, 08)),
+	new Pastry("Danish", "France", 221, 24.76, "Jun", new DateTime(2016, 06, 21)),
+	new Pastry("Scone", "India", 135, 0, "Apr", new DateTime(2017, 04, 22)),
+	new Pastry("SconE", "Botswana", 122, 5.19, "May", new DateTime(2017, 05, 03)),
+	new Pastry("SCONE", "France", 243, 44.2, "Jun", new DateTime(2017, 06, 14)),
+};
+
+using var wb = new XLWorkbook();
+var ws = wb.Worksheets.Add("PastrySalesData");
+var table = ws.Cell(1, 1).InsertTable(pastries, "PastrySalesData", true);
+
+IXLWorksheet ptSheet = wb.Worksheets.Add("pivot");
+IXLPivotTable pt = ptSheet.PivotTables.Add("pivot", ptSheet.Cell(1, 1), table.AsRange());
+
+pt.SetRowHeaderCaption("Pastry sales");
+```
+</p></details>
+
+```csharp
+pt.Theme = XLPivotTableTheme.None;
+
+IXLPivotField nameRowField = pt.RowLabels.Add("Name");
+pt.RowLabels.Add("Month");
+
+pt.ColumnLabels.Add("Country");
+
+pt.Values.Add("NumberOfOrders").SetSummaryFormula(XLPivotSummary.Sum);
+
+nameRowField
+	.SetSubtotalsAtTop(true) // By default, subtotal is always the top
+	.AddSubtotal(XLSubtotalFunction.Average);
+
+nameRowField.StyleFormats.DataValuesFormat.Style.Fill.SetBackgroundColor(XLColor.LightBlue);
+
+wb.SaveAs("example-style-pivot-table-subtotal-top.xlsx");
+```
+
+## Subtotals at the bottom of groups
+
+
+<details>
+<summary style="font-size:14px">Setup code</summary>
+<p>
+
+```csharp
+
+```
+</p></details>
+
+```csharp
+```
+
+
 ## Row grand total
 ClosedXML can modify the style of a row grand total area of a table. Use the `XLPivotTable.StyleFormats.RowGrandTotalFormats.ForElement` API for that. It's necessary to specify what part of the row grand total should the style be applied. The following example applies
 * large font size to the whole row 
