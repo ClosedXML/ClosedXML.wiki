@@ -20,15 +20,16 @@ Some conversions are dependent on a culture, e.g. text "1,25" can be converted t
 
 A1 is a blank cell. `N/A` means conversion is not available, thus result is `#VALUE!`
 
+Conversion from a value to blank value is not possible, so it is omitted from conversion table.
 > Conversion table is a work in progress
 
-| From\To   | blank         | logical  | number | text | error | array | reference |
-| ----------|---------------|----------|--------|------|-------|-------|-----------|
-| blank     | identity           |  false   | 1.0    | empty string | N/A | N/A | N/A|| 
-|           |               | `IF(A1,"blank is true", "false")` | `COS(A1)` results into 1, which means the value of COS was 0 | `IF(A1="",1,2)` is 1 | 
-| number    |  | 0 is false, other numbers are true |identity| convert number to text using culture  | N/A | N/A| N/A| 
-| text      | | |||||| 
-| error     |||||||| 
-| array     |||||||| 
-| reference |||||||| 
+| From\To   | logical  | number | text | error | array | reference |
+| ----------|----------|--------|------|-------|-------|-----------|
+| blank     |  false   | 1.0    | empty string | N/A | N/A | N/A|| 
+|           | `IF(A1,"blank is true", "false")` | `COS(A1)` results into 1, which means the value of COS was 0 | `IF(A1="",1,2)` is 1 | 
+| number    | 0 is false, other numbers are true |identity| convert number to text using culture  | N/A | N/A| N/A| 
+| text      | |||||| 
+| error     ||||||| 
+| array     ||||||| 
+| reference ||||||| 
 
