@@ -12,6 +12,8 @@ We are gradually transitioning to a new [wiki](https://ClosedXML.readthedocs.io)
 
 [How do I get the result of a formula?](How-do-I-get-the-result-of-a-formula)
 
+[Performance Guide](Performance-Guide)
+
 # Examples
 
 
