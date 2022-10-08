@@ -43,6 +43,10 @@ For outline fonts (or font sizes that don't have embedded bitmaps) is the MDW ca
 ### MDW for bitmap fonts
 MDW for bitmap sizes of fonts or pure bitmap fonts is taken directly from metrics of the font in the `EBDT` table (`SmallGlyphMetrics` or `BigGlyphMetrics`, field advance).
 
+```diff
+- Even through font rasterizer doesn't use bitmaps stored in the font file for rendering (ClearType is rendered from outline), the advance is still taken  from the EBDT table, even though bitmap data are not used.
+```
+
 ## PP
 Pixel padding is an extra space on the left and right border. PP is expressed in pixels and it is a whole number. It is used mostly by GUI for calculating NoC. It is calculated as
 
