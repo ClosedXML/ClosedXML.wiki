@@ -1,0 +1,91 @@
+# Cell Dimensions
+
+```diff
+# This page is a development documentation
+```
+
+Row has its height expressed in points, width of column is expressed in number of characters and fonts are rendered in pixels. This page describes a relationship and possible conversions between them.
+
+Although there is some documentation, it is mostly wrong or at least misleading.
+* Specification ECMA-376 18.3.1.13 described a width of a row and some conversions, but is incorrect. Numbers don't work.
+* [[MS-OI29500]: Office Implementation Information for ISO/IEC 29500 Standards Support](https://learn.microsoft.com/en-us/openspecs/office_standards/ms-oi29500/1fd4a662-8623-49c0-82f0-18fa91b413b8) gives a different formulas than the ECMA-376, but that formula is also incorrect.
+* Several forum/group posts that just don't work, at least not in recent versions of Excel.
+
+The info is a best conjecture about how it works developed through a lot of experimentation.
+
+# Terminology
+* MDW - Maximum Digit Width. A maximum width of a digit 0-9 in pixels. Whole number.
+* PP - Pixel Padding. An extra pixels at the left and right border of the cell.
+* NoC - Number of characters. A number displayed by the excel as a width of a column  during column resizing in a tooltip. Can be a fraction.
+* Width - A width of a column stored in the xlsx file. Expressed in MDW. Can be a fraction
+* Pixels - A width of a column in pixels, as displayed by an excel in a dialog during column resizing in a tooltip.
+
+## MDW
+MDW is a whole number that expresses a width of a digit with the largest advance. In most fonts,, digits have same size, but it takes the widest anyway.
+
+MDW can be determined either by its outline metrics or directly from rendered bitmap. Bitmap has a preference, if exists for the font size.
+This preference for bitmap metrics is the reason, why Calibri has MDW 7 at 11pts - because it's bitmap metric says so. Without bitmap, it should have MDW of 8, because advance of its metrics is 1038 for digits for 2048 unitsPerEm (`ROUND(1038/2048 * ROUND(11/72*96))` = `8`).
+
+### MDW for outline fonts
+For outline fonts (or font sizes that don't have embedded bitmaps) is the MDW calculated as folows:
+
+> MDW = ROUND((advanceWidthInFUnits/unitsPerEmInFUnits) * Round(fontSizeInPts/72*DpiX))
+
+`advanceWidthInFUnits` is taken from `hmtx` table of the font, `unitsPerEmInFUnits` is taken from `head` table.
+
+**Example**:
+96 DPI, 11 pt font has UnitsPerEm 2048 FUnits and maximum digit advance is 1161 FUints. Its MDW is 9 ( font size is 15 per `ROUND(11 / 72 * 96)`, and thus the result is `ROUND((1161 / 2048) * 15)` = `ROUND(8.50341796875)` = `9`).
+
+96 DPI, 11 pt font has UnitsPerEm 2048 FUnits and maximum digit advance is 1160 FUints. Its MDW is 8 (ROUND((1160 / 2048) * 15) = ROUND(8.49609375) = 8).
+
+96 DPI, 10 pt font, 2048 UnitsPerEm, maximum digit advance is 1161 FUints. Its MDW is 7 (`ROUND(1161/2048 * ROUND(10/72*96))` = `ROUND(1161/2048 * ROUND(13.3333333))` = `ROUND(7.36962890625)` = `7`)
+
+### MDW for bitmap fonts
+MDW for bitmap sizes of fonts or pure bitmap fonts is taken directly from metrics of the font in the `EBDT` table (`SmallGlyphMetrics` or `BigGlyphMetrics`, field advance).
+
+## PP
+Pixel padding is an extra space on the left and right border. PP is expressed in pixels and it is a whole number. It is used mostly by GUI for calculating NoC. It is calculated as
+
+> PP = 2 * CEILING(MD/4) + 1
+
+On each side of a text is a small border and there is an extra pixel for gridlines. This is the reason why the ECMA-376 has number 5 in its formulas. Calibri 11pt (default font for Excel) has MDW 7, so its PP is `2*CEILING(7/4)+1` = **5**.
+
+Source:  A post on a forum by JCurry, MSFT https://social.msdn.microsoft.com/Forums/en-US/9a6a9785-66ad-4b6b-bb9f-74429381bd72/margin-padding-in-cell-excel?forum=os_binaryfile
+
+## NoC
+Number of characters is a number that is used by Excel to express a with of a column. User also inputs this number to modify column width (Home ribbon tab, Format, Column Width). NoC is mostly for GUI, it is not saved to the file.
+
+> pixels >= (MDW + PP)  -> NoC = (px - PP) / MDW
+> pixels < (MDW + PP)   -> NoC = pixels / (MDW + PP)
+
+There are two equations that calculate the NoC. The breaking point is the NoC = 1.0 (=column can fit one digit and extra pixel padding). Thanks to this break, the NoC is non-linear.
+
+## Width
+Width is a number that represents a width of a column in the file. It is not displayed in the GUI, just stored in the file.
+
+> width = Math.Truncate((x.Px) / (decimal)MDW * 256m) / 256m,
+
+As far as I can see and test, pixels are just converted to the MDW directly with some rounding. That is far simpler.
+
+To verify the equations, I created a Workbook with columns that had width from 0-26, 126-129, 254-257, 500 and saved the file with three different fonts, so I had MDW 7, 8 and 9. I then took the values from the xml directly and compared it to the formula above. Numbers matched exactly (link to gist with numbers).
+
+# Observations
+## Excel internally uses whole pixels to express a width of a column
+Rationale:
+* Set a custom width of a column and modify MDW through style change. The custom column widths are unchanged in pixels, the columns with default width are have different width.
+* Set a custom width to a column. Save file. Modify the width that is slighly, less than 1px, minimum delta 1/256. Load and save again without any changes. The resaved version will have its width set to the value calculated from pixel value that was in the original file.
+
+# Metodology
+
+## Modify fonts
+1. Open FontForge
+2. Modify font, in most cases metrics of digits 0-9 or it's bitmap
+3. Rename font to something sensible
+4. Generate ttf font
+5. Install generated font file to Windows
+6. Start excel
+7. Change font of the Normal style to installed font
+8. Experiment and observe
+9. Close Excel and start over... and over...
+
+Optionally just modify font file in hexa editor and open +rename+generate it through FontForge as first stage.
