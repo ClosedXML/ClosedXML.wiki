@@ -97,7 +97,7 @@ Usage of WinDescent rather than typographical descent is also important. WinDesc
 
 # Width
 > TBD: 
-Not sure, I though that width of the adjusted cell is a width of the text + 2/6 of font size in px.
+Not sure, I though that width of the adjusted cell is a width of the text + 2/5 of font size in px (1/5 on each side) + PP.
 The PP is a part of adjusted width, by changing font, the width adjusts by few pixelss
 
 
