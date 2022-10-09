@@ -73,6 +73,44 @@ As far as I can see and test, pixels are just converted to the MDW directly with
 
 To verify the equations, I created a Workbook with columns that had width from 0-26, 126-129, 254-257, 500 and saved the file with three different fonts, so I had MDW 7, 8 and 9. I then took the values from the xml directly and compared it to the formula above. Numbers matched exactly (link to gist with numbers).
 
+# Adjust to content
+
+Adjust to content resizes a cell to it's content. The guesstimated logic of how Excel does it (so we can mimic it) is following:
+
+We need
+* UnitsPerEm
+* WinDescent
+* Font size
+* DPI
+
+> fontSizeInPx = fontSize / 72 * DpiX
+
+# Height
+Height of the adjusted cell consists of a central band where bottom of the band is aligned with the baseline and a space below and above the central band.
+> `cellHeight = ((UnitsPerEm - WinDescent) + 2 * Descent) / UnitsPerEm * fontSizeInPx`
+
+The `(UnitsPerEm - Descent)` is a height of the central band in FUnits. and the `2*Descent` is for upper and lower part.
+
+Note that we don's use ascent. That is intentional, e.g. for Calibri, ascent is 1950 FUnits and would be different than 1498 FUnits that is actually used. Ascent from font includes inner leading.
+Usage of WinDescent rather than typographical descent is also important. WinDescent is stored in OS/2 font table and can differ from topographical descent (e.g. for Calibri, topographical descent is 512 while WinDescent is 550).
+![image](https://user-images.githubusercontent.com/7634052/194731453-3f08db97-8b9a-498f-b1f6-72e4e56f4b21.png)
+
+# Width
+> TBD: 
+Not sure, I though that width of the adjusted cell is a width of the text + 2/6 of font size in px.
+The PP is a part of adjusted width, by changing font, the width adjusts by few pixelss
+
+
+# Example
+Let's take Calibri and scale it up to 100pt font at 96 DPI. Calibri has unitsPerEm 2048, WinDescent 550.
+
+Per our calculation, the height should be `((2048-550) + (2 * 550)) / 2048 * 100 / 72 * 96` = `169.140625` px. Descent is `35.80729166666667` px.
+
+The Excel auto-sizes the cell to width of 608px and height of 170px. 170px is basically 169.1px from our calculation (not sure how rounding works).
+
+Note:
+* Changing horizontal/vertical alignment doesn't change adjusted dimensions
+
 # Observations
 ## Excel internally uses whole pixels to express a width of a column
 Rationale:
