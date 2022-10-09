@@ -104,7 +104,7 @@ The 2 pixels is probably from PP.
 1.75% is estimated from experimentation with a font that has MDW 0 (all advances for digits are set to 0).
 
 # Example
-Let's take Calibri and scale it up to 100pt font at 96 DPI. Calibri has unitsPerEm 2048, WinDescent 550.
+Let's take Calibri and scale it up to 100pt font at 96 DPI. Calibri has unitsPerEm 2048, WinDescent 550. Text is centered.
 ![image](https://user-images.githubusercontent.com/7634052/194782233-383e7505-f567-4cec-8e2d-bce9247b619c.png)
 
 Letters `J` and `L` are used because their outline basically touches it's borders. 
