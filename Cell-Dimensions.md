@@ -96,17 +96,27 @@ Usage of WinDescent rather than typographical descent is also important. WinDesc
 ![image](https://user-images.githubusercontent.com/7634052/194731453-3f08db97-8b9a-498f-b1f6-72e4e56f4b21.png)
 
 # Width
-> TBD: 
-Not sure, I though that width of the adjusted cell is a width of the text + 2/5 of font size in px (1/5 on each side) + PP.
-The PP is a part of adjusted width, by changing font, the width adjusts by few pixelss
+Width is calculated from following formula:
+> =textWidthInPx*1.75% + 2 + maxDigitWidthInFontSize/4
+maxDigitWidthInFontSize is a MDW of a font size that is being rendered, normal MDW is from normal font of the workbook.
+The 2 pixels is probably from PP.
 
+1.75% is estimated from experimentation with a font that has MDW 0 (all advances for digits are set to 0).
 
 # Example
 Let's take Calibri and scale it up to 100pt font at 96 DPI. Calibri has unitsPerEm 2048, WinDescent 550.
+![image](https://user-images.githubusercontent.com/7634052/194782233-383e7505-f567-4cec-8e2d-bce9247b619c.png)
+
+Letters `J` and `L` are used because their outline basically touches it's borders. 
+
+![image](https://user-images.githubusercontent.com/7634052/194782296-9a610495-8938-4680-88ac-8e232cd58f19.png)
+![image](https://user-images.githubusercontent.com/7634052/194782309-33e42f6a-09d3-410b-b526-bd5c8e12b3ff.png)
 
 Per our calculation, the height should be `((2048-550) + (2 * 550)) / 2048 * 100 / 72 * 96` = `169.140625` px. Descent is `35.80729166666667` px.
 
 The Excel auto-sizes the cell to width of 608px and height of 170px. 170px is basically 169.1px from our calculation (not sure how rounding works).
+
+The width is `553  * 1.75% + 2 + 67/4` = `28.4275`. The 
 
 Note:
 * Changing horizontal/vertical alignment doesn't change adjusted dimensions
