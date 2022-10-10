@@ -93,11 +93,13 @@ The `(UnitsPerEm - Descent)` is a height of the central band in FUnits. and the 
 
 Note that we don's use ascent. That is intentional, e.g. for Calibri, ascent is 1950 FUnits and would be different than 1498 FUnits that is actually used. Ascent from font includes inner leading.
 Usage of WinDescent rather than typographical descent is also important. WinDescent is stored in OS/2 font table and can differ from topographical descent (e.g. for Calibri, topographical descent is 512 while WinDescent is 550).
+
 ![image](https://user-images.githubusercontent.com/7634052/194731453-3f08db97-8b9a-498f-b1f6-72e4e56f4b21.png)
 
 # Width
 Width is calculated from following formula:
 > =textWidthInPx*1.75% + 2 + maxDigitWidthInFontSize/4
+
 maxDigitWidthInFontSize is a MDW of a font size that is being rendered, normal MDW is from normal font of the workbook.
 The 2 pixels is probably from PP.
 
