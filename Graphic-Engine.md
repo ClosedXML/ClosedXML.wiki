@@ -1,3 +1,5 @@
+> WIP documentation for future release.
+
 Graphic Engine is an pluggable component (since `0.96.1`) that is responsible for working with image formats and fonts. Both image reading and rendered size measurement is a non-trivial problem that is out of scope of ClosedXML.
 
 # How to use
