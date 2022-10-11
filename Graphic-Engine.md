@@ -9,7 +9,7 @@ var loadOptions = new LoadOptions { GraphicEngine = SixLaborsEngine.Instance };
 using var workbook = new XLWorkbook(loadOptions);
 ```
 
-or on a global level by setting a static property `LoadOptions.DefaultGraphicsEngine` property
+or on a global level by setting a static property `LoadOptions.DefaultGraphicEngine` property
 ```csharp
 LoadOptions.DefaultGraphicEngine = SixLaborsEngine.Instance; // Subsequent workbooks will use the specified engine.
 using var workbook = new XLWorkbook();
