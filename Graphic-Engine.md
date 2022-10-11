@@ -2,8 +2,10 @@
 
 Graphic Engine is an pluggable component (since `0.96.1`) that is responsible for working with image formats and fonts. Both image reading and rendered size measurement is a non-trivial problem that is out of scope of ClosedXML.
 
-# How to use
-You can specify the engine globally or for each workbook. or on a global level by setting a static property `LoadOptions.DefaultGraphicEngine` property
+# How to specify a graphic engine
+**You can keep the default engine or you can specify a different one.**
+
+You can specify a different engine globally or individually for each workbook. Global level is done by through a static `LoadOptions.DefaultGraphicEngine` property
 ```csharp
 // On Windows
 LoadOptions.DefaultGraphicEngine = SixLaborsEngine.Instance;
