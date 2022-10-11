@@ -11,7 +11,7 @@ using var workbook = new XLWorkbook(loadOptions);
 
 or on a global level by setting a static property `LoadOptions.DefaultGraphicsEngine` property
 ```csharp
-LoadOptions.DefaultGraphicsEngine = SixLaborsEngine.Instance; // Subsequent workbooks will use the specified engine.
+LoadOptions.DefaultGraphicEngine = SixLaborsEngine.Instance; // Subsequent workbooks will use the specified engine.
 using var workbook = new XLWorkbook();
 ```
 
@@ -19,9 +19,15 @@ Workbook will use the first engine from the:
 * LoadOptions.GraphicEngine
 * LoadOptions.DefaultGraphicsEngine
 * DefaultGraphicEngine.External
+* DefaultGraphicEngine.Embedded
+
+# What engine to use
+It might be confusing what to use. Generally speaking, SixLabors engine is the easiest way to go with most functionality and least hassle. Keep the default engine, if
+* size of a binary is a problem (Blazor)
+* your use case doesn't use `AdjustToContent` much or you use mostly Calibri font.
 
 # Default engine
-The core ClosedXML package has a simple graphic engine that can read png, jpg (both JFIF and EXIF) and EMF files. There are two flavors that use a different font:
+The core ClosedXML package has a **simple** graphic engine that can read png, jpg (both JFIF and EXIF) and EMF files. There are two flavors that use a different font:
 * External - loads font from external source (%SystemRoot%/Fonts/calibri.ttf). This engine is the default one because Calibri is the default font for Excel, but probably won't work on non-windows encironments (unles syou copy font and set environment variables). Fonts are a copyrighted material and the selected font has Open Font License license and has dimensions similar to the Excel default Calibri font.
 * Embedded - uses an font metrics from a resource embedded in the dll. It uses a Noto Sans Display font layout to determine size of rendered text. 
 
@@ -42,3 +48,13 @@ Although the `SixLabors.Fonts` library is very good, but lacks some features, li
 
 # No System.Drawing.Common engine?
 Since [NET6](https://learn.microsoft.com/en-us/dotnet/core/compatibility/core-libraries/6.0/system-drawing-common-windows-only), the System.Drawing.Common only works on Windows. It throws a runtime exceptions on other platforms. It also uses unmanaged resources and is overall just troublesome choice.
+
+# Why doesn't ClosedXml just depends on SixLabors directly?
+Two reasons:
+1. I would like to keep ClosedXml reasonably dependency free.
+2. No clear winner I am happy with:
+* `System.Drawing.Common` is dead and broken on non-Windows environments
+* `SkiaSharp` is a native binary (no Blazor for sure), with all trouble that comes with it 
+* `SixLabors.ImageSharp` and `SixLabors.Fonts` - a package that changed license 4 times in 3 years (Apache 2.0, AGPL, Six Labors Split License) and a preview package with a dynamic development
+
+We would like to avoid this "replace complex dependency" situation in few years, so a pluggable component with a basic default engine that is probably the best.
