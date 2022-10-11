@@ -46,10 +46,11 @@ LoadOptions.DefaultGraphicsEngine = new SixLaborsEngine("Tahoma"); // If there i
 Although the `SixLabors.Fonts` library is very good, but lacks some features, like ClearType rendering technology that is used by Excel (and Windows in general). That can lead to different size of a text as rendered by Excel compared to the size reported by the `SixLabors.Fonts`.
 ![Excel-vs-SixLabors](https://user-images.githubusercontent.com/7634052/193482419-8746e079-0375-46ef-9595-4057debcd810.png)
 
-# No System.Drawing.Common engine?
+# Questions
+## No System.Drawing.Common engine?
 Since [NET6](https://learn.microsoft.com/en-us/dotnet/core/compatibility/core-libraries/6.0/system-drawing-common-windows-only), the System.Drawing.Common only works on Windows. It throws a runtime exceptions on other platforms. It also uses unmanaged resources and is overall just troublesome choice.
 
-# Why doesn't ClosedXml just depends on SixLabors directly?
+## Why doesn't ClosedXml just depends on SixLabors directly?
 Two reasons:
 1. I would like to keep ClosedXml reasonably dependency free.
 2. No clear winner I am happy with:
