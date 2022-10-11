@@ -16,14 +16,16 @@ using var workbook = new XLWorkbook();
 Workbook will use the first engine from the:
 * LoadOptions.GraphicEngine
 * LoadOptions.DefaultGraphicsEngine
-* default engine
+* DefaultGraphicEngine.External
 
 # Default engine
-The core ClosedXML package has a simple graphic engine that can read png, jpg (both JFIF and EXIF) and EMF files. It uses a Noto Sans Display font layout to determine size of rendered text. Fonts are a copyrighted material and the selected font has Open Font License license and has dimensions similar to the Excel default Calibri font.
+The core ClosedXML package has a simple graphic engine that can read png, jpg (both JFIF and EXIF) and EMF files. There are two flavors that use a different font:
+* External - loads font from external source (%SystemRoot%/Fonts/calibri.ttf). This engine is the default one because Calibri is the default font for Excel, but probably won't work on non-windows encironments (unles syou copy font and set environment variables). Fonts are a copyrighted material and the selected font has Open Font License license and has dimensions similar to the Excel default Calibri font.
+* Embedded - uses an font metrics from a resource embedded in the dll. It uses a Noto Sans Display font layout to determine size of rendered text. 
 
 Default engine should be sufficient for common tasks, but it has significant limitations:
 * If the workbook contains an image in a different format, the picture load function will throw an exception. Example: Trying to load a workbook with an embedded BMP file will throw an exception.
-* The Noto Sans Display font is used for **all** text, just scaled by the font size. That can easily lead to incorrectly calculated text widths for features like `AdjustToContent`. Example: Using a A column with a text using a monospace font will lead to a text that can be only partially visible in the Excel or replaced by `#` signs for numbers/dates.
+* The font is used for **all** text, just scaled by the font size. That can easily lead to incorrectly calculated text widths for features like `AdjustToContent`. Example: Using a A column with a text using a monospace font will lead to a text that can be only partially visible in the Excel or replaced by `#` signs for numbers/dates.
 
 # SixLabors engine
 SixLabors engine uses the ImageSharp library and Font library developed by the SixLabors. It can read png, jpg, gif, bmp, tiff and emf image formats.
