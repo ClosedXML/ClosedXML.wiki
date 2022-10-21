@@ -7,7 +7,7 @@ A default graphic engine `ClosedXML.Graphic.DefaultGraphicEngine.Instance`) uses
 ```
 // A line needed to be used in non-windows environment before instantiating a workbook.
 // On linux, we can't rely on installed fonts, we must specify the fallback font that is actually present.
-LoadOptions.DefaultGraphicsEngine = new SixLaborsEngine("Tahoma"); // If there is a Tahoma font installed
+LoadOptions.DefaultGraphicsEngine = new DefaultGraphicEngine("Tahoma"); // If there is a Tahoma font installed
 ```
 
 If the program doesn't use font sizes (AdjustToContent) or contain any pictures, it is possible to omit configuration on linux.
