@@ -1,5 +1,3 @@
-> WIP documentation for future release.
-
 Graphic Engine is an pluggable component (since `0.97.0`) behind `IXLGraphicEngine` interface that is responsible for working with image formats and fonts. Both image reading and rendered size measurement is a non-trivial problem that is out of scope of ClosedXML. 
 
 A default graphic engine `ClosedXML.Graphic.DefaultGraphicEngine.Instance`) uses "Microsoft Sans Serif" as a fallback font, if workbook tries to render something a missing font. The font is unlikely to be found on non-Windows systems. You might need to create an engine with a font that can be found in the `SystemFonts` collection (see [source](https://github.com/SixLabors/Fonts/blob/main/src/SixLabors.Fonts/SystemFontCollection.cs#L27)) from `SixLabors.Fonts` library. 
