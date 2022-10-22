@@ -59,3 +59,7 @@ And done, just build and everything should work to test out the dev build:
 * nuget won't find anything in the offical relase source (e.g. nuget.org)
 * nuget will find the package in the required version in the local source for CLosedXML
 * nuget will copy the dev package to the cache and to the project (along with dependencies and other stuff).
+
+You can check that the ClosedXML is the correct one by probing the CloseXML.dll in the bin folder. Either optn the dll in a dotPeek tool or by looking at the properties of the dll (the upper is a build number from AppVeyor): 
+
+![image](https://user-images.githubusercontent.com/7634052/197354048-0bf88812-2c84-4f12-9686-59ec6f0525ab.png)
