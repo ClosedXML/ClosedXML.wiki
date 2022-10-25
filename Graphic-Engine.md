@@ -34,3 +34,25 @@ Workbook will use the best engine in the following order:
 * `LoadOptions.GraphicEngine` - if user specified a specific engine just for the workbook, use that.
 * `LoadOptions.DefaultGraphicsEngine` - is user specified default engine for all new workbooks, use that.
 * `DefaultGraphicEngine.Instance` - a graphic engine that uses `SixLabors.Fonts` library and a custom picture parsing
+
+# How to use in Blazor
+```diff
+- Draft of documentation for unreleased version 0.97.1  
+```
+Client-side Blazor can't use filesystem and the default instance isn't very useful for them, because it loads system fonts from the filesystem. In a situation where filesystem is not available, it is possible to use a constructor of `DefaultGraphicEngine` that accepts a stream containing a fallback font.
+```csharp
+using Stream fallbackFontStream = Assembly.GetManifestResourceStream("SomeEmbeddedFont.ttf");
+LoadOptions.DefaultGraphicEngine = new DefaultGraphicEngine(fallbackFontStream);
+```
+
+Stream must be seekable, so unfortunately it is no possible to load font directly from S3 or other http place without an intermediate stream.
+
+There is also a possibility to load some additional fonts through streams, not just fallback one. That can be done by passing an extra streams to the constructor.
+```csharp
+using Stream fallbackFontStream = Assembly.GetManifestResourceStream("SomeEmbeddedFont.ttf");
+using Stream calibriFont = /* a way to get stream for a font */;
+using Stream arialFont = /* a way to get stream for a font */;
+LoadOptions.DefaultGraphicEngine = new DefaultGraphicEngine(fallbackFontStream, calibriFont, arialFont);
+```
+
+Additional fonts are used in lieu of fallback font, if the cell contains one of the passed fonts.
