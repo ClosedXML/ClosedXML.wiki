@@ -51,8 +51,8 @@ Note that RC notation formulas are the same. Formulas can be far more complex, t
 # How to develop a new function
 ## Research it
 You have to research how does a function works. A good start is the info put out by Microsoft:
-* ECMA-376 Part 1 §18.17.7 has an entry for some functions, but not all and documentation has a lot of errors.
-* MS-OI29500 is an implementation document for Excel that provides a further information about how does Excel implement various features. Each chatper in a document ammends info about a chapter in ECMA-376/ISO.
+* [ECMA-376](https://www.ecma-international.org/publications-and-standards/standards/ecma-376/) Part 1 §18.17.7 has an entry for some functions, but not all and documentation has a lot of errors. You can look at ISO standard too, they are basically the same.
+* [MS-OI29500](https://learn.microsoft.com/en-us/openspecs/office_standards/ms-oi29500/1fd4a662-8623-49c0-82f0-18fa91b413b8) is an implementation document for Excel that provides a further information about how does Excel implement various features. Each chatper in a document ammends info about a chapter in ECMA-376/ISO.
 * Office Support page ([Excel functions (alphabetical)](https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188)) has often some additional information, though less detailed than ECMA-376.
 
 What is needed is understanding of edge conditions and unusual inputs. Some common questions to consider:
