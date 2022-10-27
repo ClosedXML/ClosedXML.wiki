@@ -31,6 +31,10 @@ In the Visual Studio, got to Visual Studio Tools -> Options -> NuGet Package Man
 
 # 2. Copy dev package to the local source
 Go to the AppVeyor CI to the *Artifacts* tab and download the nuget package to the local NuGet source.
+You can download from the PR or the unstable develop branch at https://ci.appveyor.com/project/ClosedXML/ClosedXML/branch/develop/artifacts.
+
+![image](https://user-images.githubusercontent.com/7634052/198411164-9f7bb462-3f15-48e9-8edc-79b245556346.png)
+
 ![image](https://user-images.githubusercontent.com/7634052/197352799-e9b42576-e629-41ef-936e-ab39af4ab182.png)
 
 # 3. Clear cached files
