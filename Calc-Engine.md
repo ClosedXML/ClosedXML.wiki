@@ -98,6 +98,13 @@ Write an adapter from `CalcEngineFunction` to an actual signature of the type. T
 By convention, all methods are called `Adapt` and differ only by argument types.
 Note that #VALUE! (XLError.IncompatibleValue) means a typing error.
 
+* Open 'SignatureAdapter'
+* Try to find an `Adapt` method with a signature that accepts the function actual signature. If it does, everything is great.
+* Write a new function that takes a reference to a function and returns `CalcEngineFunction`.
+
+One day it might work with a source generators, but for now everything must be done by hand.
+
+
 ## Unit tests
 Function must be convered by tests.
 ## Run fuzzer
