@@ -17,7 +17,6 @@
 * [Simplifying your life](Simplifying-your-life)
 
 ## Performance and Memory
-* [Turning off events](Turning-off-events)
 * [Better lambdas](Better-lambdas)
 * [Where to use the using keyword](Where-to-use-the-using-keyword)
 * [Other performance improvements](Other-performance-improvements)
