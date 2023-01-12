@@ -1,14 +1,3 @@
-By default ClosedXML keeps track of the inserts/deletes and adjusts the ranges accordingly.  
+ClosedXML used to keeps track of the various events (e.g. insert/delete row) and use it for housekeeping. 
 
-For example:  
-```c#
-var testRow = worksheet.Row(1);
-worksheet.Row(1).InsertRowsAbove(1);
-// testRow now points to the second row of the worksheet, not the first.
-```
-
-If you don't need this feature then you can turn it off to save memory and increase performance. Just open your workbook with the option XLEventTracking.Disabled.  
-
-```c#
-var wb = new XLWorkbook(XLEventTracking.Disabled);
-```
+The feature was removed long ago and the public API that used to use that feature was removed in 0.100. See migration guide [XLEventTracking removed](https://closedxml.readthedocs.io/en/latest/migrations/migrate-to-0.100.html#xleventtracking-removed) for more info.
