@@ -157,3 +157,5 @@ Excel renderer doesn't use ligurates. But ligurates are in most cases a part of 
 ## Rounding
 It roundes the advance width of a glyph. It doesn't ceil or floor it.
 Proof: Write 25 A in a line and do ajust in Excel. _A_ in _Times New Roman_ (1479 at 2048 em per fu) at 72pt is rounded down (69.328125 px) to 25*69 (+padding), while Calibri _A_ (1185 at 2048 em per fu) is rounded up 55.546875 to 56 (+padding).
+
+I think Excel rounds position of each character individually, at least there seems to be cumulative error when comparing result of Excelw the GDI DrawText
