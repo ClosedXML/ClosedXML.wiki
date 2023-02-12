@@ -169,6 +169,10 @@ Proof: Write 25 A in a line and do ajust in Excel. _A_ in _Times New Roman_ (147
 
 I think Excel rounds position of each character individually, at least there seems to be cumulative error when comparing result of Excelw the GDI DrawText
 
+## TrueType Instructions
+
+The width of a glyph is adjusted by true type instructions, e.g. Times New Roman letter _e_ would have advance width 14.79px (909 fu over 2048 em, 25pt font size, 96dpi). But thanks to instructions, it is squashed to 14 pixels. When instructions are removed, it returns to 15 pixels.
+
 # Font Tools
 Font tools provide a CLI to strip font file of unneeded features.
 
