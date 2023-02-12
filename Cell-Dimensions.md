@@ -150,9 +150,17 @@ Optionally just modify font file in hexa editor and open +rename+generate it thr
 Excel renderer doesn't use kerning (check Times New Roman AV kering sequence in Excel vs elsewhere). Not sure if it is also ignored in text measurements
 ![image](https://user-images.githubusercontent.com/7634052/218307488-37052b3e-501f-4bfb-a075-b9d327bb76de.png)
 
-## Ligurates
+## Ligurates and GSUB
 Excel renderer doesn't use ligurates. But ligurates are in most cases a part of GSUB and it does use them for arabic...
 ![image](https://user-images.githubusercontent.com/7634052/218310056-5ee00864-152a-40f8-b8d2-bd7e6e24afd3.png)
+
+
+This is a composite arabic substituted character (Browser displays it correctly, but you can copy it to Excel and it won't):
+> اﻟﻠﮧ 
+that uses GSUB of  uni0627(ا) uniFEDF(ﻟ) uniFEE0(ﻠ) uniFBA7(ﮧ) to uniFDF2(ﷲ).
+Excel displays it as a separate glyphs, instead of using GSUB.
+
+![image](https://user-images.githubusercontent.com/7634052/218311469-f0896aca-42ac-4797-8c36-7fa047fcaf48.png)
 
 ## Rounding
 It roundes the advance width of a glyph. It doesn't ceil or floor it.
