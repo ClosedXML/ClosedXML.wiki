@@ -148,3 +148,6 @@ Optionally just modify font file in hexa editor and open +rename+generate it thr
 # Text size
 * Excel renderer doesn't use kering (check Times New Roman AV kering sequence in Excel vs elsewhere). Not sure if it is also ignored in text measurements
 ![image](https://user-images.githubusercontent.com/7634052/218307488-37052b3e-501f-4bfb-a075-b9d327bb76de.png)
+
+Excel renderer doesn't use ligurates. But ligurates are in most cases a part of GSUB and it does use them for arabic...
+![image](https://user-images.githubusercontent.com/7634052/218310056-5ee00864-152a-40f8-b8d2-bd7e6e24afd3.png)
