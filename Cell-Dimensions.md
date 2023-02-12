@@ -157,6 +157,7 @@ Excel renderer doesn't use ligurates. But ligurates are in most cases a part of 
 
 This is a composite arabic substituted character (Browser displays it correctly, but you can copy it to Excel and it won't):
 > اﻟﻠﮧ 
+
 that uses GSUB of  uni0627(ا) uniFEDF(ﻟ) uniFEE0(ﻠ) uniFBA7(ﮧ) to uniFDF2(ﷲ).
 Excel displays it as a separate glyphs, instead of using GSUB.
 
