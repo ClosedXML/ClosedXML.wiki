@@ -143,3 +143,8 @@ Rationale:
 9. Close Excel and start over... and over...
 
 Optionally just modify font file in hexa editor and open +rename+generate it through FontForge as first stage.
+
+
+# Text size
+* Excel renderer doesn't use kering (check Times New Roman AV kering sequence in Excel vs elsewhere). Not sure if it is also ignored in text measurements
+![image](https://user-images.githubusercontent.com/7634052/218307488-37052b3e-501f-4bfb-a075-b9d327bb76de.png)
