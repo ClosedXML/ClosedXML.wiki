@@ -173,6 +173,8 @@ I think Excel rounds position of each character individually, at least there see
 
 The width of a glyph is adjusted by true type instructions, e.g. Times New Roman letter _e_ would have advance width 14.79px (909 fu over 2048 em, 25pt font size, 96dpi). But thanks to instructions, it is squashed to 14 pixels. When instructions are removed, it returns to 15 pixels.
 
+SixLabors.Fonts has an interpreter for hinting, but that is only used during rendering of a glyph (see `ApplyTrueTypeHinting` method in the internals).
+
 # Font Tools
 Font tools provide a CLI to strip font file of unneeded features.
 
