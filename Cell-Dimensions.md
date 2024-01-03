@@ -179,3 +179,90 @@ SixLabors.Fonts has an interpreter for hinting, but that is only used during ren
 Font tools provide a CLI to strip font file of unneeded features.
 
 pyftsubset font.ttf --unicodes="U+0020-0025" --layout-features='*' --no-glyph-names --symbol-cmap --notdef-glyph --notdef-outline --recommended-glyphs --name-IDs='*' --name-legacy --name-languages='*'
+
+# SkiaSharp code
+
+One of the key problems is to get advance in pixels that is correct. For ASCII/latin letters, Excel just advances by pixels, without any kerning or GSUB or anything like that.
+
+The problem is that SixLabors.Fonts doesn't provide correct pixel values, only "ideal" unhinted/unrounded values that can't just be rounded. Rounding/ceiling values doesn't provide accurate values.
+
+This code here looks to provide correct values for Calibri 11pt 96DPI.
+
+```csharp
+// Width of letters from Calibri 11pr at 96 dpi, calculated by hand.
+var e = new Dictionary<string, int> {
+	{"A", 9},
+{"B", 8},
+{"C", 8},
+{"D", 9},
+{"E", 7},
+{"F", 7},
+{"G", 9},
+{"H", 9},
+{"I", 4},
+{"J", 5},
+{"K", 8},
+{"L", 6},
+{"M", 12},
+{"N", 10},
+{ "O", 10},
+{ "P",  8},
+{ "Q", 10},
+{ "R",  8},
+{ "S",  7},
+{ "T",  7},
+{ "U",  9},
+{ "V",  9},
+{ "W", 13},
+{ "X",  8},
+{ "Y",  7},
+{ "Z",  7},
+{ "a",  7},
+{ "b",  8},
+{ "c",  6},
+{ "d",  8},
+{ "e",  8},
+{ "f",  5},
+{ "g",  7},
+{ "h",  8},
+{ "i",  4},
+{ "j",  4},
+{ "k",  7},
+{ "l",  4},
+{ "m", 12},
+{ "n",  8},
+{ "o",  8},
+{ "p",  8},
+{ "q",  8},
+{ "r",  5},
+{ "s",  6},
+{ "t",  5},
+{ "u",  8},
+{ "v",  7},
+{ "w", 11},
+{ "x",  7},
+{ "y",  7},
+{ "z",  6},
+
+};
+
+// Load Font
+using var st = File.OpenRead(@"c:\Temp\calibri.ttf");
+using SKManagedStream fontStream = new SKManagedStream(st);
+using SKTypeface typeface = SKTypeface.FromStream(fontStream);
+using var font = new SKFont(typeface);
+// Super important that it uses font and not a typeface. That 
+using SKPaint paint = new SKPaint(font);
+
+// Set Font Size and DPI, 72 pt per inch, 96px per inch 
+paint.TextSize = 11.0f * 96f / 72f;
+foreach (var c in e.Keys)
+{
+	//float width = paint.MeasureText(text);
+	float height = paint.TextSize;
+	float glyphWidth = paint.GetGlyphWidths(c).Single();
+	var expected = e[c];
+	var diff = (glyphWidth - expected) != 0;
+	Console.WriteLine($"{c} ({glyphWidth}) {e[c.ToString()]}   {(diff ? ("DIFF " + (glyphWidth - expected)) : string.Empty)}");
+}
+```
