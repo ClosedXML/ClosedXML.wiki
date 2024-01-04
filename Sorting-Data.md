@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> This page is obsolete and no longer being actively maintained. Please refer to page [Sorting](https://docs.closedxml.io/en/latest/features/sort.html)  at [docs.closedxml.io](https://docs.closedxml.io) for the latest information.
+
 ```c#
 var wb = new XLWorkbook();
 ```
