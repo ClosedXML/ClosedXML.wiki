@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> This page is obsolete and no longer being actively maintained. Please refer to page [AutoFilter](https://docs.closedxml.io/en/latest/features/autofilter.html)  at [docs.closedxml.io](https://docs.closedxml.io) for the latest information.
+
 ![AutoFilter1.jpg](images/Adding-an-AutoFilter-to-a-Range_AutoFilter1.jpg "AutoFilter1.jpg")
 
 ![AutoFilter2.jpg](images/Adding-an-AutoFilter-to-a-Range_AutoFilter2.jpg "AutoFilter2.jpg")
