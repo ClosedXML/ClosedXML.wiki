@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> This page is obsolete and no longer being actively maintained. Please refer to page [Tables](https://docs.closedxml.io/en/latest/features/tables.html)  at [docs.closedxml.io](https://docs.closedxml.io) for the latest information.
+
 ![BasicTable.jpg](images/Basic-Table_BasicTable.jpg "BasicTable.jpg")  
 
 **Creating a new workbook**  
