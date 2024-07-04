@@ -1,3 +1,8 @@
+> [!IMPORTANT]  
+> This page is obsolete and no longer being actively maintained. Please refer to page [Bulk insert data](https://docs.closedxml.io/en/latest/features/bulk-insert-data.html)  at [docs.closedxml.io](https://docs.closedxml.io) for the latest information.
+> Since 0.100, it is no longer possible to bulk insert data through `IXLCell.Value` property, see [migration to 0.100](https://docs.closedxml.io/en/latest/migrations/migrate-to-0.100.html#bulk-data-insert)
+
+
 This example shows how to insert data into a worksheet by setting cell.Value = collection  
 
 ![Collections.jpg](images/Copying-IEnumerable-Collections_Collections.jpg "Collections.jpg")  
